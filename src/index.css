@@ -1,0 +1,325 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* AYS Day Edition */
+    --paper: #FAFAF8;
+    --surface: #FFFFFF;
+    --ink: #0E0F13;
+    --ink-2: #43464E;
+    --ink-3: #6E727B;
+    --hairline: #E6E5E0;
+    --blue: #0038FF;
+    --blue-hover: #0A2CC7;
+    --red: #E4002B;
+    --up: #0E7A45;
+    --down: #D7263D;
+    --cyan: #00B8CC;
+    /* V2 §3.1 · Synapse set (gradient = signal, frontier surfaces only) */
+    --synapse-1: #0038FF;
+    --synapse-2: #7A5CFF;
+    --synapse-3: #00C2D1;
+    --grad-synapse: linear-gradient(90deg, var(--synapse-1), var(--synapse-2) 52%, var(--synapse-3));
+    /* V2 §3.1 · Terminal surface set (edition-independent — always dark) */
+    --term-bg: #0E0F13;
+    --term-panel: #161920;
+    --term-line: #23262F;
+    --term-text: #F2F3F5;
+    --term-text-2: #A7ABB5;
+    --term-text-3: #7C8089;
+    /* Motion tokens */
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+    /* shadcn bridge */
+    --background: 60 9% 97%;
+    --foreground: 225 15% 6%;
+    --card: 0 0% 100%;
+    --card-foreground: 225 15% 6%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 15% 6%;
+    --primary: 226 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 6% 94%;
+    --secondary-foreground: 225 15% 6%;
+    --muted: 40 6% 94%;
+    --muted-foreground: 220 5% 46%;
+    --accent: 40 6% 94%;
+    --accent-foreground: 225 15% 6%;
+    --destructive: 349 100% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 45 7% 89%;
+    --input: 45 7% 89%;
+    --ring: 226 100% 50%;
+    --radius: 0.25rem;
+    color-scheme: light;
+  }
+
+  .night {
+    /* AYS Night Edition */
+    --paper: #0A0B0F;
+    --surface: #12141A;
+    --ink: #F2F3F5;
+    --ink-2: #A7ABB5;
+    --ink-3: #7C8089;
+    --hairline: #23262F;
+    --blue: #5A74FF;
+    --blue-hover: #7A8CFF;
+    --red: #FF3B52;
+    --up: #2FBF71;
+    --down: #FF5568;
+    --cyan: #22D3E6;
+    /* V2 §3.1 · Synapse set — Night Edition */
+    --synapse-1: #5A74FF;
+    --synapse-2: #9B85FF;
+    --synapse-3: #22D3E6;
+    /* shadcn bridge */
+    --background: 225 20% 5%;
+    --foreground: 220 13% 96%;
+    --card: 224 17% 9%;
+    --card-foreground: 220 13% 96%;
+    --popover: 224 17% 9%;
+    --popover-foreground: 220 13% 96%;
+    --primary: 231 100% 68%;
+    --primary-foreground: 225 20% 5%;
+    --secondary: 224 14% 16%;
+    --secondary-foreground: 220 13% 96%;
+    --muted: 224 14% 16%;
+    --muted-foreground: 222 7% 53%;
+    --accent: 224 14% 16%;
+    --accent-foreground: 220 13% 96%;
+    --destructive: 353 100% 62%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 224 15% 17%;
+    --input: 224 15% 17%;
+    --ring: 231 100% 68%;
+    color-scheme: dark;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: auto;
+    /* stop the elastic rubber-band bounce that reveals paper below the dark footer */
+    overscroll-behavior-y: none;
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    overscroll-behavior-y: none;
+    font-feature-settings: "ss01" on, "cv11" on;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--blue) 22%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+  img {
+    @apply select-none;
+  }
+  /* Headline underline sweep for interactive cards */
+  .ays-link-sweep {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-repeat: no-repeat;
+    background-position: left calc(100% - 0.08em);
+    transition: background-size 240ms var(--ease-out-expo), color 120ms var(--ease-out-expo);
+    padding-bottom: 0.08em;
+  }
+  a:hover .ays-link-sweep,
+  .ays-link-sweep:hover {
+    background-size: 100% 1px;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Archivo', 'Inter', sans-serif;
+  }
+  .font-expanded {
+    font-stretch: 125%;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .synapse-border {
+    border: 1px solid transparent;
+    background:
+      linear-gradient(var(--surface), var(--surface)) padding-box,
+      linear-gradient(120deg, #0038FF, #7A5CFF, #00C2D1) border-box;
+  }
+  .synapse-border-dark {
+    border: 1px solid transparent;
+    background:
+      linear-gradient(#101219, #101219) padding-box,
+      linear-gradient(120deg, #0038FF, #7A5CFF, #00C2D1) border-box;
+  }
+  /* V2 §4 · Terminal chassis — dark island, 1px term-line border, 2px synapse top edge, radius 0 */
+  .term-chassis {
+    position: relative;
+    background: var(--term-bg);
+    border: 1px solid var(--term-line);
+    border-radius: 0;
+  }
+  .term-chassis::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    right: -1px;
+    height: 2px;
+    background: var(--cyan); /* fallback */
+    background: var(--grad-synapse);
+  }
+  /* V2 §5.3 · 4px synapse-gradient kicker node (45° allowed on 4px nodes) */
+  .kicker-node-synapse {
+    background: linear-gradient(45deg, var(--synapse-1), var(--synapse-2) 52%, var(--synapse-3));
+  }
+  /* V2 §3.2 · licensed 1px synapse-gradient chip border (AYS Verify, ≤24px chips) */
+  .chip-synapse-border {
+    border: 1px solid transparent;
+    background:
+      linear-gradient(var(--surface), var(--surface)) padding-box,
+      var(--grad-synapse) border-box;
+  }
+  /* V2 §5.5 · horizontal edge fade for overflowing signal rows (16px) */
+  .signal-scroll-fade {
+    mask-image: linear-gradient(90deg, transparent, black 16px, black calc(100% - 16px), transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, black 16px, black calc(100% - 16px), transparent);
+  }
+}
+
+/* ---- Motion primitives (disabled under reduced motion) ---- */
+@keyframes ays-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes ays-live-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.75; }
+}
+@keyframes ays-live-ring {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+/* V2 §5.8 · wire prepend flash — cyan 10% (machine freshness; blue stays links/actions) */
+@keyframes ays-row-flash {
+  0% { background-color: color-mix(in srgb, var(--cyan) 10%, transparent); }
+  100% { background-color: transparent; }
+}
+@keyframes ays-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---- V2 §6.1 · signal-layer keyframes ---- */
+/* nodePulse — Synapse Node / terminal live dots (2.4s; breaking accelerates to 1.6s) */
+@keyframes ays-node-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.35); opacity: 0.55; }
+}
+@keyframes ays-node-ring {
+  0% { transform: scale(1); opacity: 0.3; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+/* valueTick — cyan color flash on a changed value (missing `to` = element's own color) */
+@keyframes ays-value-tick {
+  from { color: var(--cyan); }
+}
+/* paired background flash cyan 12% → transparent, 1200ms expo */
+@keyframes ays-tick-flash {
+  0% { background-color: color-mix(in srgb, var(--cyan) 12%, transparent); }
+  100% { background-color: transparent; }
+}
+/* ruleTail — synapse segment draws 300ms expo after the base rule (delay applied per-element) */
+@keyframes ays-rule-tail {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+/* signalIn — chips / strip items rise 8px → 0 + fade, 400ms expo */
+@keyframes ays-signal-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* typeIn cursor — 8px block blink 1s steps(1) (char reveal itself is JS-driven) */
+@keyframes ays-caret {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.animate-marquee {
+  animation: ays-marquee var(--marquee-duration, 60s) linear infinite;
+}
+.marquee-paused:hover .animate-marquee,
+.marquee-paused:focus-within .animate-marquee {
+  animation-play-state: paused;
+}
+.animate-live-pulse {
+  animation: ays-live-pulse 1.6s ease-in-out infinite;
+}
+.animate-live-ring {
+  animation: ays-live-ring 1.6s ease-out infinite;
+}
+.animate-row-flash {
+  animation: ays-row-flash 1200ms var(--ease-out-expo) both;
+}
+.animate-node-pulse {
+  animation: ays-node-pulse 2.4s ease-in-out infinite;
+}
+.animate-node-ring {
+  animation: ays-node-ring 2.4s ease-in-out infinite;
+}
+.animate-value-tick {
+  animation: ays-value-tick 600ms linear;
+}
+.animate-tick-flash {
+  animation: ays-tick-flash 1200ms var(--ease-out-expo);
+}
+.animate-caret {
+  animation: ays-caret 1s steps(1) infinite;
+}
+
+/* V2 §2.1/§5.1/§5.12 · breaking state — Synapse Node + status dots flip red, pulse 1.6s */
+[data-breaking='true'] .synapse-node .animate-node-pulse {
+  background-color: var(--red);
+  animation-duration: 1.6s;
+}
+[data-breaking='true'] .synapse-node .animate-node-ring {
+  border-color: var(--red);
+  animation-duration: 1.6s;
+}
+
+/* V2 §6.2 · reduced-motion contract extended: node pulses → static dots (ring hidden),
+   marquees pause, valueTick/typeIn → instant, rule tails → instant */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-live-pulse,
+  .animate-live-ring,
+  .animate-row-flash,
+  .animate-node-pulse,
+  .animate-node-ring,
+  .animate-value-tick,
+  .animate-tick-flash,
+  .animate-caret {
+    animation: none !important;
+  }
+  .animate-node-ring {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

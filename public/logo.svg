@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 92" width="80" height="92" role="img" aria-label="AYS News — Awareness, Youth, Society">
+  <style>
+    .b { fill: #0E0F13; }
+    .l { fill: #FAFAF8; font-family: 'Archivo', 'Arial Black', sans-serif; font-weight: 800; font-size: 46px; text-anchor: middle; dominant-baseline: central; }
+    @media (prefers-color-scheme: dark) {
+      .b { fill: #F2F3F5; }
+      .l { fill: #0A0B0F; }
+    }
+  </style>
+  <rect class="b" x="0" y="0" width="80" height="80"/>
+  <rect class="b" x="0" y="86" width="80" height="6"/>
+  <text class="l" x="40" y="42">A</text>
+</svg>
