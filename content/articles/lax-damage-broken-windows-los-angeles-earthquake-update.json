@@ -1,0 +1,51 @@
+{
+  "headline": "LA earthquake update: windows broken and ceiling tiles fall at LAX after magnitude 5.0 quake",
+  "standfirst": "Broken windows and fallen ceiling tiles were reported at Los Angeles International Airport after Saturday's magnitude 5.0 quake; officials report no major damage.",
+  "summary": "Broken windows and fallen ceiling tiles were reported at Los Angeles International Airport after Saturday's magnitude 5.0 quake; officials report no major damage.",
+  "category": "science",
+  "kicker": "CALIFORNIA EARTHQUAKE",
+  "tags": [
+    "LAX",
+    "Los Angeles earthquake",
+    "Manhattan Beach",
+    "Karen Bass",
+    "LAFD",
+    "USGS"
+  ],
+  "city": "LOS ANGELES",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "publishedAt": "2026-11-28T18:55:59Z",
+  "sources": [
+    {
+      "name": "BNO News on X: broken windows at LAX after 5.0 earthquake (video)",
+      "url": "https://x.com/BNONews/status/2126744836791308797"
+    },
+    {
+      "name": "Fox News on X: earthquake shatters windows at LAX",
+      "url": "https://x.com/FoxNews/status/2126738010473394364"
+    },
+    {
+      "name": "CBS News Los Angeles: LAFD in earthquake mode, statement from Mayor Bass",
+      "url": "https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/"
+    },
+    {
+      "name": "Nacionale News: no tsunami danger from Manhattan Beach 5.0 quake",
+      "url": "https://www.nacionale.com/en/articles/is-there-a-tsunami-warning-los-angeles-earthquake-manhattan-beach-5-0"
+    },
+    {
+      "name": "USGS event page: M 5.0 - 6 km WSW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+    }
+  ],
+  "body": [
+    "Video posted by BNO News showed broken windows at Los Angeles International Airport after a magnitude 5.0 earthquake struck off Manhattan Beach on Saturday morning, while CNN reported that the terminal shook and ceiling tiles fell as alarms sounded. Fox News also reported shattered windows at the airport, with crews sweeping up glass during the busy post-Thanksgiving travel weekend.",
+    "The quake hit at 9:30 a.m. local time (17:30 GMT) about 6 kilometres west-southwest of Manhattan Beach, under Santa Monica Bay and only a few miles from the airport, according to the US Geological Survey. Early automatic estimates ranged from 4.7 to 5.2 before the agency settled on 5.0. Aftershocks of about magnitude 3.0 and 2.5 followed.",
+    "City officials said they had no reports of major damage or injuries. The Los Angeles Fire Department switched to \"earthquake mode,\" which it said meant activating personnel across the city to \"conduct a strategic survey by land, air and sea of their districts, examining critical infrastructure and areas of local concern\" across its 470-square-mile jurisdiction, CBS News Los Angeles reported.",
+    "Mayor Karen Bass urged residents to be ready for aftershocks. \"So far, while there are no reports of major damage, the LAFD is in earthquake mode to assess potential impacts across the city. City teams will continue to monitor and update as needed,\" she said in a statement.",
+    "The National Tsunami Warning Center said in a bulletin issued minutes after the quake that there was no tsunami danger.",
+    "The shaking was felt widely across the Los Angeles basin and down the coast. More than 13,000 people had submitted \"Did You Feel It?\" reports to the USGS by late morning, according to a tally cited by Nacionale News. The agency's automated impact assessment issued a green alert, its lowest level, indicating a low likelihood of casualties or significant damage.",
+    "Airport authorities had not issued a full damage assessment at the time of writing, and it was not immediately clear whether flights were affected. Fire crews were still surveying the city, and officials said further updates would follow."
+  ]
+}
