@@ -87,6 +87,10 @@ for (const f of files) {
     kicker: str(raw.kicker),
     tags: arr(raw.tags).map(String),
     body,
+    // optional: the links the story is based on, rendered as a "Sources" list
+    sources: arr(raw.sources)
+      .map((x) => ({ name: str(x && x.name), url: str(x && x.url) }))
+      .filter((x) => x.name && /^https?:\/\//.test(x.url)),
     image: img,
     city: str(raw.city),
     author: str(raw.author),
@@ -117,7 +121,7 @@ const write = (rel, data) => {
 }
 
 /* public JSON mirrors the old REST API (published only, editorial fields stripped) */
-const PUBLIC_FIELDS = ['id', 'slug', 'headline', 'standfirst', 'summary', 'category', 'kicker', 'tags', 'body', 'image', 'city', 'author', 'authorRole', 'breaking', 'published', 'createdAt', 'updatedAt', 'publishedAt']
+const PUBLIC_FIELDS = ['id', 'slug', 'headline', 'standfirst', 'summary', 'category', 'kicker', 'tags', 'body', 'sources', 'image', 'city', 'author', 'authorRole', 'breaking', 'published', 'createdAt', 'updatedAt', 'publishedAt']
 const pub = (a) => Object.fromEntries(PUBLIC_FIELDS.map((k) => [k, a[k]]))
 const list = store.listArticles().map(pub)
 

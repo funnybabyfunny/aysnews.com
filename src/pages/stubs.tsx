@@ -23,7 +23,7 @@ function Stub({
       </h1>
       <p className="mt-4 max-w-[60ch] font-serif text-[17px] leading-[1.5] text-ink-2">{detail}</p>
       <p className="mt-6 font-mono text-[12px] uppercase tracking-[0.08em] text-ink-3">
-        AYS Desk · Filing shortly · All times GMT
+        AYS Desk · Filing shortly · All times GMT+3
       </p>
       <Link
         to="/"

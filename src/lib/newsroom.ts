@@ -16,6 +16,7 @@ export interface RemoteArticle {
   kicker: string
   tags: string[]
   body: string[]
+  sources?: { name: string; url: string }[]
   image: { url: string; caption: string; credit: string } | null
   city: string
   author: string
@@ -74,10 +75,11 @@ const labelOf = (slug: string) =>
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(' ')
 
+/** Newsroom clock: Europe/Istanbul (GMT+3). Names kept for backward compatibility. */
 const gmt = (iso: string | null, opts: Intl.DateTimeFormatOptions) =>
-  iso ? new Intl.DateTimeFormat('en-GB', { ...opts, timeZone: 'GMT' }).format(new Date(iso)) : ''
+  iso ? new Intl.DateTimeFormat('en-GB', { ...opts, timeZone: 'Europe/Istanbul' }).format(new Date(iso)) : ''
 
-export const timeGMT = (iso: string | null) => (iso ? `${gmt(iso, { hour: '2-digit', minute: '2-digit', hour12: false })} GMT` : '')
+export const timeGMT = (iso: string | null) => (iso ? `${gmt(iso, { hour: '2-digit', minute: '2-digit', hour12: false })} GMT+3` : '')
 
 export const hhmm = (iso: string | null) => (iso ? gmt(iso, { hour: '2-digit', minute: '2-digit', hour12: false }) : '')
 

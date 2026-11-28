@@ -84,15 +84,20 @@ function CardSignalLine({ signal }: { signal: StorySignal }) {
 }
 
 function CardImage({ src, alt, ratio, eager }: { src: string; alt: string; ratio: string; eager?: boolean }) {
+  // Logos and other vector marks are shown whole on a paper panel instead of being cropped by object-cover.
+  const isMark = /\.svg($|\?)/i.test(src)
   return (
-    <div className="overflow-hidden" style={{ aspectRatio: ratio }}>
+    <div className={cn('overflow-hidden', isMark && 'border border-hairline bg-surface')} style={{ aspectRatio: ratio }}>
       <img
         src={src}
         alt={alt}
         loading={eager ? 'eager' : 'lazy'}
         width={800}
         height={500}
-        className="h-full w-full object-cover grayscale-[15%] transition-all duration-500 ease-out-expo group-hover:scale-[1.06] group-hover:grayscale-0"
+        className={cn(
+          'h-full w-full transition-all duration-500 ease-out-expo',
+          isMark ? 'object-contain p-[12%]' : 'object-cover grayscale-[15%] group-hover:scale-[1.06] group-hover:grayscale-0',
+        )}
       />
     </div>
   )

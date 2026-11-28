@@ -54,12 +54,6 @@ function MissionHero({ content }: { content: RemoteAbout }) {
 
   return (
     <section className="relative overflow-hidden bg-ink text-paper" aria-label="AYS mission">
-      {/* texture-neural-dark.png at 12% */}
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.12]"
-        style={{ backgroundImage: 'url(/texture-neural-dark.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}
-        aria-hidden
-      />
       {/* synapse gradient wash, slow pan 12s alternate */}
       <motion.div
         className="pointer-events-none absolute inset-0"
@@ -133,32 +127,8 @@ function MissionHero({ content }: { content: RemoteAbout }) {
  * S1 · Newsroom band + count-up stats
  * ====================================================================== */
 function NewsroomBand() {
-  const reduce = useReducedMotion()
   return (
     <section id="newsroom" aria-label="The AYS newsroom">
-      <motion.div
-        initial={reduce ? false : { clipPath: 'inset(0 100% 0 0)' }}
-        whileInView={{ clipPath: 'inset(0 0% 0 0)' }}
-        viewport={{ once: true, margin: '0px 0px -20% 0px' }}
-        transition={{ duration: 0.9, ease: EASE_OUT_EXPO }}
-        className="relative h-[40vh] md:h-[60vh]"
-      >
-        <img
-          src="/about-newsroom.jpg"
-          alt="The AYS newsroom at London HQ — journalists at shared desks beneath a wall of world clocks"
-          loading="lazy"
-          className="h-full w-full object-cover"
-        />
-        <motion.div
-          initial={reduce ? false : { opacity: 0, x: -16 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.5, ease: EASE_OUT_EXPO }}
-          className="absolute bottom-4 left-4 bg-surface/90 px-3.5 py-2 font-mono text-[11.5px] text-ink backdrop-blur-sm md:bottom-6 md:left-6"
-        >
-          The AYS newsroom, London HQ — 06:12 GMT.
-        </motion.div>
-      </motion.div>
       <div className="mx-auto max-w-ays px-4 py-14 md:px-6">
         <Stagger stagger={0.15} className="grid grid-cols-1 gap-8 sm:grid-cols-3">
           {NEWSROOM_STATS.map((s, i) => (
@@ -379,12 +349,12 @@ function LeadershipSection() {
                   viewport={{ once: true, margin: '0px 0px -15% 0px' }}
                   transition={{ duration: 0.7, ease: EASE_OUT_EXPO }}
                 >
-                  <img
+                  {l.portrait && <img
                     src={l.portrait}
                     alt={l.name}
                     loading="lazy"
                     className="aspect-square w-full object-cover grayscale-[20%] transition-[filter] duration-300 group-hover:grayscale-0"
-                  />
+                  />}
                 </motion.span>
                 <span className="mt-4 block font-display text-[17px] font-bold leading-tight transition-colors duration-150 group-hover:text-blue">
                   {l.name}
@@ -403,7 +373,7 @@ function LeadershipSection() {
             <>
               <DialogHeader>
                 <div className="flex items-center gap-4">
-                  <img src={selected.portrait} alt="" className="h-16 w-16 shrink-0 object-cover" />
+                  {selected.portrait && <img src={selected.portrait} alt="" className="h-16 w-16 shrink-0 object-cover" />}
                   <div className="text-left">
                     <DialogTitle className="font-display text-[20px] font-bold leading-tight">{selected.name}</DialogTitle>
                     <div className="mt-1 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-3">{selected.title}</div>

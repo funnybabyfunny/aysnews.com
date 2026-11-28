@@ -75,7 +75,7 @@ export interface Leader {
   name: string
   title: string
   mandate: string
-  portrait: string
+  portrait?: string
   slug: string
   bio: string[]
 }
@@ -85,7 +85,6 @@ export const LEADERSHIP: Leader[] = [
     name: 'Maria Okafor',
     title: 'Editor-in-Chief',
     mandate: 'Final word on everything AYS publishes.',
-    portrait: '/leader-1.png',
     slug: 'maria-okafor',
     bio: [
       'Maria Okafor founded AYS in 2023 after fifteen years on international wires, most recently as deputy world editor of a global news agency. She has led coverage of three technology platform shifts — mobile, cloud and now machine intelligence.',
@@ -97,7 +96,6 @@ export const LEADERSHIP: Leader[] = [
     name: 'James Whitfield',
     title: 'Executive Editor, Standards',
     mandate: 'Owns the Editorial Code, sourcing and corrections.',
-    portrait: '/leader-2.png',
     slug: 'james-whitfield',
     bio: [
       'James Whitfield spent three decades in newspaper and wire standards roles before joining AYS at launch. He wrote the first draft of the AYS Editorial Code and updates it quarterly as the coverage terrain shifts.',
@@ -109,7 +107,6 @@ export const LEADERSHIP: Leader[] = [
     name: 'Dr. Priya Raman',
     title: 'Head of AI Verification',
     mandate: 'Leads AYS Verify and evaluation auditing.',
-    portrait: '/leader-3.png',
     slug: 'priya-raman',
     bio: [
       'Dr. Priya Raman joined AYS from a machine-learning research lab, where she worked on evaluation methodology. At AYS she built the verification desk that debunked its first viral hoax in 41 minutes.',
@@ -121,7 +118,6 @@ export const LEADERSHIP: Leader[] = [
     name: 'Lucas Meyer',
     title: 'Global Head of Video',
     mandate: 'Runs AYS TV and documentary output.',
-    portrait: '/leader-4.png',
     slug: 'lucas-meyer',
     bio: [
       'Lucas Meyer launched AYS TV in 2024 after a decade producing international broadcast documentaries. He oversees the live channel, the Frontline and Decode strands, and AYS’s audio briefings.',
@@ -143,7 +139,6 @@ export const TIMELINE: Milestone[] = [
     date: '2023 · FEB',
     title: 'AYS founded in a two-desk London office by three wire veterans',
     body: 'A shared conviction that AI coverage needed wire-service discipline: timestamps, datelines, corrections and no hype.',
-    image: '/history-launch.jpg',
   },
   {
     date: '2023 · SEP',

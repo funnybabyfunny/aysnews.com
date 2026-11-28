@@ -146,6 +146,22 @@ export default function Article() {
             </Reveal>
           ))}
 
+          {/* sources */}
+          {article.sources && article.sources.length > 0 && (
+            <div className="mt-10 border-t border-hairline pt-6">
+              <h2 className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">Sources</h2>
+              <ul className="mt-3 space-y-1.5">
+                {article.sources.map((s) => (
+                  <li key={s.url} className="font-serif text-[15px] leading-[1.5] text-ink-2">
+                    <a href={s.url} target="_blank" rel="noopener nofollow" className="underline decoration-hairline underline-offset-4 hover:text-blue">
+                      {s.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {/* tags */}
           {article.tags.length > 0 && (
             <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-hairline pt-6">

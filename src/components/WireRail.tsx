@@ -3,7 +3,7 @@ import { ArrowRight } from 'lucide-react'
 import { memo, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { articlePath } from '@/lib/data'
-import { fetchRemoteArticles, hhmm } from '@/lib/newsroom'
+import { ago, fetchRemoteArticles, hhmm } from '@/lib/newsroom'
 import type { RemoteArticle } from '@/lib/newsroom'
 import { cn } from '@/lib/utils'
 import { LiveDot } from './LiveBadge'
@@ -13,6 +13,7 @@ interface Row {
   id: string
   slug: string
   timeGMT: string
+  iso: string | null
   headline: string
 }
 
@@ -46,6 +47,7 @@ const toRow = (a: RemoteArticle): Row => ({
   id: a.id,
   slug: a.slug,
   timeGMT: hhmm(a.publishedAt ?? a.createdAt),
+  iso: a.publishedAt ?? a.createdAt,
   headline: a.headline,
 })
 
@@ -84,7 +86,7 @@ export default function WireRail({ sticky = true }: { sticky?: boolean }) {
     firstRender.current = false
   }, [])
 
-  const updated = items?.[0]?.timeGMT
+  const updated = items?.[0]?.iso ? ago(items[0].iso) : null
 
   return (
     <aside
@@ -100,7 +102,7 @@ export default function WireRail({ sticky = true }: { sticky?: boolean }) {
           The Wire <LiveDot />
         </h2>
         {updated && (
-          <span className="tabular font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">Updated {updated} GMT</span>
+          <span className="tabular font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3" title="Times shown in Istanbul time (GMT+3)">Updated {updated}</span>
         )}
       </div>
 
