@@ -1,0 +1,49 @@
+{
+  "headline": "DWP confirms cyber attack took UK pensions and benefits systems offline",
+  "standfirst": "The UK Department for Work and Pensions says a cyber attack, not an accident, forced its online pensions and benefits services offline; payments continue.",
+  "summary": "The UK Department for Work and Pensions says a cyber attack, not an accident, forced its online pensions and benefits services offline; payments continue.",
+  "category": "technology",
+  "kicker": "UK CYBER ATTACK",
+  "tags": [
+    "DWP",
+    "Department for Work and Pensions",
+    "Cyber attack",
+    "Universal Credit",
+    "State pension",
+    "National Cyber Security Centre",
+    "United Kingdom"
+  ],
+  "city": "LONDON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "publishedAt": "2026-11-28T16:55:31Z",
+  "sources": [
+    {
+      "name": "BBC Breaking News on X: UK government confirms cyber attack forced pension and benefits systems offline",
+      "url": "https://x.com/BBCBreaking/status/2126718456703648141"
+    },
+    {
+      "name": "BBC News: DWP confirms cyber attack on pensions and benefits services",
+      "url": "https://www.bbc.com/news/articles/cmlyeqd14d7qo"
+    },
+    {
+      "name": "GOV.UK: Temporary disruption to some DWP online services",
+      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+    },
+    {
+      "name": "The Guardian: DWP 'cyber incident' knocks almost all pensions and benefits systems offline",
+      "url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline"
+    }
+  ],
+  "body": [
+    "The UK government has confirmed that the incident which forced the Department for Work and Pensions (DWP) to take its online pensions and benefits systems offline was a cyber attack, the BBC reported on Saturday.",
+    "A DWP spokesperson told the BBC that the department's team and specialist cyber experts were continuing to investigate a cyber attack on its systems. Online benefits and pensions services were still down on Saturday morning.",
+    "The department took its public portal offline late on Thursday after detecting unusual activity, according to The Guardian. That left people unable to check a state pension, apply for disability benefits or claim universal credit online on Friday. In a notice on GOV.UK, the DWP said it had taken some online services offline as a precaution after identifying a cyber incident, and that it was working with the National Cyber Security Centre and the Government Cyber Coordination Centre to restore them.",
+    "The government says regular benefit and pension payments are not affected and will be paid as normal. The BBC reported that some claimants had seen delays, but that the department believes those delays were not linked to the incident. The DWP has said no one will face a sanction for failing to meet conditions while systems are unavailable, and has urged people to call their usual benefit helpline if they need urgent help.",
+    "The department also warned claimants to watch for scams exploiting the outage, stressing that it will never ask people for personal information by text or email.",
+    "Work and Pensions Secretary Pat McFadden said the priority in such an incident was to take systems offline early to protect them, investigate the cause and keep payments flowing, The Guardian reported. DWP insiders told the paper internal systems were restored on Friday, but a backlog of manual payments running into tens of thousands could need processing.",
+    "Downing Street had said there was no evidence that customer data had been lost or that other departments had been targeted, according to The Guardian. The incident came days after the government warned of an increased risk of Russian sabotage attacks in the UK, though no one has been publicly blamed for the attack.",
+    "Dame Chi Onwurah, who chairs the Commons science and technology committee, called the outage a wake-up call for government and public bodies, The Guardian reported. The DWP has not said when online services will be fully restored."
+  ]
+}
