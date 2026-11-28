@@ -1,0 +1,48 @@
+{
+  "headline": "Magnitude 5.0 earthquake strikes off Manhattan Beach, shaking Los Angeles; no damage reported",
+  "standfirst": "A magnitude 5.0 earthquake struck off the coast of Manhattan Beach on Saturday morning, followed by several aftershocks, the US Geological Survey said.",
+  "summary": "A magnitude 5.0 earthquake struck off the coast of Manhattan Beach on Saturday morning, followed by several aftershocks, the US Geological Survey said.",
+  "category": "science",
+  "kicker": "CALIFORNIA EARTHQUAKE",
+  "tags": [
+    "Los Angeles earthquake",
+    "Manhattan Beach",
+    "USGS",
+    "Southern California",
+    "California earthquake",
+    "Earthquake today"
+  ],
+  "city": "LOS ANGELES",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "image": {
+    "url": "/uploads/los-angeles-earthquake-magnitude-5-manhattan-beach.jpg",
+    "caption": "File photo: Manhattan Beach Pier in Los Angeles County, California.",
+    "credit": "FASTILY via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-11-28T17:55:35Z",
+  "sources": [
+    {
+      "name": "CBS News on X: preliminary 5.0-magnitude earthquake rocks Southern California",
+      "url": "https://x.com/CBSNews/status/2126735584769016177"
+    },
+    {
+      "name": "USGS event page: M 5.0 - 6 km WSW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+    },
+    {
+      "name": "CBS News Los Angeles: Los Angeles hit by 5.0 magnitude earthquake",
+      "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
+    }
+  ],
+  "body": [
+    "A magnitude 5.0 earthquake struck off the coast of Los Angeles County on Saturday morning, rattling homes across the region and sending shaking down the Southern California coastline, according to the US Geological Survey.",
+    "The quake hit at about 9:30 a.m. local time (17:30 GMT) roughly 6 kilometres west-southwest of Manhattan Beach, in Santa Monica Bay, the USGS said. CBS News Los Angeles reported that it was about 5.6 miles deep. Early estimates had put the magnitude at 4.7 before the USGS revised its reviewed figure to 5.0.",
+    "At least three aftershocks followed within minutes, with preliminary magnitudes of 3.0, 2.5 and 2.4, according to USGS data. The agency's automatic impact assessment issued a green alert, its lowest level, which indicates a low likelihood of casualties or significant damage.",
+    "No injuries or damage had been reported in the first hours after the quake, CBS News Los Angeles said. Residents along the coast, from the South Bay toward Orange County, reported feeling the tremor.",
+    "Earthquakes of around magnitude 5 are felt widely in densely populated Southern California but rarely cause serious harm when centred offshore. The Los Angeles basin sits among a network of active faults, and the region experiences many small quakes each day. The USGS listed more than 100 earthquakes in or near California in the 24 hours before Saturday's event, most too small to be felt.",
+    "Seismologists generally caution that any moderate earthquake carries a small chance of being a foreshock to a larger event, and that aftershocks can continue for days. Residents are advised to keep emergency supplies ready and to follow guidance from local authorities.",
+    "Magnitudes and locations may be refined further as the USGS reviews more data."
+  ]
+}
