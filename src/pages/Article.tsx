@@ -119,7 +119,7 @@ export default function Article() {
           <figure className="mx-auto mt-8 max-w-[900px]">
             <ImageWipe duration={0.8}>
               <div className="overflow-hidden" style={{ aspectRatio: '16/9' }}>
-                <img src={article.image.url} alt={article.image.caption || article.headline} loading="eager" className="h-full w-full object-cover" />
+                <img src={article.image.url} alt={article.image.caption || article.headline} loading="eager" width={1600} height={900} className="h-full w-full object-cover" />
               </div>
             </ImageWipe>
             {(article.image.caption || article.image.credit) && (
@@ -173,7 +173,7 @@ export default function Article() {
                       <Link to={articlePath(r.slug)} className="group block">
                         {r.image?.url && (
                           <div className="overflow-hidden" style={{ aspectRatio: '3/2' }}>
-                            <img src={r.image.url} alt={r.headline} loading="lazy" className="h-full w-full object-cover transition-transform duration-500 ease-out-expo group-hover:scale-[1.05]" />
+                            <img src={r.image.url} alt={r.headline} loading="lazy" width={800} height={500} className="h-full w-full object-cover" />
                           </div>
                         )}
                         <h3 className={cn('font-display text-[16px] font-bold leading-[1.28] text-ink', r.image?.url && 'mt-3')}>

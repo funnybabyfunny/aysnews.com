@@ -69,7 +69,7 @@ module.exports = {
         },
       },
       fontFamily: {
-        display: ["Archivo", "Inter", "system-ui", "sans-serif"],
+        display: ["Newsreader", "Georgia", "serif"],
         serif: ["Newsreader", "Georgia", "serif"],
         sans: ["Inter", "system-ui", "sans-serif"],
         mono: ["'IBM Plex Mono'", "ui-monospace", "SFMono-Regular", "monospace"],

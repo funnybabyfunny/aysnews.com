@@ -147,6 +147,8 @@ const shell = (route) => {
 const pages = {
   '/': 'index.html',
   '/about': 'about.html',
+  '/standards': 'standards.html',
+  '/desk': 'desk.html',
   '/topics/latest': 'topics/latest.html',
 }
 for (const c of store.listCategories()) {

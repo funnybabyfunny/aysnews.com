@@ -4,6 +4,8 @@ import Home from '@/pages/Home'
 import Article from '@/pages/Article'
 import Section from '@/pages/Section'
 import About from '@/pages/About'
+import Standards from '@/pages/Standards'
+import Desk from '@/pages/Desk'
 import { SectionStub } from '@/pages/stubs'
 
 /**
@@ -19,6 +21,8 @@ export default function App() {
         <Route path="topics/:topic" element={<Section />} />
         <Route path="section/:topic" element={<Section />} />
         <Route path="about" element={<About />} />
+        <Route path="standards" element={<Standards />} />
+        <Route path="desk" element={<Desk />} />
         <Route path="*" element={<SectionStub />} />
       </Route>
     </Routes>

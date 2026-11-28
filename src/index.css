@@ -1,3 +1,8 @@
+@font-face{font-family:Newsreader;src:url("/fonts/Newsreader.ttf") format("truetype");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:Newsreader;src:url("/fonts/Newsreader-Italic.ttf") format("truetype");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url("/fonts/Inter.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:Inter;src:url("/fonts/Inter-Italic.ttf") format("truetype");font-weight:100 900;font-style:italic;font-display:swap}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -11,9 +16,9 @@
     --ink-2: #43464E;
     --ink-3: #6E727B;
     --hairline: #E6E5E0;
-    --blue: #0038FF;
-    --blue-hover: #0A2CC7;
-    --red: #E4002B;
+    --blue: #C70000;
+    --blue-hover: #9E0000;
+    --red: #C70000;
     --up: #0E7A45;
     --down: #D7263D;
     --cyan: #00B8CC;
@@ -39,7 +44,7 @@
     --card-foreground: 225 15% 6%;
     --popover: 0 0% 100%;
     --popover-foreground: 225 15% 6%;
-    --primary: 226 100% 50%;
+    --primary: 0 100% 39%;
     --primary-foreground: 0 0% 100%;
     --secondary: 40 6% 94%;
     --secondary-foreground: 225 15% 6%;
@@ -51,7 +56,7 @@
     --destructive-foreground: 0 0% 98%;
     --border: 45 7% 89%;
     --input: 45 7% 89%;
-    --ring: 226 100% 50%;
+    --ring: 0 100% 39%;
     --radius: 0.25rem;
     color-scheme: light;
   }
@@ -140,7 +145,7 @@
 
 @layer utilities {
   .font-display {
-    font-family: 'Archivo', 'Inter', sans-serif;
+    font-family: Newsreader, Georgia, serif;
   }
   .font-expanded {
     font-stretch: 125%;

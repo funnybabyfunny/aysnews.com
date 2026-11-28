@@ -90,6 +90,8 @@ function CardImage({ src, alt, ratio, eager }: { src: string; alt: string; ratio
         src={src}
         alt={alt}
         loading={eager ? 'eager' : 'lazy'}
+        width={800}
+        height={500}
         className="h-full w-full object-cover grayscale-[15%] transition-all duration-500 ease-out-expo group-hover:scale-[1.06] group-hover:grayscale-0"
       />
     </div>
@@ -190,7 +192,7 @@ export function CompactRow({
       <div className="flex items-start gap-3">
         {thumb && (
           <span className="mt-0.5 block h-12 w-[85px] shrink-0 overflow-hidden">
-            <img src={thumb} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 ease-out-expo group-hover:scale-[1.06]" />
+            <img src={thumb} alt="" loading="lazy" width={800} height={500} className="h-full w-full object-cover" />
           </span>
         )}
         <span className="min-w-0">
@@ -227,6 +229,8 @@ export function OverlayCard({
           src={image}
           alt={headline}
           loading="lazy"
+          width={800}
+          height={500}
           className="h-full w-full object-cover transition-transform duration-500 ease-out-expo group-hover:scale-[1.06]"
         />
       </div>

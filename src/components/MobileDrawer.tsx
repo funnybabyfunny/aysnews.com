@@ -4,7 +4,6 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { useNav } from '@/lib/categories'
 import { cn } from '@/lib/utils'
-import Monogram from './Monogram'
 import { EASE_OUT_EXPO } from './Reveal'
 
 /** §6.15 · Left drawer 85vw, nav links stagger 40ms, sections accordion, scrim ink/50. */
@@ -33,7 +32,7 @@ export default function MobileDrawer({ open, onClose }: { open: boolean; onClose
             aria-label="Menu"
           >
             <div className="flex items-center justify-between border-b border-hairline px-5 py-4">
-              <Monogram blockClassName="h-7 w-7 text-[13px]" />
+              <Link to="/" onClick={onClose} className="font-serif text-[20px] font-semibold text-ink" style={{ fontFamily: "Newsreader, Georgia, serif" }}>AYS News</Link>
               <button onClick={onClose} aria-label="Close menu" className="flex h-9 w-9 items-center justify-center text-ink">
                 <X className="h-5 w-5" />
               </button>

@@ -2,7 +2,6 @@ import { ArrowUp } from 'lucide-react'
 import { Link } from 'react-router'
 import { useNav } from '@/lib/categories'
 import { useSite } from '@/lib/site'
-import Monogram from './Monogram'
 import { getLenis } from './SmoothScroll'
 
 const SOCIAL = [
@@ -25,6 +24,8 @@ export default function Footer() {
     { label: 'Home', to: '/' },
     ...nav.map((n) => ({ label: n.label, to: n.path })),
     { label: 'About', to: '/about' },
+    { label: 'Editorial standards', to: '/standards' },
+    { label: 'News Desk', to: '/desk' },
   ]
   // legal/utility row — all links from the runtime-editable settings columns, flattened
   const legalLinks = site.footer.columns.flatMap((c) => c.links)
@@ -37,7 +38,12 @@ export default function Footer() {
   return (
     <footer className="bg-ink text-paper" aria-label="Footer">
       <div className="mx-auto max-w-ays px-4 pb-8 pt-12 md:px-6">
-        <Monogram blockClassName="h-9 w-9 bg-paper text-ink text-lg" barClassName="bg-paper" />
+        <Link to="/" className="font-serif text-[28px] font-semibold tracking-[-0.02em] text-paper" style={{ fontFamily: 'Newsreader, Georgia, serif' }}>
+          {site.name || 'AYS News'}
+        </Link>
+        <p className="mt-3 max-w-xl text-[13px] leading-5 text-paper/70">
+          A worldwide news agency. Awareness, Youth, Society.
+        </p>
 
         {/* primary section links */}
         <nav aria-label="Footer sections" className="mt-8">

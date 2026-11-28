@@ -61,6 +61,8 @@ function sitemapXml() {
   const urls = [
     { loc: `${SITE_URL}/`, lastmod: latest, changefreq: 'hourly', priority: '1.0' },
     { loc: `${SITE_URL}/about`, changefreq: 'monthly', priority: '0.4' },
+    { loc: `${SITE_URL}/standards`, changefreq: 'monthly', priority: '0.4' },
+    { loc: `${SITE_URL}/desk`, changefreq: 'monthly', priority: '0.4' },
     { loc: `${SITE_URL}/topics/latest`, lastmod: latest, changefreq: 'hourly', priority: '0.8' },
     ...listCategories().map((c) => ({
       loc: `${SITE_URL}/topics/${c.slug}`,
@@ -205,6 +207,10 @@ function metaForPath(rawPath) {
 
   if (reqPath === '/about')
     return { ...defaults, title: `About — ${site.name}`, description: clip(site.description) }
+  if (reqPath === '/standards')
+    return { ...defaults, title: `Editorial standards — ${site.name}`, description: clip(`How ${site.name} reports, corrects and labels its journalism.`) }
+  if (reqPath === '/desk')
+    return { ...defaults, title: `News Desk — ${site.name}`, description: clip(`The AYS News Desk byline and how correspondents are credited.`) }
 
 
   const section = reqPath.match(/^\/(?:topics|section)\/([^/]+)$/)
@@ -255,12 +261,12 @@ function metaForPath(rawPath) {
         dateModified: iso(a.updatedAt || a.publishedAt || a.createdAt),
         articleSection: a.category,
         ...(a.tags?.length ? { keywords: a.tags.join(', ') } : {}),
-        author: [{ '@type': 'Person', name: a.author || `${site.name} Staff` }],
+        author: [{ '@type': a.author && a.author !== 'AYS News Desk' && a.author !== `${site.name} Staff` ? 'Person' : 'Organization', name: a.author || 'AYS News Desk' }],
         publisher: {
           '@type': 'NewsMediaOrganization',
           name: site.name,
           url: SITE_URL,
-          logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.svg` },
+          logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo-512.png`, width: 512, height: 512 },
         },
         mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
         isAccessibleForFree: true,
@@ -300,6 +306,18 @@ function headBlock(meta) {
   lines.push(`<meta name="robots" content="${meta.noindex ? 'noindex' : 'max-image-preview:large'}"/>`)
   lines.push(`<link rel="alternate" type="application/rss+xml" title="${escAttr(site.name)}" href="${SITE_URL}/feed.xml"/>`)
   if (meta.jsonLd) lines.push(`<script type="application/ld+json">${ldJson(meta.jsonLd)}</script>`)
+  if (meta.og?.type === 'article' && meta.og.section) {
+    const crumbs = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: meta.og.section, item: `${SITE_URL}/topics/${meta.og.section}` },
+        { '@type': 'ListItem', position: 3, name: meta.title.replace(/ — .*$/, ''), item: meta.canonical },
+      ],
+    }
+    lines.push(`<script type="application/ld+json">${ldJson(crumbs)}</script>`)
+  }
   return `    ${lines.join('\n    ')}\n`
 }
 

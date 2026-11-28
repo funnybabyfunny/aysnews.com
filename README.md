@@ -18,7 +18,7 @@ There is no server, database or admin panel. Content is plain files in this repo
   "kicker": "TOPIC LABEL",
   "tags": ["Tag one", "Tag two"],
   "city": "GENEVA",
-  "author": "AYS Newsroom",
+  "author": "AYS News Desk",
   "breaking": false,
   "image": { "url": "/uploads/my-photo.jpg", "caption": "Caption", "credit": "Credit (licence)" },
   "publishedAt": "2026-11-28T09:00:00Z",
@@ -52,7 +52,10 @@ Missing files fall back to the defaults in `seo/store.mjs`.
 - `/data/*.json` — the content the app reads in the browser
 - one pre-rendered HTML page per route with title, description, canonical,
   Open Graph and JSON-LD (`/`, `/about`, `/topics/*`, `/article/*`)
-- `sitemap.xml`, `news-sitemap.xml`, `feed.xml` (RSS), `robots.txt`, `404.html`, `CNAME`
+- `sitemap.xml`, `news-sitemap.xml` (stories from the last 48 hours), `feed.xml` (RSS), `robots.txt`, `404.html`, `CNAME`
+- IndexNow key file at the site root (`public/<key>.txt`, copied into `dist/`)
+- `/standards` (editorial standards) and `/desk` (AYS News Desk byline page)
+- per-article NewsArticle + BreadcrumbList JSON-LD, Open Graph and Twitter cards
 
 ## Local development
 
