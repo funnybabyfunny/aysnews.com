@@ -64,7 +64,7 @@ export function AboutStub() {
     <Stub
       kicker="The Agency"
       title="About AYS News"
-      detail="Our mission, standards, bureaus, leadership and history — the full agency page is being assembled."
+      detail="About AYS News, and how the desk reports and corrects its journalism."
     />
   )
 }

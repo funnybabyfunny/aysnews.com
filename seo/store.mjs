@@ -33,11 +33,11 @@ const SEED_BREAKING = {
 
 /** About page content — editable by the ADMIN ONLY (never exposed over MCP). */
 const SEED_ABOUT = {
-  headline: 'Awareness. Youth. Society.',
+  headline: 'About AYS News',
   standfirst:
-    "AYS — Awareness, Youth, Society — is a worldwide news agency for the generation shaping what comes next: science, industry, politics and people. 240 journalists. Eleven bureaus. One standard: verified, or it doesn't run.",
-  stats: 'EST. 2023 · 11 BUREAUS · 6 LANGUAGES · 58 COUNTRIES',
-  email: 'tips@aysnews.com',
+    'AYS News is an independent international news desk covering world, politics, business, technology, science, sport and culture.',
+  stats: '',
+  email: 'newsroom@aysnews.com',
   standards: [
           {
                 "id": "accuracy",
@@ -73,9 +73,9 @@ const SEED_SETTINGS = {
   shortName: 'AYS',
   initial: 'A',
   tagline: 'Awareness · Youth · Society',
-  description: 'AYS — Awareness, Youth, Society. Independent journalism for a connected world.',
+  description: 'AYS News is an independent international news desk covering world, politics, business, technology, science, sport and culture.',
   footer: {
-    microline: 'Est. 2026 · Geneva · 6 editions',
+    microline: 'Independent international news',
     note: 'AYS is not responsible for the content of external sites.',
     columns: [
       {

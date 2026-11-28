@@ -42,9 +42,9 @@ export const DEFAULT_SITE: SiteSettings = {
   shortName: 'AYS',
   initial: 'A',
   tagline: 'Awareness · Youth · Society',
-  description: 'AYS — Awareness, Youth, Society. Independent journalism for a connected world.',
+  description: 'AYS News is an independent international news desk covering world, politics, business, technology, science, sport and culture.',
   footer: {
-    microline: 'Est. 2026 · Geneva · 6 editions',
+    microline: 'Independent international news',
     note: 'AYS is not responsible for the content of external sites.',
     columns: [
       {

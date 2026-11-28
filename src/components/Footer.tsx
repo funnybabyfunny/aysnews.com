@@ -42,7 +42,7 @@ export default function Footer() {
           {site.name || 'AYS News'}
         </Link>
         <p className="mt-3 max-w-xl text-[13px] leading-5 text-paper/70">
-          A worldwide news agency. Awareness, Youth, Society.
+          An independent international news desk.
         </p>
 
         {/* primary section links */}
