@@ -57,7 +57,6 @@ export const DEFAULT_SITE: SiteSettings = {
           { label: 'Accessibility Help', to: '/about' },
           { label: 'Contact AYS', to: '/about' },
           { label: 'Advertise with us', to: '/about' },
-          { label: 'AYS Verify', to: '/about' },
           { label: 'Help & FAQs', to: '/about' },
           { label: 'Content Index', to: '/about' },
         ],

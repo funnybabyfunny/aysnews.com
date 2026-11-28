@@ -74,10 +74,10 @@ export default function MobileDrawer({ open, onClose }: { open: boolean; onClose
                       transition={{ duration: 0.3, ease: EASE_OUT_EXPO }}
                       className="overflow-hidden"
                     >
-                      {['About', 'AYS Verify', 'Standards', 'Corrections', 'Contact'].map((s) => (
-                        <li key={s}>
-                          <Link to="/about" onClick={onClose} className="block py-2 text-[15px] text-ink-2 hover:text-blue">
-                            {s}
+                      {[{label:'About', to:'/about'},{label:'Editorial standards', to:'/standards'},{label:'News Desk', to:'/desk'},{label:'Contact', to:'/about'}].map((s) => (
+                        <li key={s.label}>
+                          <Link to={s.to} onClick={onClose} className="block py-2 text-[15px] text-ink-2 hover:text-blue">
+                            {s.label}
                           </Link>
                         </li>
                       ))}
