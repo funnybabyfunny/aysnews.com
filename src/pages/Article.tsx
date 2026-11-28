@@ -132,6 +132,7 @@ export default function Article() {
 
         {/* body */}
         <div className="mx-auto mt-10 max-w-[680px]">
+          <div className="space-y-6">
           {paragraphs.map((p, i) => (
             <Reveal key={i} y={12} delay={Math.min(i, 4) * 0.03}>
               <p
@@ -145,6 +146,7 @@ export default function Article() {
               </p>
             </Reveal>
           ))}
+          </div>
 
           {/* sources */}
           {article.sources && article.sources.length > 0 && (

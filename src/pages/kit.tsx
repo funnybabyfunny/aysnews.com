@@ -125,30 +125,12 @@ export interface MapDot {
   r: number
 }
 
-/** Fetches + parses public/bureau-map.svg → circle array in the 1600×800 viewBox space. */
+/** Base dot map for the bureau section. The original public/bureau-map.svg asset was never
+ *  shipped, so this returns no base dots instead of requesting a missing file (404). */
 export function useDotMap(): MapDot[] | null {
-  const [dots, setDots] = useState<MapDot[] | null>(null)
-  useEffect(() => {
-    let alive = true
-    fetch('/bureau-map.svg')
-      .then((r) => r.text())
-      .then((txt) => {
-        if (!alive) return
-        const doc = new DOMParser().parseFromString(txt, 'image/svg+xml')
-        const circles = Array.from(doc.querySelectorAll('circle')).map((c) => ({
-          x: parseFloat(c.getAttribute('cx') || '0'),
-          y: parseFloat(c.getAttribute('cy') || '0'),
-          r: parseFloat(c.getAttribute('r') || '2.6'),
-        }))
-        setDots(circles)
-      })
-      .catch(() => alive && setDots([]))
-    return () => {
-      alive = false
-    }
-  }, [])
-  return dots
+  return EMPTY_DOTS
 }
+const EMPTY_DOTS: MapDot[] = []
 
 /** Equirectangular helpers for the 1600×800 dot map. */
 export const lonToX = (lon: number) => ((lon + 180) / 360) * 1600
