@@ -1,0 +1,55 @@
+{
+  "headline": "Nasdaq and NYSE Arca start 23-hour US stock trading on December 6: what changes for investors",
+  "standfirst": "From Sunday, December 6, Nasdaq and NYSE Arca will trade US stocks 23 hours a day, five days a week, adding an overnight session from 9pm to 4am ET.",
+  "summary": "From Sunday, December 6, Nasdaq and NYSE Arca will trade US stocks 23 hours a day, five days a week, adding an overnight session from 9pm to 4am ET.",
+  "category": "business",
+  "kicker": "MARKETS",
+  "tags": [
+    "Nasdaq",
+    "NYSE Arca",
+    "23/5 trading",
+    "Overnight trading",
+    "Wall Street",
+    "DTCC",
+    "SEC"
+  ],
+  "city": "NEW YORK",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/nasdaq-nyse-arca-23-hour-us-stock-trading-december-6.jpg",
+    "caption": "File photo: the Nasdaq MarketSite in Times Square, New York.",
+    "credit": "Luis Villa del Campo from Madrid, Spain via Wikimedia Commons (CC BY 2.0)"
+  },
+  "publishedAt": "2026-11-29T03:06:48Z",
+  "sources": [
+    {
+      "name": "First Squawk on X: US stocks to move to 23-hour sessions from December 6",
+      "url": "https://x.com/FirstSquawk/status/2126874379565093058"
+    },
+    {
+      "name": "Nasdaq: What is 23/5 trading?",
+      "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading"
+    },
+    {
+      "name": "NYSE Arca regulatory memo RM-26-08: Extended hours trading for equities",
+      "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_(Arca_Equities)_(11.10.2026).pdf"
+    },
+    {
+      "name": "Simpson Thacher & Bartlett: 23/5 trading to begin in December 2026",
+      "url": "https://www.stblaw.com/further-developments-in-extended-trading-23-5-trading-to-begin-in-december-2026/"
+    }
+  ],
+  "body": [
+    "US stocks will soon trade almost around the clock on weekdays. Nasdaq and NYSE Arca are due to start 23-hour trading at 9pm ET on Sunday, December 6, according to exchange notices. The financial news account First Squawk flagged the start date on Sunday.",
+    "Nasdaq says its market will run from 9pm ET on Sunday to 8pm ET on Friday. Every weekday from 8pm to 9pm ET, trading will pause for one hour so the exchange can do system maintenance and handle corporate actions such as dividends and stock splits. Regular trading hours of 9:30am to 4pm ET stay the same, and so do the opening and closing auctions that set benchmark prices.",
+    "Until now, US equities have traded in regular hours plus pre-market trading from 4am and after-hours trading until 8pm ET. The new schedule adds an overnight block from 9pm to 4am ET. Nasdaq calls it the Night Session and NYSE Arca calls it the Overnight Session. A regulatory memo NYSE Arca issued on November 10 confirmed the December 6 start. The NYSE's main floor market will keep its usual core hours.",
+    "The US Securities and Exchange Commission approved NYSE Arca's plan for 23-hour trading on May 21, according to a November 24 client memo from law firm Simpson Thacher & Bartlett. The firm said Cboe EDGX, MEMX and 24X National Exchange also have rules in place to offer 23/5 trading.",
+    "Market plumbing has been extended to match. In June, the Depository Trust & Clearing Corporation said its National Securities Clearing Corporation would move to 24-hour clearing five days a week, Simpson Thacher noted. The securities information processors and FINRA trade reporting facilities are also extending their hours, so overnight trades will appear on the consolidated tape in real time.",
+    "The changes are meant to meet demand from investors in Asia, Europe and elsewhere who want to trade US stocks during their own daytime, and to let traders react to news as it happens. The exchanges are also competing for that global order flow.",
+    "Nasdaq and the law firm both warn that overnight trading is likely to be thin. Nasdaq expects most liquidity to stay concentrated in regular hours. Simpson Thacher said extended-hours trading has historically had lower liquidity, wider spreads and bigger price swings, and that market makers are not currently expected to take part overnight.",
+    "To limit volatility, the exchanges will apply 20% price bands overnight, according to the memo. Unlike in regular hours, there is no automatic pause when a band is hit. Instead, exchanges may declare a regulatory halt, and a stock halted overnight will not resume trading during that session.",
+    "Eligible securities include National Market System stocks, American depositary receipts and exchange-traded products. US market holidays will still be observed. Brokers decide individually whether to offer overnight access to their retail customers."
+  ]
+}
