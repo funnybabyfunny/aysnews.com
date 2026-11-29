@@ -1,0 +1,60 @@
+{
+  "headline": "Iran used SpaceX's Starlink to help wage attacks on US forces, Washington Post reports",
+  "standfirst": "A classified Pentagon update said Iran used Starlink without authorisation for command and control and drone attacks during the war, the Washington Post reported.",
+  "summary": "A classified Pentagon update said Iran used Starlink without authorisation for command and control and drone attacks during the war, the Washington Post reported.",
+  "category": "world",
+  "kicker": "IRAN WAR",
+  "tags": [
+    "Iran",
+    "Starlink",
+    "SpaceX",
+    "Elon Musk",
+    "Pentagon",
+    "Washington Post",
+    "Port Shuaiba",
+    "Starshield"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/iran-starlink-attacks-us-forces-washington-post-spacex-musk.jpg",
+    "caption": "File photo: a Starlink satellite internet dish.",
+    "credit": "Ka23 13 via Wikimedia Commons (CC BY 4.0)"
+  },
+  "publishedAt": "2026-11-29T06:54:58Z",
+  "sources": [
+    {
+      "name": "Al Arabiya English on X: Iran used Starlink in attacks on US forces, Washington Post says",
+      "url": "https://x.com/AlArabiya_Eng/status/2126930358251753955"
+    },
+    {
+      "name": "The Washington Post: Iran used Elon Musk's Starlink to help wage attacks against U.S.",
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+    },
+    {
+      "name": "Fortune: Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
+      "url": "https://www.fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/"
+    },
+    {
+      "name": "The Jerusalem Post: Iran reportedly used Musk's Starlink to support attacks on US forces",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916402"
+    },
+    {
+      "name": "Der Spiegel: Iran soll Starlink bei Angriffen auf US-Truppen benutzt haben",
+      "url": "https://www.spiegel.de/ausland/iran-militaer-soll-starlink-fuer-angriffe-auf-us-truppen-genutzt-haben-a-f885d5ea-15cf-43d6-9829-062d94477d19"
+    }
+  ],
+  "body": [
+    "Iran used SpaceX's Starlink satellite internet service without authorisation to help wage attacks on US forces after the United States and Israel began striking the country in early March, The Washington Post reported on Saturday, citing people familiar with the matter.",
+    "According to the Post, a classified war update delivered to Defense Secretary Pete Hegseth over the summer briefly described Iran's use of Starlink for command and control of its forces and to oversee one-way attack drone operations, among other uses. Starlink served as an alternative means of communication after US bombing targeted Iran's conventional networks, the newspaper said, as summarised by Fortune.",
+    "Pentagon press secretary Kingsley Wilson said the department was \"not aware of the report\" to the secretary's office on the subject, according to Fortune and The Jerusalem Post. She declined to say whether Iran had used Starlink.",
+    "The Post reported that in the first week of March, SpaceX's team concluded that Iran was exploiting the service for its military campaign, which angered chief executive Elon Musk, according to two people familiar with internal company discussions.",
+    "An Iranian drone strike on a US military facility at Port Shuaiba in Kuwait on March 1 killed six US soldiers. The Post said it had not established whether Starlink was used in that attack, and the Pentagon has not made the findings of its investigation public.",
+    "Within hours of the Port Shuaiba strike, SpaceX imposed identity-verification requirements on Starlink terminals moving at more than 100 mph, people familiar with the matter told the Post. Weeks later, the company tightened controls on its sales network and paused a programme that let authorised resellers pass terminals to sub-resellers, according to the report. Sources told the newspaper it is nearly impossible to stop any public Starlink terminal from being used by US adversaries.",
+    "SpaceX did not immediately respond to requests for comment, Fortune reported.",
+    "The Post also reported that Musk was angered in early March by the Pentagon's use of Starshield, the military version of Starlink, to fly a low-cost US attack drone known as LUCAS. The Pentagon's subscription covered land-based uses rather than aerial systems, according to the report, and Reuters reported in May on a dispute between SpaceX and the military over which tier of service the drones should pay for.",
+    "The report adds to scrutiny of the role private satellite networks play in modern conflicts. SpaceX had offered free Starlink service to Iranians with terminals after authorities shut down the internet during a crackdown on protests in January, and dissidents continue to use the service to bypass state controls, Fortune noted. In Ukraine, SpaceX cut off Russian troops' access in February by disabling terminals not on an authorised whitelist."
+  ]
+}
