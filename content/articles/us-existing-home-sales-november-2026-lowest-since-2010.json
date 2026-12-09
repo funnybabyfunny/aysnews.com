@@ -1,0 +1,62 @@
+{
+  "headline": "US existing home sales fall 6.2% in November to slowest pace since 2010, NAR says",
+  "standfirst": "Sales of previously owned US homes dropped to a 3.49 million annual rate in November, down 14.7% from a year earlier, as median prices slipped.",
+  "summary": "Sales of previously owned US homes dropped to a 3.49 million annual rate in November, down 14.7% from a year earlier, as median prices slipped.",
+  "category": "business",
+  "kicker": "US HOUSING",
+  "tags": [
+    "US housing market",
+    "Existing home sales",
+    "National Association of Realtors",
+    "Mortgage rates",
+    "Lawrence Yun",
+    "Home prices"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/us-existing-home-sales-november-2026-lowest-since-2010.jpg",
+    "caption": "File photo: A house for sale in Old Jefferson, Louisiana.",
+    "credit": "Infrogmation of New Orleans via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-09T15:08:36Z",
+  "sources": [
+    {
+      "name": "The Wall Street Journal on X: home sales fell in November to lowest level since 2010",
+      "url": "https://x.com/WSJ/status/2130679876520669422"
+    },
+    {
+      "name": "CNBC on X: November home sales plunge nearly 15%",
+      "url": "https://x.com/CNBC/status/2130680281862472137"
+    },
+    {
+      "name": "FirstSquawk on X: existing home sales fell 6.2% month on month",
+      "url": "https://x.com/FirstSquawk/status/2130679334830747719"
+    },
+    {
+      "name": "CNBC: November home sales plunge nearly 15%, even as prices finally fall",
+      "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
+    },
+    {
+      "name": "National Association of Realtors: Existing-home sales (October 2026 report and release schedule)",
+      "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report"
+    },
+    {
+      "name": "Redfin: Home prices slip as sales fall to lowest level in over a decade",
+      "url": "https://www.redfin.com/news/home-prices-sales-slip/"
+    }
+  ],
+  "body": [
+    "Sales of previously owned homes in the United States fell 6.2% in November from October to a seasonally adjusted annual rate of 3.49 million units, the slowest pace since 2010, according to figures released by the National Association of Realtors (NAR) on Wednesday at 10:00 a.m. Eastern time. CNBC reported that the reading came in below analysts' expectations of 3.6 million.",
+    "Compared with November 2025, sales were down 14.7%, CNBC reported, citing the NAR data. The drop extends a slide that was already visible in October, when NAR said sales fell 5.5% month on month to a 3.75 million rate, which it described at the time as the lowest level since August 2010.",
+    "Prices also edged lower. The median price of an existing home sold in November was $409,400, down 0.1% from a year earlier, according to the NAR figures reported by CNBC. It was the second consecutive month of annual price declines after October's figure was revised down. Separately, the brokerage Redfin said on Tuesday that the median US sale price in its own data fell 0.9% year on year in November, its first annual decline in more than three years.",
+    "Supply rose but remains below what economists consider a balanced market. Total housing inventory reached 1.50 million units in November, up 4.2% from a year earlier and equal to a 5.2-month supply at the current sales pace, CNBC reported. A six-month supply is generally seen as the balance point between buyers and sellers.",
+    "Because existing-home sales are counted at closing, the November figures largely reflect contracts signed in September and October. During that period the average rate on a 30-year fixed mortgage rose sharply from the 6% range to above 7.5%, according to Mortgage News Daily data cited by CNBC. In its October report, NAR chief economist Lawrence Yun said mortgage rates had climbed to their highest levels since 2000, aside from a single month in 2023.",
+    "\"Without a doubt, 2026 will be the lowest home sales activity since 1995,\" Yun told reporters on Wednesday, according to CNBC.",
+    "The weakness was broad. Sales fell across the country but were weakest in the West, the most expensive region, and in the South, which usually sees the most activity, CNBC reported. The median time a home spent on the market rose to 39 days from 35 days in October. All-cash purchases made up about 30% of sales, while first-time buyers accounted for 31%, up from 29% in October.",
+    "The Wall Street Journal described the November data as a sign that an already stagnant housing market is weakening further.",
+    "The figures arrive on the same day the US Federal Reserve is due to announce its latest interest-rate decision, which will be closely watched by buyers and builders hoping for relief on borrowing costs. NAR is scheduled to publish its December existing-home sales report in January."
+  ]
+}
