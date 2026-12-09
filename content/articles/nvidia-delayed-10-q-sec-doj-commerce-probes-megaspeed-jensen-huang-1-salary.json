@@ -1,0 +1,58 @@
+{
+  "headline": "Nvidia files delayed 10-Q, discloses SEC, DOJ and Commerce probes and cuts Jensen Huang's pay to $1",
+  "standfirst": "Nvidia's late quarterly filing lists federal and state investigations, a review of Taiwan chip shipments that could bring material fines, and a $1 salary for Huang.",
+  "summary": "Nvidia's late quarterly filing lists federal and state investigations, a review of Taiwan chip shipments that could bring material fines, and a $1 salary for Huang.",
+  "category": "business",
+  "kicker": "NVIDIA",
+  "tags": [
+    "Nvidia",
+    "Jensen Huang",
+    "SEC",
+    "Department of Justice",
+    "Megaspeed",
+    "Export controls",
+    "Colette Kress"
+  ],
+  "city": "SANTA CLARA",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/nvidia-delayed-10-q-sec-doj-commerce-probes-megaspeed-jensen-huang-1-salary.jpg",
+    "caption": "File photo: Nvidia's headquarters in Santa Clara, California.",
+    "credit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-09T22:34:43Z",
+  "sources": [
+    {
+      "name": "CNBC on X: Nvidia says SEC, DOJ, Commerce and states investigating matters related to Megaspeed",
+      "url": "https://x.com/CNBC/status/2130790923785097693"
+    },
+    {
+      "name": "The Washington Post on X: Nvidia says it could have to restate financial statements",
+      "url": "https://x.com/washingtonpost/status/2130792151944446422"
+    },
+    {
+      "name": "WSJ on X: Nvidia to pay Jensen Huang $1 a year",
+      "url": "https://x.com/WSJ/status/2130790821876093084"
+    },
+    {
+      "name": "CNBC: Nvidia files delayed 10-Q",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    },
+    {
+      "name": "The Washington Post: Nvidia says it may owe large fines as it reviews chip shipments in Taiwan",
+      "url": "https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/"
+    }
+  ],
+  "body": [
+    "Nvidia filed its delayed quarterly report with the US Securities and Exchange Commission on Wednesday, disclosing that the SEC, the Justice Department, the Commerce Department and several states are investigating matters connected to the chipmaker, CNBC reported. In a separate filing, the company said chief executive Jensen Huang would be paid a salary of $1.",
+    "According to CNBC, the Form 10-Q says authorities are examining \"matters related to Megaspeed,\" other current or former Nvidia customers, export control compliance, Huang's relationships and actions, and decisions taken by the company's board. Nvidia also said it is reviewing deliveries of its most powerful chips to Taiwan and would self-report any breach of export rules.",
+    "\"We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties,\" Nvidia said in the filing, as quoted by CNBC, while indicating that potential fines could be material. The Washington Post reported that the company said for the first time that it was possible it could have to restate its financial statements and that large fines and penalties were \"reasonably possible.\"",
+    "In an 8-K filing, Nvidia said Huang would take a $1 salary following his reinstatement, according to CNBC and TechCrunch, which reported the reduction runs through the end of the fiscal year. Four senior executives, including chief financial officer Colette Kress and general counsel Tim Teter, will each receive $15 million in equity awards, CNBC reported. The Wall Street Journal described those awards as retention bonuses.",
+    "The filing also expanded the company's risk disclosures. \"The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks and attracted media coverage and shareholder concerns,\" Nvidia said, according to CNBC, warning that the episode could affect employee morale, investor confidence and recruiting. It also flagged investor worries about the sustainability of AI infrastructure spending and the possibility that newly issued US export controls could restrict sales.",
+    "Nvidia said last Friday that it needed a five-day extension after identifying \"material weaknesses\" in internal controls over financial reporting, tied to senior management failing to self-report relationships, CNBC reported. The company said in Wednesday's filing that those weaknesses did not lead to a misstatement of previous financials and that it had begun remediation. It was Nvidia's first late quarterly filing since September 2006, according to CNBC.",
+    "Huang resigned in November and was reinstated on 23 November. He testified in Washington last week at hearings on the company's efforts to keep its chips out of China, and the filing warned that ongoing government investigations could be costly and divert management's attention.",
+    "Nvidia shares rose about 1% in extended trading on Wednesday, CNBC reported. The stock has fallen 44% from its October record, and investors had pushed it lower this week over the missed deadline."
+  ]
+}
