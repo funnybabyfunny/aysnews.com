@@ -1,0 +1,49 @@
+{
+  "headline": "Digital euro: EU Council and Parliament agree legal framework, ban 'no cash' signs in shops",
+  "standfirst": "EU negotiators reached a political deal on 10 December to create a digital euro issued by the ECB and to oblige most shops across the EU to keep accepting cash.",
+  "summary": "EU negotiators reached a political deal on 10 December to create a digital euro issued by the ECB and to oblige most shops across the EU to keep accepting cash.",
+  "category": "business",
+  "kicker": "DIGITAL EURO",
+  "tags": [
+    "Digital euro",
+    "European Union",
+    "European Central Bank",
+    "European Parliament",
+    "Council of the EU",
+    "Cash"
+  ],
+  "city": "BRUSSELS",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/digital-euro-eu-agreement-legal-framework-cash-acceptance.jpg",
+    "caption": "File photo: euro banknotes and coins.",
+    "credit": "Santeri Viinamäki via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-10T08:10:03Z",
+  "sources": [
+    {
+      "name": "Reuters on X: EU institutions agree on legal framework for digital euro",
+      "url": "https://x.com/Reuters/status/2130931797160579534"
+    },
+    {
+      "name": "Council of the EU: Council and Parliament secure agreement on digital euro and cash safeguards",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+    },
+    {
+      "name": "European Parliament: Digital euro deal: innovation to secure sovereignty, privacy and stability",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
+    }
+  ],
+  "body": [
+    "The Council of the European Union and the European Parliament reached a political agreement on Thursday, 10 December, on the legal framework for a digital euro, alongside new rules that require shops and businesses across the EU to accept euro cash, according to statements from both institutions. Reuters also reported the deal.",
+    "The digital euro would be an electronic form of public money issued by the European Central Bank, usable across the euro area both online and offline. The Council said it would be \"a free, simple and secure way for citizens to pay for goods and services,\" and that it is meant to reduce reliance on payment infrastructure, card schemes and data storage outside the EU.",
+    "Under the deal, basic services such as opening a digital euro account, holding funds and sending and receiving payments would be free for consumers, and person-to-person payments would carry no fees, the Parliament said. Digital euro micropayments of up to 10 euros would be free of merchant service charges, and offline payments would be free of merchant and inter-bank fees for at least the first two years after launch.",
+    "Banks, e-money firms, post offices and regulated crypto-asset providers would all be able to distribute the digital euro. Most businesses would be required to accept it, with exceptions for the self-employed and for micro-enterprises that only take cash, according to the Parliament. The Council said businesses would have 18 months after the currency's first introduction to start accepting it at physical points of sale.",
+    "To protect financial stability, individual holdings would be capped. The ECB would set the limit within an overall ceiling defined by the Council, which may be reviewed every two years. The Parliament said offline payments would work through local storage on devices, similar to physical cash, and that the system would be private by design, with no ECB access to user identities.",
+    "The package also strengthens the position of physical money. The new rules effectively ban refusing cash, except in a few specific cases, and prohibit \"no cash\" signs in shops and businesses across the EU, the Council said. Member states must guarantee sufficient access to cash on their territory and draw up plans to protect that access during severe disruptions to electronic payments.",
+    "Simon Harris, Ireland's Tánaiste and finance minister, called the agreement \"truly historic\" in the Council's statement, saying it would safeguard citizens' ability to keep using cash \"while modernising the euro for the digital age.\"",
+    "The legal texts still need to be finalised and formally endorsed by both the Council and the Parliament. The Council said it will be up to the ECB to decide when the digital euro is first issued, and the Parliament said pilot testing will take place before launch."
+  ]
+}
