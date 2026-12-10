@@ -1,0 +1,55 @@
+{
+  "headline": "Changi Airport data breach: passport details of about 1.7 million passengers stolen",
+  "standfirst": "Changi Airport Group says hackers took booking-linked personal and passport data of about 1.7 million passengers from a cloud system; flights are unaffected.",
+  "summary": "Changi Airport Group says hackers took booking-linked personal and passport data of about 1.7 million passengers from a cloud system; flights are unaffected.",
+  "category": "technology",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "Changi Airport",
+    "Changi Airport Group",
+    "Singapore",
+    "Data breach",
+    "Cybersecurity",
+    "Passport data"
+  ],
+  "city": "SINGAPORE",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/changi-airport-data-breach-1-7-million-passengers-passport-data.jpg",
+    "caption": "File photo: Singapore Changi Airport seen from Jewel Changi Airport.",
+    "credit": "Nigos via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-10T12:24:17Z",
+  "sources": [
+    {
+      "name": "Bloomberg on X: Singapore's Changi Airport investigating cybersecurity incident involving data of about 1.7 million passengers",
+      "url": "https://x.com/business/status/2131001002794885529"
+    },
+    {
+      "name": "CNA: Changi Airport Group hit by cybersecurity incident; personal data of about 1.7 million passengers stolen",
+      "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226"
+    },
+    {
+      "name": "AP: Singapore's Changi Airport operator investigating data theft from 1.7 million passengers",
+      "url": "https://apnews.com/article/singapore-changi-airport-theft-passenger-data-investigating-39035cd5834fdc84438bf745aac1a262"
+    },
+    {
+      "name": "BBC: Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o"
+    }
+  ],
+  "body": [
+    "Changi Airport Group (CAG), the operator of Singapore's main international airport, said on Thursday, December 10, that it is investigating a cybersecurity incident in which the personal data of about 1.7 million passengers was stolen, including passport information linked to flight bookings.",
+    "According to the company's statement, reported by Singapore broadcaster CNA, the breach involved unauthorised access to one of CAG's cloud-based computing environments. The intrusion was detected on Sunday. CAG said the affected environment hosts support systems and that no critical airport systems were affected. Bloomberg also reported the figure of 1.7 million passengers, and AP and the BBC carried the story.",
+    "CAG said personal data tied to flight bookings, including passport information, had been exfiltrated. It said no credit card or banking details were compromised. Flight operations are continuing as normal, the company added, with no impact on flight safety or passenger travel.",
+    "The operator said it took immediate steps to contain the incident, including isolating the affected systems, and that it has informed the authorities. Its internal cybersecurity team is being supported by outside specialists, according to the statement.",
+    "CAG urged passengers to stay alert to possible identity fraud and phishing while the investigation continues. \"In particular, they should be cautious of unsolicited emails, telephone calls or messages, especially those purporting to be from airlines, airport operators or government agencies,\" the company said. It also apologised to passengers and customers for the concern caused.",
+    "The company did not say in the statement who was behind the attack or which passengers, flights or dates the stolen records cover.",
+    "Changi is one of the world's busiest international hubs and handled 69.98 million passengers in 2025, according to CNA, which means the breach touches a meaningful share of its annual traffic.",
+    "The incident is the latest in a series of attacks on the aviation sector. CNA noted that in August hackers accessed data on about 8.7 million customers of three UK airports, Manchester, London Stansted and East Midlands. In September 2025, a cyberattack on a provider of check-in and boarding systems disrupted operations at several European airports, including London Heathrow. In November, Singapore Airlines said about 46,000 booking records were accessed in a breach involving travel technology provider Amadeus, which also affected other carriers including Cathay Pacific, Malaysia Airlines and Japan Airlines.",
+    "Singapore has seen a run of other data incidents in recent weeks. Telecommunications company M1 reported a breach of customers' personal information in November, and six healthcare organisations reported cybersecurity incidents between October and November, CNA reported.",
+    "Passengers who have flown through Changi should watch for messages that claim to come from airlines, the airport or government agencies and avoid sharing personal or financial details in response. CAG has not yet said whether it will notify affected travellers individually; further details are expected as the investigation progresses."
+  ]
+}
