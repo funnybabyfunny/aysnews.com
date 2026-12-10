@@ -1,0 +1,67 @@
+{
+  "headline": "Jensen Huang apologizes for affair with suspected Chinese spy, pitches Nvidia export overhaul",
+  "standfirst": "In written testimony for a classified House Intelligence hearing, the Nvidia CEO called the affair a serious mistake and proposed keeping ownership of overseas AI systems.",
+  "summary": "In written testimony for a classified House Intelligence hearing, the Nvidia CEO called the affair a serious mistake and proposed keeping ownership of overseas AI systems.",
+  "category": "business",
+  "kicker": "NVIDIA",
+  "tags": [
+    "Jensen Huang",
+    "Nvidia",
+    "Alice Huang",
+    "House Intelligence Committee",
+    "Export controls",
+    "China",
+    "Megaspeed"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/jensen-huang-house-intelligence-apology-alice-huang-nvidia-export-overhaul.jpg",
+    "caption": "File photo: Nvidia CEO Jensen Huang speaks at Stanford University in April 2026.",
+    "credit": "Anders Eidesvik via Wikimedia Commons (CC BY 4.0)"
+  },
+  "publishedAt": "2026-12-10T18:55:16Z",
+  "sources": [
+    {
+      "name": "CNBC on X: Huang apologizes for affair, security risks",
+      "url": "https://x.com/CNBC/status/2131098604882567258"
+    },
+    {
+      "name": "CNBC on X: Huang's written testimony to House Intelligence",
+      "url": "https://x.com/CNBC/status/2131099897407402254"
+    },
+    {
+      "name": "CNBC: Nvidia CEO Jensen Huang apologizes for affair, security risks in latest congressional appearance",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+    },
+    {
+      "name": "The Washington Post: Nvidia to announce dramatic proposal to overhaul exports in Huang's testimony",
+      "url": "https://www.washingtonpost.com/technology/2026/12/10/lawmakers-probe-chinese-spying-secret-hearing-with-nvidia-ceo/"
+    },
+    {
+      "name": "Politico on X: Huang pledges to take responsibility in new testimony",
+      "url": "https://x.com/politico/status/2131098739401978266"
+    },
+    {
+      "name": "FirstSquawk on X: Huang opening remarks acknowledge diversion",
+      "url": "https://x.com/FirstSquawk/status/2131099723406971073"
+    },
+    {
+      "name": "U.S. House: Foreign CI Threats to Advanced U.S. Technology Companies (closed hearing)",
+      "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632"
+    }
+  ],
+  "body": [
+    "Nvidia chief executive Jensen Huang acknowledged that his affair with a suspected Chinese spy was \"a serious personal mistake\" that \"reflected poor judgement about security\", according to written testimony prepared for the House Permanent Select Committee on Intelligence and obtained by CNBC. Huang was due to appear before the panel on Thursday afternoon in a closed-door, classified session in Washington.",
+    "The hearing is Huang's third congressional appearance in 10 days, CNBC reported. Lawmakers are pressing him on his relationship with Alice Huang, a former executive at Singapore-based Megaspeed, and on the alleged diversion of Nvidia's advanced AI chips to China in breach of US export controls.",
+    "In the testimony, Huang also addressed how he handled his own phones and computers. \"I did not protect them the way the leader of a company like NVIDIA must. I have seen no evidence that they were compromised, but that is not the standard,\" he wrote, according to CNBC. He also acknowledged that he had held security clearances in the past and said he was working with his team to understand how they were obtained and maintained.",
+    "Opening remarks released ahead of the session also acknowledged that Nvidia chips have been diverted to China, attributing it to complex supply chains, according to market news services that posted the remarks on X.",
+    "Alongside the apology, Huang set out a significant change to how Nvidia supplies smaller overseas cloud providers. Under what he called an \"end-to-end compliance business model\", Nvidia would supply complete, integrated computer systems and keep ownership of them for their entire useful life, using chip-tracking software the company calls Fleet Intelligence. \"Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,\" Huang wrote. Those providers would have to disclose their end customers to Nvidia, CNBC reported. The Washington Post described the plan as a dramatic proposal to overhaul how the company does business in Asia.",
+    "The model is a break from Nvidia's usual approach, in which it sells chips to server makers that then sell finished machines outright to cloud operators. Some of those smaller providers are suspected of letting Chinese companies rent access to restricted hardware.",
+    "The scrutiny has intensified since Huang's appearances before House committees last week, when, according to CNBC, he said \"I do not recall\" nearly 140 times. Since then, lawmakers have released a transcript in which Nvidia general counsel Tim Teter contradicted Huang's account of when he learned the company had blocked chip sales to Megaspeed, Nvidia has disclosed multiple government investigations, and the Justice Department has unsealed an updated chip-smuggling indictment.",
+    "Representative Raja Krishnamoorthi, a member of the intelligence panel, told CNBC on Thursday that he wanted to know whether Alice Huang might have sought to influence President Donald Trump's export-control policy through the Nvidia chief, who has been a close adviser to the president.",
+    "The committee's session is classified, so details of the questioning are unlikely to be released immediately. Nvidia's proposed ownership model and any follow-up from lawmakers on Huang's security clearance status are the next points to watch."
+  ]
+}
