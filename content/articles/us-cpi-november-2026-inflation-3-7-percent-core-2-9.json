@@ -1,0 +1,53 @@
+{
+  "headline": "US inflation November 2026: CPI falls 0.1% on cheaper gasoline, annual rate 3.7% in line with forecasts",
+  "standfirst": "US consumer prices fell 0.1% in November as gasoline dropped, leaving annual inflation at 3.7% and core at 2.9%, a day after the Fed raised rates.",
+  "summary": "US consumer prices fell 0.1% in November as gasoline dropped, leaving annual inflation at 3.7% and core at 2.9%, a day after the Fed raised rates.",
+  "category": "business",
+  "kicker": "US INFLATION",
+  "tags": [
+    "CPI",
+    "US inflation",
+    "Bureau of Labor Statistics",
+    "Federal Reserve",
+    "Kevin Warsh",
+    "Consumer prices",
+    "Gasoline prices"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-10T13:34:19Z",
+  "sources": [
+    {
+      "name": "Bureau of Labor Statistics on X: CPI for all items decreases 0.1% in November; gasoline falls",
+      "url": "https://x.com/BLS_gov/status/2131019014562533816"
+    },
+    {
+      "name": "Walter Bloomberg (@DeItaone) on X: November CPI in line with expectations across major measures",
+      "url": "https://x.com/DeItaone/status/2131019078613569566"
+    },
+    {
+      "name": "First Squawk on X: US core CPI year-over-year 2.9%",
+      "url": "https://x.com/FirstSquawk/status/2131019261888119060"
+    },
+    {
+      "name": "CNBC: The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+    },
+    {
+      "name": "CNBC: The Fed hiked, now all eyes are on CPI",
+      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+    }
+  ],
+  "body": [
+    "US consumer prices fell in November, pulled lower by cheaper gasoline, while annual inflation stayed well above the Federal Reserve's 2% target, according to figures released on Thursday, December 10, by the Bureau of Labor Statistics.",
+    "The consumer price index for all items decreased 0.1% in November, the BLS said in a post on X announcing the report, adding that gasoline prices fell. Market data services reported that headline inflation stood at 3.7% compared with a year earlier, matching Wall Street's consensus forecast.",
+    "Core CPI, which strips out volatile food and energy prices, rose 0.2% on the month and 2.9% on the year, according to the same data feeds. The monthly core figure matched some market estimates but came in a touch below the 0.3% gain projected in the Dow Jones consensus cited by CNBC ahead of the release. The headline monthly decline was in line with the 0.1% fall forecasters had expected.",
+    "A monthly drop in the index would be the first negative reading since June, when the CPI fell 0.6% on a slide in gasoline and related goods, CNBC noted in its preview. In October, headline CPI rose 0.4% and core rose 0.3%. The BLS did not publish annual figures last month because the government shutdown in October 2025 limited data collection, according to CNBC.",
+    "The report lands a day after the Federal Reserve's policy committee voted unanimously on Wednesday to raise its benchmark interest rate by a quarter percentage point, its second increase this year, and signalled at least two more hikes in 2027. Fed Chairman Kevin Warsh told reporters after the decision: \"I think inflation has been elevated. But I don't believe that the inflation situation is deteriorating.\"",
+    "The rate increase drew sharp criticism from President Donald Trump, who has pressed the central bank to cut rates. In a post on Truth Social he said the Fed had \"the Inflation 'yips'\", CNBC reported.",
+    "Investors had treated the November print as the next test for the Fed's path. Ahead of the data, Kay Haigh of Goldman Sachs Asset Management told CNBC the pace of hikes in 2027 depends on whether the \"strength of the hard data continues.\" BeiChen Lin of Russell Investments said a softer-than-expected core reading could mean the tightening cycle ends this week, though futures had still pointed to further increases next year.",
+    "With headline and core readings broadly matching forecasts, attention now turns to how markets and Fed officials read the mix of falling energy costs and still-elevated underlying inflation. The Fed's next policy meeting is scheduled for early 2027."
+  ]
+}
