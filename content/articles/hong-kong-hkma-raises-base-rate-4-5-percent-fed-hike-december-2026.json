@@ -1,0 +1,57 @@
+{
+  "headline": "Hong Kong raises base rate to 4.5% after US Federal Reserve hike",
+  "standfirst": "The Hong Kong Monetary Authority lifted its base rate by 25 basis points to 4.5% on Thursday, tracking the Fed under the city's US dollar peg.",
+  "summary": "The Hong Kong Monetary Authority lifted its base rate by 25 basis points to 4.5% on Thursday, tracking the Fed under the city's US dollar peg.",
+  "category": "business",
+  "kicker": "INTEREST RATES",
+  "tags": [
+    "Hong Kong Monetary Authority",
+    "HKMA",
+    "Federal Reserve",
+    "Interest rates",
+    "Hong Kong dollar",
+    "Eddie Yue"
+  ],
+  "city": "HONG KONG",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "image": {
+    "url": "/uploads/hong-kong-hkma-raises-base-rate-4-5-percent-fed-hike-december-2026.jpg",
+    "caption": "File photo: the International Finance Centre in Hong Kong's Central district, home to the HKMA's offices.",
+    "credit": "Mstyslav Chernov via Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  "publishedAt": "2026-12-10T04:03:49Z",
+  "sources": [
+    {
+      "name": "Bloomberg on X: Hong Kong Monetary Authority raises key interest rate after Fed decision",
+      "url": "https://x.com/business/status/2130867637441700035"
+    },
+    {
+      "name": "HKMA press release: Adjustment of Base Rate",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/"
+    },
+    {
+      "name": "HKMA: Remarks after the US Fed FOMC Meeting, Eddie Yue",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/speeches/2026/12/20261210-1/"
+    },
+    {
+      "name": "CNA: Hong Kong Monetary Authority raises interest rate, tracking Fed move",
+      "url": "https://www.channelnewsasia.com/business/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-6666611"
+    },
+    {
+      "name": "South China Morning Post: Hong Kong follows US Federal Reserve with second base rate increase this year",
+      "url": "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year"
+    }
+  ],
+  "body": [
+    "The Hong Kong Monetary Authority (HKMA) raised its base rate by 25 basis points to 4.5% with immediate effect on Thursday, 10 December, hours after the US Federal Reserve lifted borrowing costs, the authority said in a statement.",
+    "The move follows the Fed's decision on Wednesday, US time, to raise the target range for the federal funds rate by a quarter of a percentage point to 4% to 4.25%. Bloomberg reported the Hong Kong increase on X shortly after the announcement, describing it as following the Fed's decision to tighten policy to tackle inflationary pressures.",
+    "Hong Kong's base rate is set by a fixed formula. According to the HKMA, it is the higher of two figures: 50 basis points above the lower end of the Fed's target range, or the average of the five-day moving averages of the overnight and one-month Hong Kong Interbank Offered Rates (HIBORs). With the Fed's lower bound now at 4%, the first measure gave 4.5%, while the HIBOR average stood at 3.14%, the authority said.",
+    "The city moves in step with US policy because the Hong Kong dollar is pegged to the US currency within a band of 7.75 to 7.85 per dollar. CNA reported that the Hong Kong dollar was trading at 7.8288 per dollar after the decision. The South China Morning Post noted that this is the second rate increase of the year for both the Fed and the HKMA, after each raised rates by a quarter point in September.",
+    "In remarks after the Fed meeting, HKMA Chief Executive Eddie Yue said the Fed's decision was in line with market expectations and reflected the committee's concerns about the inflation outlook. He said Hong Kong's monetary and financial markets continued to operate in an orderly manner.",
+    "Yue warned that a wider gap between Hong Kong dollar and US dollar interest rates could encourage carry trades, which may cause the Hong Kong dollar to gradually ease. He said the near-term path of the currency and interbank rates could still vary with local factors, including risk appetite for carry trades, capital-market activity and year-end funding demand.",
+    "Commercial lenders are not bound by the base rate. The HKMA said banks will weigh funding supply and demand, the level of interest rates and their own funding costs when deciding whether, and by how much, to adjust Hong Kong dollar deposit and lending rates. Major banks' prime-rate decisions are the next thing borrowers and mortgage holders will watch.",
+    "The authority cautioned that US rate moves remain subject to considerable uncertainty and urged the public to manage interest rate risks carefully when making financial decisions."
+  ]
+}
