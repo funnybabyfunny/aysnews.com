@@ -1,0 +1,61 @@
+{
+  "headline": "UK investigates passport data breach as hacker says he accessed immigration systems in six countries",
+  "standfirst": "Britain is urgently investigating claims by researcher Eaton Zveare that flaws in immigration systems in Nigeria and five other countries exposed passport and visa records, including of royals.",
+  "summary": "Britain is urgently investigating claims by researcher Eaton Zveare that flaws in immigration systems in Nigeria and five other countries exposed passport and visa records, including of royals.",
+  "category": "world",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "data breach",
+    "immigration systems",
+    "Eaton Zveare",
+    "Nigeria",
+    "United Kingdom",
+    "passport data",
+    "Andy Burnham",
+    "cybersecurity"
+  ],
+  "city": "LONDON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/uk-investigates-immigration-systems-breach-passport-data-six-countries.jpg",
+    "caption": "File photo: Passports from several countries.",
+    "credit": "Horizon206 via Wikimedia Commons (CC0)"
+  },
+  "publishedAt": "2026-12-11T15:17:18Z",
+  "sources": [
+    {
+      "name": "AFP on X: UK investigating claims by US-based hacker who breached immigration systems in six countries",
+      "url": "https://x.com/AFP/status/2131402403438100683"
+    },
+    {
+      "name": "NBC News on X: Nigeria confirms large-scale breach of its migration database",
+      "url": "https://x.com/NBCNews/status/2131393588114165906"
+    },
+    {
+      "name": "AFP: Hacker says posts documents of world leaders in immigration breach",
+      "url": "https://www.afp.com/en/hacker-says-posts-documents-world-leaders-immigration-breach"
+    },
+    {
+      "name": "The Guardian: UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+      "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
+    },
+    {
+      "name": "CNBC: Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+    }
+  ],
+  "body": [
+    "The British government said on Friday, December 11, that it was urgently investigating claims by a US-based security researcher that he breached online immigration systems in six countries and published what he said were passport details and visa applications of high-profile figures, including Prince Harry and former prime ministers, AFP reported.",
+    "A UK government spokesperson told AFP it was \"urgently investigating a potential breach of British nationals' data from international databases\". Prime Minister Andy Burnham told broadcasters that the alleged breach \"has implications for British security\", which he said was why the interior ministry was carrying out a review, according to AFP. \"We're not complacent in any way, shape or form,\" Burnham said, according to The Guardian.",
+    "The researcher, Eaton Zveare, said in a blog post that he had found flaws in the immigration systems of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana, and that he had disclosed his findings to those countries, AFP reported. He presented the findings at the Black Hat cybersecurity conference in London on Thursday, CNBC reported. AFP said it was not able to independently verify his claims, and CNBC said it had not independently verified the authenticity of the documents.",
+    "Zveare said Nigeria was the country most affected by his research, claiming he obtained access to 830,000 international passport applications as well as the ability to approve or deny them, AFP reported. CNBC reported that the applications spanned 54 countries and embassies. He also said he had gained access to Ethiopia's e-visa vetting platform and all 1.3 million applications, with private information attached, according to AFP. Ethiopia's government did not respond to AFP's request for comment.",
+    "Nigeria's interior minister, Olubunmi Tunji-Ojo, confirmed the breach in an interview with Nigerian broadcaster Arise News, saying it was detected in 2025 and accessed passport data from years earlier, AFP reported. \"We did what any responsible institution ought to do, which is to make sure that we patched\" the system, he said. Nigeria's immigration service said in a post on X that a 2025 cyberattack took place \"during a period of system upgrades and maintenance\", that it \"exposed vulnerabilities in the border control system\", and that the service had since \"introduced multiple layers of security\", AFP reported.",
+    "Images purporting to be the identity pages of the passports of Prince Harry, his wife Meghan Markle, Microsoft co-founder Bill Gates and former UK prime ministers Boris Johnson and Tony Blair were published on Zveare's website, with sensitive personal details blurred, AFP reported. The Guardian said Prince Edward was also among those whose details were exposed, according to the researcher. Purported visa applications by French President Emmanuel Macron and Indian Prime Minister Narendra Modi were also published, AFP said.",
+    "OpenAI told AFP that its chief executive, Sam Altman, who had travelled to Nigeria more than three years ago, was affected and had replaced his passport. Representatives for Johnson and Prince Harry did not respond to AFP, and Blair's office did not comment.",
+    "In some cases, Zveare claimed he had been able to approve or deny visa applications, modify visa fees and durations, and manage deportation applications, CNBC reported. He said all the vulnerabilities he identified were now fixed after he disclosed them to the relevant authorities. \"All vulnerabilities are fixed. There is no active threat,\" he said, according to AFP.",
+    "Zveare wrote that his research \"took months and was done well before this recent AI hack wave\", but that \"AI now makes hacking like this possible in one day with little human effort\", adding that the insecurity of foreign government systems \"is now a global problem\", AFP reported.",
+    "Keith Martin, a professor of information security at Royal Holloway, University of London, told AFP the case was \"a reminder that all digital systems are at risk from cyberattacks, whether government, industrial or personal\", and that the situation \"is accentuated by AI, which can automate and probe for vulnerabilities at scale\"."
+  ]
+}
