@@ -1,0 +1,50 @@
+{
+  "headline": "India drops SIM-binding mandate that would have cut off WhatsApp, Telegram and Signal users",
+  "standfirst": "India's telecoms ministry has backed away from forcing messaging apps to stop working when a phone's SIM card is removed, asking only for 'graded' steps instead.",
+  "summary": "India's telecoms ministry has backed away from forcing messaging apps to stop working when a phone's SIM card is removed, asking only for 'graded' steps instead.",
+  "category": "technology",
+  "kicker": "INDIA TECH POLICY",
+  "tags": [
+    "India",
+    "WhatsApp",
+    "SIM binding",
+    "Meta",
+    "Telegram",
+    "Signal",
+    "Department of Telecommunications",
+    "Online fraud"
+  ],
+  "city": "NEW DELHI",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-11T02:32:39Z",
+  "sources": [
+    {
+      "name": "The Hindu on X: India drops plan mandating WhatsApp, other apps to stop when SIM card removed",
+      "url": "https://x.com/the_hindu/status/2131214750076096917"
+    },
+    {
+      "name": "The Hindu (Reuters): India drops plan mandating WhatsApp, other apps to stop when SIM card removed",
+      "url": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece"
+    },
+    {
+      "name": "CNA (Reuters): India backs down from SIM-binding rule for WhatsApp and others after industry pushback",
+      "url": "https://www.channelnewsasia.com/business/exclusive-india-backs-down-sim-binding-rule-whatsapp-and-others-after-industry-pushback-6708206"
+    },
+    {
+      "name": "The Indian Express: Govt eases SIM-binding rules for WhatsApp, Telegram, Signal users",
+      "url": "https://indianexpress.com/article/business/government-eases-sim-binding-mandate-amid-pushback-11000614/"
+    }
+  ],
+  "body": [
+    "India has dropped a plan that would have required WhatsApp and other messaging apps to stop working whenever the SIM card registered to an account is removed from the phone, according to a government letter reported by Reuters on Wednesday, December 10. The so-called SIM-binding rule had been opposed by Meta, which owns WhatsApp.",
+    "The letter from the Telecoms Ministry to the companies, dated December 10, instead asks WhatsApp and other platforms to take \"graded\" steps towards compliance, Reuters reported. Those steps include applying SIM binding to the extent technically feasible, assisting users, and showing alerts on mobile devices when an account is not bound to a SIM card.",
+    "Crucially for users, the ministry said people already using WhatsApp, Telegram, Signal and similar apps by December 31 can continue to do so even if the SIM card linked to their account is not in their phone. The ministry said that after reviewing the companies' steps and the \"feedback received\", it needed a transition that would allow \"genuine users\" to keep using the services.",
+    "The rules were introduced by the Telecoms Ministry in November 2025 as an anti-fraud measure, and platforms had until the end of 2026 to comply. Officials argued that scammers, often based overseas, were using messaging accounts tied to Indian phone numbers long after the SIM cards had been removed or deactivated, making them hard to trace.",
+    "Had the requirement taken effect on January 1, apps would have stopped working for anyone whose registered SIM was not in their handset, Reuters reported, citing industry warnings that the change could lock out millions of people, from Indians travelling abroad to those who use one account across several devices.",
+    "India is WhatsApp's largest market, with more than 500 million users. Reuters reported last week that the company had offered to apply SIM binding to only 3% to 4% of its Indian users, leading to a dispute with New Delhi. A government official told Reuters that making the rule compulsory for everyone at once risked chaos, in part because many rural users would not know what SIM binding was.",
+    "The Indian Express and The Hindu BusinessLine also reported that the government had eased the requirement for WhatsApp, Telegram and Signal users.",
+    "WhatsApp and the Telecoms Ministry did not immediately respond to Reuters' requests for comment. The letter leaves open the possibility of tighter, phased requirements later, but for now existing users are not expected to lose access to their accounts when the new year begins."
+  ]
+}
