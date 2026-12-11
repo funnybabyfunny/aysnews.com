@@ -1,0 +1,54 @@
+{
+  "headline": "US House blocks $1.15 trillion NDAA defense bill and FISA 702 renewal in 197-224 procedural vote",
+  "standfirst": "Fourteen Republicans joined Democrats to sink the rule for the annual defense bill and a FISA Section 702 renewal, amid a fight over limits on the Iran war.",
+  "summary": "Fourteen Republicans joined Democrats to sink the rule for the annual defense bill and a FISA Section 702 renewal, amid a fight over limits on the Iran war.",
+  "category": "politics",
+  "kicker": "US CONGRESS",
+  "tags": [
+    "NDAA",
+    "US House of Representatives",
+    "FISA Section 702",
+    "Iran war",
+    "Congress",
+    "Defense budget",
+    "John Thune"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/house-blocks-ndaa-1-15-trillion-defense-bill-fisa-702-rule-vote-iran.jpg",
+    "caption": "File photo: the US Capitol in Washington.",
+    "credit": "Noclip via Wikimedia Commons (Public domain)"
+  },
+  "publishedAt": "2026-12-11T03:34:03Z",
+  "sources": [
+    {
+      "name": "AFP on X: US House derails $1.15 trillion military policy bill",
+      "url": "https://x.com/AFP/status/2131228068534460497"
+    },
+    {
+      "name": "The Hill: House fails to advance rule on NDAA, FISA Section 702 renewal",
+      "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/"
+    },
+    {
+      "name": "Inside Defense: House effort to advance defense bill fails amid Iran war, FISA disputes",
+      "url": "https://insidedefense.com/insider/house-effort-advance-defense-bill-fails-amid-iran-war-fisa-disputes"
+    },
+    {
+      "name": "POLITICO: House GOP chaos tanks defense bill, FISA renewal",
+      "url": "https://www.politico.com/news/2026/12/10/house-gop-chaos-tanks-defense-bill-fisa-renewal-01204703"
+    }
+  ],
+  "body": [
+    "The US House of Representatives on Thursday, December 10, rejected a procedural rule that would have opened debate on the $1.15 trillion National Defense Authorization Act (NDAA) for fiscal year 2027 and a renewal of Section 702 of the Foreign Intelligence Surveillance Act. The rule failed 197-224, with 14 Republicans voting alongside Democrats, according to The Hill and Inside Defense.",
+    "AFP reported that Democrats demanding restrictions on the Iran war joined rebel Republicans to defeat the vote. Inside Defense said it was the second failed procedural rule vote of the day in the House.",
+    "The opposition came from two directions. Democrats have objected that the defense bill does not restrict funding for offensive military operations against Iran, Inside Defense reported. Some Republicans, meanwhile, opposed the three-year extension of Section 702, which allows the government to collect communications of foreigners located abroad, arguing it lacked additional safeguards. Progressive Democrats and members of the House Freedom Caucus have argued that the government should need a warrant to access information on Americans swept up under the program.",
+    "The Republicans who crossed the aisle included Andy Biggs, Lauren Boebert, Thomas Massie, Nancy Mace, Anna Paulina Luna and Victoria Spartz, according to The Hill. Rep. Ralph Norman of South Carolina told the outlet that an agreement between GOP leaders and the rebels was to shorten the Section 702 renewal from three years to two.",
+    "The House bill matches the Trump administration's top-line defense request of $1.15 trillion. According to The Hill, it authorizes a 5% to 6% pay raise for service members, $221 billion for research and development in areas such as hypersonics and artificial intelligence, $60 billion for shipbuilding, $57 billion for aircraft and $39 billion to rebuild depleted munitions stockpiles. Congress has enacted the annual defense authorization for 65 consecutive years, Inside Defense noted.",
+    "The setback is a blow to Republican leaders who are trying to pass their priorities before Democrats take control of the House in January. Rep. Adam Smith of Washington, the ranking Democrat on the House Armed Services Committee, who has been chosen to chair the panel next year, said during a committee meeting that \"the process is as messed up as it's ever been,\" Inside Defense reported.",
+    "The Senate is also stuck. Senate Majority Leader John Thune said an effort to bundle the defense bill with a year-end package, including a continuing resolution, farm legislation and a FISA extension, failed after Democrats withheld support over Iran war funding restrictions, according to Inside Defense. Thune is now turning to a House-passed stopgap funding measure to avert a government shutdown on Friday night.",
+    "The House Rules Committee is scheduled to meet on Monday to take up the NDAA and the Section 702 renewal again."
+  ]
+}
