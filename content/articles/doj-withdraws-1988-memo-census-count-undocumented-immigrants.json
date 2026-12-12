@@ -1,0 +1,54 @@
+{
+  "headline": "Justice Department withdraws 1988 memo requiring census to count immigrants without legal status",
+  "standfirst": "The DOJ's Office of Legal Counsel said agencies should no longer rely on a 1988 memo saying the census must count people in the US illegally.",
+  "summary": "The DOJ's Office of Legal Counsel said agencies should no longer rely on a 1988 memo saying the census must count people in the US illegally.",
+  "category": "politics",
+  "kicker": "US CENSUS",
+  "tags": [
+    "US census",
+    "Justice Department",
+    "Office of Legal Counsel",
+    "Donald Trump",
+    "Immigration",
+    "Census Bureau",
+    "14th Amendment",
+    "Apportionment"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/doj-withdraws-1988-memo-census-count-undocumented-immigrants.jpg",
+    "caption": "File photo: US Census Bureau headquarters in Suitland, Maryland.",
+    "credit": "United States Census Bureau via Wikimedia Commons (Public domain)"
+  },
+  "publishedAt": "2026-12-12T04:52:05Z",
+  "sources": [
+    {
+      "name": "Reuters on X: Trump's DOJ clears path to exclude migrants without legal status from US census",
+      "url": "https://x.com/Reuters/status/2131592494932500775"
+    },
+    {
+      "name": "Reuters (via Investing.com): Trump's DOJ clears path to exclude migrants without legal status from US census",
+      "url": "https://www.investing.com/news/politics-news/trumps-doj-clears-path-to-exclude-migrants-without-legal-status-from-us-census-5082913"
+    },
+    {
+      "name": "Politico: DOJ rolls back guidance that census should count undocumented immigrants",
+      "url": "https://www.politico.com/news/2026/12/11/trump-census-undocumented-immigrants-doj-01207242"
+    },
+    {
+      "name": "US Department of Justice: Office of Legal Counsel opinions",
+      "url": "https://www.justice.gov/olc/opinions"
+    }
+  ],
+  "body": [
+    "The US Justice Department on Friday withdrew a 1988 legal opinion that said people living in the country without legal status must be counted in the decennial census, a move that could clear the way for the Trump administration to leave them out of the population count used to divide seats in the House of Representatives, Reuters and Politico reported.",
+    "The new opinion from the department's Office of Legal Counsel, which serves as guidance for federal agencies, argued that the earlier memo relied on interpretations that are now outdated. \"Given these concerns, you should not continue to rely upon the 1988 Memorandum as reflecting the current views of this Office,\" Assistant Attorney General T. Elliot Gaiser wrote, according to Reuters.",
+    "Gaiser also wrote that \"several changes in controlling law\" had cast the old advice into doubt, \"including but not limited to the Court's interpretation of what it means to be 'in' a state for the purposes of the Census,\" Politico reported. Reuters said the opinion centres on the concept of \"usual residence\", which determines where people are counted, and that the administration argued people in the country illegally lack allegiance to the United States and so should not be counted.",
+    "According to a summary of the opinion, the Office of Legal Counsel did not definitively state whether immigrants without legal status must or may be excluded, and declined to interpret the Constitution's Apportionment Clause further while census rulemaking and litigation are under way.",
+    "The 14th Amendment says House seats are to be apportioned according to \"the whole number of persons in each State\". Census results determine how the 435 House seats are shared among the states, shape the redrawing of congressional maps and steer federal funding. Reuters noted that excluding immigrants without legal status could have particularly stark effects in states with large immigrant populations, such as Texas and California.",
+    "The memo could provide legal backing for a proposal the administration released in September to narrow the census to US citizens and permanent residents, according to Reuters. In his first term, President Donald Trump tried to add a citizenship question to the 2020 census, but the Supreme Court blocked it, saying the administration had given a \"contrived\" rationale.",
+    "The next full census is due in 2030. Reuters reported that the guidance itself cannot be challenged directly in court, but the Census Bureau could face lawsuits from parties who say they were harmed if it puts the change into practice."
+  ]
+}
