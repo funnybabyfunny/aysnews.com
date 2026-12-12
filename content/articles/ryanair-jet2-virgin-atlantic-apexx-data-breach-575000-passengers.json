@@ -1,0 +1,64 @@
+{
+  "headline": "Ryanair, Jet2 and Virgin Atlantic data breach: APEXX payment hack exposes 575,000 passengers",
+  "standfirst": "A cyberattack on payment processor APEXX exposed data of about 500,000 Ryanair and 75,000 Jet2 passengers; Virgin Atlantic says about 100 customers were hit.",
+  "summary": "A cyberattack on payment processor APEXX exposed data of about 500,000 Ryanair and 75,000 Jet2 passengers; Virgin Atlantic says about 100 customers were hit.",
+  "category": "business",
+  "kicker": "AIRLINE DATA BREACH",
+  "tags": [
+    "Ryanair",
+    "Jet2",
+    "Virgin Atlantic",
+    "APEXX",
+    "Wizz Air",
+    "Data breach",
+    "Cyberattack",
+    "LOT Polish Airlines"
+  ],
+  "city": "LONDON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/ryanair-jet2-virgin-atlantic-apexx-data-breach-575000-passengers.jpg",
+    "caption": "File photo: a Ryanair Boeing 737.",
+    "credit": "Andrew Tryon via Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  "publishedAt": "2026-12-12T17:43:00Z",
+  "sources": [
+    {
+      "name": "Reuters on X: Virgin Atlantic says around 100 customers affected by payment data breach, FT reports",
+      "url": "https://x.com/Reuters/status/2131786184422576179"
+    },
+    {
+      "name": "Financial Times on X: Virgin Atlantic latest airline snared in data breach",
+      "url": "https://x.com/FT/status/2131753921248911780"
+    },
+    {
+      "name": "Bloomberg on X: Jet2 says breach at payment provider affected about 75,000 customers",
+      "url": "https://x.com/business/status/2131703118521876694"
+    },
+    {
+      "name": "Sky News on X: Half a million Ryanair passengers hit by data breach",
+      "url": "https://x.com/SkyNews/status/2131471230108569850"
+    },
+    {
+      "name": "Reuters (via Investing.com): Data breaches hit European budget airlines including Ryanair and Jet2",
+      "url": "https://www.investing.com/news/stock-market-news/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-5083597"
+    },
+    {
+      "name": "BBC News: Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.com/news/articles/cwgkl47djn35o"
+    }
+  ],
+  "body": [
+    "The personal data of more than 575,000 airline passengers was exposed in a cyberattack on APEXX, a London-based payment processor used by several European carriers, with Virgin Atlantic on Saturday becoming the latest airline to confirm its customers were affected.",
+    "Ryanair said on Friday that the breach at APEXX involved the names, contact details and booking references of about 500,000 passengers, but no payment information, Reuters reported. \"This incident occurred within APEXX's systems and did not affect Ryanair's own IT systems,\" the Irish airline said, adding that it was notifying all affected customers. Ryanair said APEXX was not processing its payments while the incident was investigated and that it had informed data protection authorities.",
+    "Jet2 said about 75,000 of its customers were caught up in the same breach. In a statement to the BBC, the British carrier said 23 customers had their payment details accessed and that all of them had been contacted.",
+    "Virgin Atlantic said on Saturday that about 100 of its customers were affected, the Financial Times first reported. A spokesperson told the BBC that no payment information had been compromised and that APEXX handles less than 1% of the airline's transactions.",
+    "APEXX told the BBC it had \"recently identified a security incident affecting part of our systems\" and that the incident was \"quickly contained\". \"Our services continue to operate as normal,\" the company said. It was not clear who was behind the attack, according to Reuters.",
+    "Separately, Hungary-based Wizz Air said it had detected unauthorised access to several customer accounts on Thursday, exposing email addresses but not passwords or payment card details. The airline did not say how many accounts were affected and advised customers to change their passwords.",
+    "The incidents add to a run of breaches across the travel industry. Polish Aviation Group, the parent of LOT Polish Airlines, said on Saturday that an external service provider handling the carrier's claims had been hit by a cyberattack that led to a data breach, Reuters reported. Earlier this week Singapore's Changi Airport said passport and booking data of about 1.7 million passengers had been stolen, and in October airlines including Cathay Pacific and Japan Airlines disclosed data exposure linked to the reservations software provider Amadeus.",
+    "Outside aviation, hotel chain Premier Inn, owned by Whitbread, said it was investigating unauthorised access to guest booking information, which it told the BBC was unrelated to the APEXX breach, while the UK classifieds site Gumtree also reported a cyber-security incident on Friday.",
+    "Affected airlines say they are contacting customers directly. Passengers who booked with the carriers involved are advised to watch for phishing messages that use their booking details, since names, contact information and booking references can be used to make fraudulent emails or calls look genuine."
+  ]
+}
