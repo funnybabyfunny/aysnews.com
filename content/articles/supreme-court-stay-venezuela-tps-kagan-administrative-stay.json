@@ -1,0 +1,51 @@
+{
+  "headline": "Supreme Court pauses ruling that would restore TPS for Venezuelans while justices weigh Trump appeal",
+  "standfirst": "Justice Elena Kagan issued an administrative stay of a 9th Circuit ruling that would revive Temporary Protected Status for hundreds of thousands of Venezuelans.",
+  "summary": "Justice Elena Kagan issued an administrative stay of a 9th Circuit ruling that would revive Temporary Protected Status for hundreds of thousands of Venezuelans.",
+  "category": "politics",
+  "kicker": "US IMMIGRATION",
+  "tags": [
+    "Supreme Court",
+    "Temporary Protected Status",
+    "Venezuela",
+    "Elena Kagan",
+    "Trump administration",
+    "Immigration",
+    "9th Circuit"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/supreme-court-stay-venezuela-tps-kagan-administrative-stay.jpg",
+    "caption": "File photo: the US Supreme Court building in Washington, D.C.",
+    "credit": "Photo by Mr. Kjetil Ree. via Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  "publishedAt": "2026-12-12T03:50:55Z",
+  "sources": [
+    {
+      "name": "ABC News on X: Supreme Court stays ruling that would reinstate TPS for Venezuelans",
+      "url": "https://x.com/ABC/status/2131593698467045389"
+    },
+    {
+      "name": "ABC News: Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelan immigrants",
+      "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597"
+    },
+    {
+      "name": "SCOTUSblog: Supreme Court temporarily pauses lower court ruling on protections for Venezuelan nationals",
+      "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/"
+    }
+  ],
+  "body": [
+    "The US Supreme Court on Friday temporarily paused a lower court ruling that would have reinstated Temporary Protected Status (TPS) for hundreds of thousands of Venezuelan immigrants, giving the justices time to consider the Trump administration's emergency appeal, ABC News and SCOTUSblog reported.",
+    "Justice Elena Kagan, who handles emergency applications from the 9th US Circuit Court of Appeals, issued an administrative stay on Friday afternoon. She ordered the TPS holders who brought the case to respond to the government's request by noon Eastern time on Friday, December 18, according to SCOTUSblog.",
+    "An administrative stay is not a decision on the merits. ABC News described it as a pause meant to preserve the status quo while the court considers the dispute, with a binding ruling expected after the December 18 deadline.",
+    "The order follows a ruling on Tuesday in which a 9th Circuit panel again upheld a decision by US District Judge Edward Chen in San Francisco, finding that the administration unlawfully ended the TPS extension for Venezuela that had been issued by then-Homeland Security Secretary Alejandro Mayorkas. Without intervention, Chen's order was due to take effect again on December 15.",
+    "In its filing on Thursday, the administration asked the justices either to reverse the 9th Circuit outright or at least to pause its ruling. Solicitor General D. John Sauer wrote that the appeals court decision was \"so obviously wrong that it cries out for summary reversal\", SCOTUSblog reported.",
+    "Sauer argued that reviving the program would be \"enormously disruptive\", telling the court that during the nineteen months TPS was not in effect the Department of Homeland Security had terminated work authorisations, placed people in removal proceedings, secured removal orders and detained thousands pending those proceedings.",
+    "TPS allows nationals of countries deemed unsafe because of armed conflict, natural disaster or other extraordinary conditions to live and work in the United States. Mayorkas designated Venezuela in 2021, citing a severe humanitarian emergency, redesignated it in 2023 and in 2025 extended it through October 2026.",
+    "The legal fight has already reached the Supreme Court several times. In October 2025 the justices paused Chen's earlier order, allowing the government to proceed with deportations while litigation continued. In June, in a case over TPS for Syria and Haiti, the court ruled 6-3 that courts generally cannot review the homeland security secretary's decisions to designate or end a country's TPS status, and it later sent the Venezuela case back to the 9th Circuit to reconsider.",
+    "The 9th Circuit said on Tuesday that the Supreme Court's reading of the law's judicial review bar did not stop it from considering claims that Congress never gave the secretary the power to take the challenged actions. The justices are expected to act on the government's request after the challengers file their response next week."
+  ]
+}
