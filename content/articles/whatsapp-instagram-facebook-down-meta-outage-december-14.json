@@ -1,0 +1,64 @@
+{
+  "headline": "WhatsApp, Instagram and Facebook down: Meta outage hits users worldwide",
+  "standfirst": "Users from Singapore and Australia to the UAE and the US report problems with WhatsApp, Instagram, Facebook and Messenger, according to Downdetector.",
+  "summary": "Users from Singapore and Australia to the UAE and the US report problems with WhatsApp, Instagram, Facebook and Messenger, according to Downdetector.",
+  "category": "technology",
+  "kicker": "META OUTAGE",
+  "tags": [
+    "WhatsApp down",
+    "Instagram down",
+    "Facebook down",
+    "Meta outage",
+    "Messenger",
+    "Downdetector"
+  ],
+  "city": "SINGAPORE",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-14T05:24:41Z",
+  "sources": [
+    {
+      "name": "NDTV on X: Meta outage, WhatsApp, Instagram, Facebook down for many users",
+      "url": "https://x.com/ndtv/status/2132338960076873879"
+    },
+    {
+      "name": "The Jerusalem Post on X: Instagram, Facebook, Muse and WhatsApp down for thousands",
+      "url": "https://x.com/Jerusalem_Post/status/2132341104271855690"
+    },
+    {
+      "name": "FirstSquawk on X: US users report disruptions across Meta apps, per Downdetector",
+      "url": "https://x.com/FirstSquawk/status/2132331242129612997"
+    },
+    {
+      "name": "The Straits Times: WhatsApp users report service outage",
+      "url": "https://www.straitstimes.com/singapore/whatsapp-users-report-service-outage-facebook-instagram-muse-reportedly-affected-too"
+    },
+    {
+      "name": "7NEWS: Meta outage hits Instagram, Facebook and WhatsApp",
+      "url": "https://7news.com.au/news/meta-outage-hits-instagram-facebook-and-whatsapp-as-users-report-issues-c-23296224"
+    },
+    {
+      "name": "Gulf News: WhatsApp, Instagram and Facebook UAE users report outage",
+      "url": "https://gulfnews.com/technology/whatsapp-instagram-and-facebook-users-report-outage-1.500782715"
+    },
+    {
+      "name": "The Indian Express: Facebook, WhatsApp and Instagram down for several users",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/facebook-whatsapp-instagram-down-downdetector-shows-spike-in-outage-reports-11004757/"
+    },
+    {
+      "name": "Crypto Briefing: US users report disruptions across Instagram, Facebook, Messenger and WhatsApp",
+      "url": "https://cryptobriefing.com/us-users-report-meta-app-disruptions/"
+    }
+  ],
+  "body": [
+    "Users in Asia, the Middle East, Australia, the United States and Europe reported problems with Meta's WhatsApp, Instagram, Facebook and Messenger on Monday, 14 December, according to outage tracker Downdetector and several news outlets. WhatsApp was trending worldwide on X as the disruption spread.",
+    "In Singapore, more than 3,000 people reported problems with WhatsApp at midday, with reports peaking at 3,894 at about 12.34pm local time (04:34 GMT), The Straits Times reported. Downdetector also showed reports for Instagram, Facebook and Meta's Muse at the same time, the paper said. The first reports in Singapore came in at about 11.49am.",
+    "In Australia, 7NEWS said users began reporting problems from about 3pm AEDT, including messages failing to send, content not loading, and trouble sending photos and voice messages on Instagram. Gulf News reported problems for users in the United Arab Emirates, where some Facebook users could not publish posts and Instagram users saw a \"Something went wrong\" error when loading their feeds. The Indian Express and NDTV reported problems for users in India.",
+    "In the United States, Downdetector logged more than 14,000 reports of problems with Instagram, over 7,500 for Facebook and about 1,600 for WhatsApp, according to Crypto Briefing. Many of the US complaints concerned uploading and sending photos, videos and other media.",
+    "Downdetector figures are based on crowdsourced user reports and do not by themselves show how many people were affected or what caused the problem. None of the outlets cited a statement from Meta on the cause or the expected recovery time.",
+    "The disruption came on the same day as a separate global outage at Microsoft's Azure cloud platform, which grounded hundreds of IndiGo flights in India. The Indian Express said it was not clear whether the two incidents were linked. Microsoft said the Azure problems stemmed from failures in server-management software, not a cyberattack, and later reported that its services were running without detected issues and that customers faced no risk of data loss.",
+    "7NEWS noted that the Meta outage came amid a string of cyberattacks on major Australian businesses in recent days, but said there was no evidence linking it to those incidents.",
+    "WhatsApp, Instagram, Facebook and Messenger have billions of users between them, and many people and small businesses depend on them for messaging, customer service and sales. Meta has had several large outages in recent years, including a roughly six-hour global shutdown of its apps in October 2021."
+  ]
+}
