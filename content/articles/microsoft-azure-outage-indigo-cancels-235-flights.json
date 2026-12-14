@@ -1,0 +1,54 @@
+{
+  "headline": "Microsoft Azure outage forces IndiGo to cancel more than 235 flights in India",
+  "standfirst": "A multi-region Azure Storage failure hit IndiGo's booking and check-in systems. The airline is offering refunds or free date changes while Microsoft restores service.",
+  "summary": "A multi-region Azure Storage failure hit IndiGo's booking and check-in systems. The airline is offering refunds or free date changes while Microsoft restores service.",
+  "category": "technology",
+  "kicker": "MICROSOFT AZURE OUTAGE",
+  "tags": [
+    "Microsoft",
+    "Azure outage",
+    "IndiGo",
+    "flight cancellations",
+    "India",
+    "Ministry of Civil Aviation",
+    "cloud computing"
+  ],
+  "city": "NEW DELHI",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/microsoft-azure-outage-indigo-cancels-235-flights.jpg",
+    "caption": "File photo: Passengers boarding an IndiGo Airbus A320neo at Guwahati airport, India, in 2019.",
+    "credit": "SlowPhoton via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-14T01:20:04Z",
+  "sources": [
+    {
+      "name": "Microsoft Azure status: Azure Storage experiencing issues across multiple regions",
+      "url": "https://azure.status.microsoft/en-us/status"
+    },
+    {
+      "name": "Times of India: Over 230 flights cancelled as IndiGo operations hit by global Microsoft outage",
+      "url": "https://timesofindia.indiatimes.com/india/indigo-flight-operations-disrupted-after-global-microsoft-outage-airline-offers-refunds-free-rescheduling/articleshow/136712545.cms"
+    },
+    {
+      "name": "CNBC TV18: IndiGo lists flights cancelled as Microsoft Azure outage impacts IT systems",
+      "url": "https://www.cnbctv18.com/business/aviation/indigo-service-outage-flights-cancelled-it-systems-impacted-microsoft-azure-issue-moca-advisory-20053730.htm"
+    },
+    {
+      "name": "@FirstSquawk on X: IndiGo warns of schedule adjustments as global Microsoft outage continues",
+      "url": "https://x.com/FirstSquawk/status/2132278234343755847"
+    }
+  ],
+  "body": [
+    "India's largest airline, IndiGo, cancelled more than 235 flights on Monday, 14 December, after a global Microsoft Azure outage disrupted its systems and online services, according to the airline's published list of cancelled flights as reported by the Times of India. CNBC TV18 put the figure at at least 200 earlier in the morning, and the airline said the list would be updated regularly.",
+    "In a post on X, IndiGo said it was \"currently experiencing intermittent technical issues due to a global Microsoft service outage, impacting some of our systems and online services,\" and that its teams were working with its reservation system provider to restore normal service. The airline said it was adjusting its flight schedule to limit disruption, and that customers affected on Monday could take either a full refund or a free move to another flight on the same route. Affected passengers are being contacted through the details they gave when booking.",
+    "India's Ministry of Civil Aviation said a Microsoft Azure service disruption affecting IndiGo's systems had led to some flights being rescheduled or cancelled. It said it was \"monitoring the situation round the clock and coordinating with IndiGo and airports to assist affected passengers,\" and advised travellers to check their flight status with the airline before setting out for the airport.",
+    "Microsoft's Azure status page says the problem began at about 17:30 UTC on 13 December, when a subset of Azure Storage infrastructure across multiple regions failed, leaving some storage resources unavailable. Other Azure services that depend on that storage may also be disrupted, the company said.",
+    "According to Microsoft, a software component that manages the servers behind Azure Storage, called the Host Agent (RDAgent), was unexpectedly shutting down or failing to start, which put the affected servers into an unhealthy state. The company said its initial analysis had found no evidence of a cybersecurity event, but had found signs of memory corruption in the Host Agent. Because new server failures fell after it paused deployment activity, Microsoft said the problem may be linked to a recent software or configuration change, though it had not yet confirmed the specific change or the root cause.",
+    "In its latest update, Microsoft reported strong signs of recovery across regions and services, with about half of the affected virtual machines recovered within 45 minutes, and steady improvement for SQL Database, MySQL and other data platforms. It said it was running the recovery procedure in parallel across the affected storage clusters to speed up restoration, alongside manual recovery work already under way.",
+    "The disruption comes days after India's aviation regulator, the Directorate General of Civil Aviation (DGCA), issued an advisory on 10 December telling scheduled airlines to strengthen their backup IT systems, CNBC TV18 reported. Under that advisory, carriers must notify the DGCA of any significant IT outage affecting flight operations, then file a preliminary report within 24 hours and a detailed report with corrective actions within seven days. The airlines were also asked to prepare for failures of their passenger service and departure control systems.",
+    "Microsoft has not said when full service will be restored. IndiGo has told passengers to check its website or app for their flight status before travelling."
+  ]
+}
