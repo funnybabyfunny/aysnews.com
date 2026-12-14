@@ -1,0 +1,45 @@
+{
+  "headline": "Canada inflation falls to 2.4% in November, below forecasts, as gasoline prices drop",
+  "standfirst": "Canada's consumer price index rose 2.4% year on year in November, down from 3.1% and below the 2.6% forecast, as gasoline prices fell sharply.",
+  "summary": "Canada's consumer price index rose 2.4% year on year in November, down from 3.1% and below the 2.6% forecast, as gasoline prices fell sharply.",
+  "category": "business",
+  "kicker": "CANADA ECONOMY",
+  "tags": [
+    "Canada inflation",
+    "Consumer Price Index",
+    "Statistics Canada",
+    "Bank of Canada",
+    "gasoline prices",
+    "interest rates"
+  ],
+  "city": "OTTAWA",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-14T13:40:29Z",
+  "sources": [
+    {
+      "name": "Walter Bloomberg on X: Canada inflation falls to 2.4%, below forecasts",
+      "url": "https://x.com/DeItaone/status/2132468892341600528"
+    },
+    {
+      "name": "Statistics Canada: The Daily, Consumer Price Index, November 2026",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+    },
+    {
+      "name": "Reuters via Devdiscourse: Canada's annual inflation rate falls sharply to 2.4% in November",
+      "url": "https://www.devdiscourse.com/article/international/4020873-canadas-annual-inflation-rate-falls-sharply-to-24-in-november"
+    }
+  ],
+  "body": [
+    "Canada's annual inflation rate slowed to 2.4% in November from 3.1% in October, Statistics Canada said on Monday, 14 December, a sharper drop than economists had expected. Analysts polled by Reuters had forecast a reading of 2.6%.",
+    "It is the first time since June that headline inflation has fallen below 3%, the top of the Bank of Canada's 1% to 3% control range, Reuters reported.",
+    "Gasoline did most of the work. Pump prices rose 11.1% from a year earlier in November, compared with a 30.9% jump in October, the smallest annual gain since March 2026. Statistics Canada said higher North American refinery output pushed prices down, and that gasoline fell 13.6% from October alone, the steepest monthly decline since April 2020. Excluding gasoline, consumer prices rose 2.0% in November, after 2.2% in October.",
+    "Overall, the consumer price index fell 0.6% from October, its biggest monthly decline since December 2022. Reuters said economists had expected a 0.4% monthly drop. On a seasonally adjusted basis, prices fell 0.3%.",
+    "Grocery inflation also cooled, to 1.5% from 2.0%, led by meat. The meat index rose 1.1% year on year, the smallest increase since June 2021, as more beef production and imports added supply. Tomatoes went the other way, up 20.3% because of poor growing conditions abroad. Statistics Canada noted that grocery prices are still 33.0% higher than in November 2020.",
+    "Not everything got cheaper. Air fares rose 26.0% from a year earlier, up from 21.6% in October, because jet fuel stayed expensive and airlines cut some flights while demand held up, the agency said. Inflation slowed in every province, most of all in Atlantic Canada, where heating with fuel oil is more common.",
+    "The underlying measures the Bank of Canada watches were also soft. Reuters reported that CPI-median held at 2.0% while CPI-trim eased to 1.7% from 1.8%. Starting with this release, Statistics Canada has stopped publishing CPI-common, after the central bank changed the core measures it uses on 24 November.",
+    "The figures matter for interest rates. Rising fuel and transport costs had pushed inflation above the target range in recent months, and the Bank of Canada raised its policy rate at two consecutive meetings to 2.75%, according to Reuters. A reading well inside the target band, with core measures near 2%, gives policymakers room to pause their hikes, although air fares and other energy-linked costs remain high.",
+    "Statistics Canada is due to publish December inflation data in January."
+  ]
+}
