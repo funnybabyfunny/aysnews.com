@@ -1,0 +1,56 @@
+{
+  "headline": "AI-powered hacking wave hits NASA, Energy Department and US Patent Office via Microsoft IIS flaw",
+  "standfirst": "Reuters says AI-assisted hackers exploited a Microsoft IIS flaw to breach NASA, the Energy Department, the Patent Office and about 80 other agencies.",
+  "summary": "Reuters says AI-assisted hackers exploited a Microsoft IIS flaw to breach NASA, the Energy Department, the Patent Office and about 80 other agencies.",
+  "category": "technology",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "NASA",
+    "Department of Energy",
+    "USPTO",
+    "Microsoft IIS",
+    "Cyberattack",
+    "Artificial intelligence",
+    "Hudson Rock",
+    "SocRadar"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/ai-hacking-wave-nasa-energy-department-patent-office-microsoft-iis.jpg",
+    "caption": "File photo: NASA Headquarters in Washington, D.C.",
+    "credit": "Joel Kowsky via Wikimedia Commons (Public domain)"
+  },
+  "publishedAt": "2026-12-14T20:47:50Z",
+  "sources": [
+    {
+      "name": "Reuters on X: US space, energy and patent agencies hit by new AI hacking wave",
+      "url": "https://x.com/Reuters/status/2132562536046203016"
+    },
+    {
+      "name": "Reuters on X: AI-powered hacks hit NASA, Energy Department and Patent Office",
+      "url": "https://x.com/Reuters/status/2132565035331510693"
+    },
+    {
+      "name": "Reuters via CNA: Exclusive - US space, energy and patent agencies hit by new AI hacking wave",
+      "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+    },
+    {
+      "name": "The Globe and Mail (Reuters): New wave of AI hacks hit U.S. space, energy and patent agencies",
+      "url": "https://www.theglobeandmail.com/business/technology/article-ai-hacking-wave-nasa-department-of-energy-government-agencies/"
+    }
+  ],
+  "body": [
+    "A new wave of hacking campaigns driven by artificial intelligence tools has reached NASA, the US Department of Energy and the US Patent and Trademark Office, along with close to 80 other federal, state and local government bodies, Reuters reported on Monday, citing data it had reviewed.",
+    "According to Reuters, the intrusions exploited a recently disclosed flaw in Microsoft's Internet Information Services (IIS), the widely deployed web server software that runs websites and other online services for many organisations. The news agency said it could not immediately determine how serious the break-ins were.",
+    "The activity was picked up over the past several days by cybersecurity firms including Delaware-based SocRadar, Israel's Hudson Rock and Britain's Infrawatch, which said in blog posts and interviews that the two hackers behind the campaign had accidentally left their own data exposed on the internet. Reuters said that data, including the attackers' logs, listed their victims and set out how AI tools helped them break into each target.",
+    "Beyond NASA, the Energy Department and the Patent Office, the list reviewed by Reuters included the National Park Service, the Oak Ridge National Laboratory in Tennessee, the Nevada National Security Site, federal courts and dozens of state and local agencies, among them Mississippi's health department and New Mexico's environment department. In NASA's case, the data indicated that the intruders had taken login credentials and mailbox files, Reuters reported.",
+    "The Patent Office said in a statement that it had detected a \"deliberate intrusion\" on Thursday, but that the impact had been \"very limited\" and there was no sign that sensitive data had been compromised. The Department of Energy said it was aware of the Microsoft vulnerability and that its cybersecurity teams were assessing the reported activity and had taken steps to secure its systems. NASA said it does not generally comment on specific reports of potential vulnerabilities.",
+    "A representative for Kentucky's state government, another victim on the list, told Reuters its team had detected malicious activity during the week and isolated the affected server. The Cybersecurity and Infrastructure Security Agency, which helps defend civilian federal networks, did not respond to Reuters, and the FBI declined to comment. Nextgov reported on Friday that National Park Service staff had their email accounts reset after an \"active security incident\".",
+    "Security researchers quoted by Reuters said the episode shows how fast a single software flaw can now be turned into a mass campaign. \"AI is enabling attackers to operate up to 100 times faster than before,\" SocRadar chief executive Huzeyfe Onal told the agency. Alon Gal, co-founder and chief technology officer of Hudson Rock, described the IIS flaw as \"almost tailor-made for mass exploitation\".",
+    "While the data seen by Reuters named about 80 victims, blog posts from Hudson Rock and SocRadar put the number of potential victims of the two hackers alone at more than 300. Gal questioned how many other attackers had done the same thing without exposing their infrastructure.",
+    "The disclosures add pressure on federal and state agencies to patch IIS servers quickly. Investigators have yet to say publicly who the two hackers are or whether any classified or sensitive government systems were affected."
+  ]
+}
