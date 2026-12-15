@@ -1,0 +1,55 @@
+{
+  "headline": "Nvidia halts China shipments of export-compliant AI chips including L20 and RTX Pro 6000D, sources say",
+  "standfirst": "Nvidia has told Chinese customers it is suspending shipments of several AI chips built to meet US export rules, Reuters reported, citing two people familiar with the matter.",
+  "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips built to meet US export rules, Reuters reported, citing two people familiar with the matter.",
+  "category": "business",
+  "kicker": "NVIDIA AND CHINA",
+  "tags": [
+    "Nvidia",
+    "China",
+    "AI chips",
+    "Export controls",
+    "RTX Pro 5500",
+    "Jensen Huang",
+    "ByteDance",
+    "Alibaba"
+  ],
+  "city": "SANTA CLARA",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/nvidia-halts-china-shipments-export-compliant-ai-chips-l20-rtx-pro.jpg",
+    "caption": "File photo: Nvidia headquarters in Santa Clara, California.",
+    "credit": "Coolcaesar via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-15T05:56:12Z",
+  "sources": [
+    {
+      "name": "Reuters on X: Nvidia suspends China shipments of export-compliant AI chips",
+      "url": "https://x.com/Reuters/status/2132712132856709349"
+    },
+    {
+      "name": "Reuters Business on X",
+      "url": "https://x.com/ReutersBiz/status/2132712133578072462"
+    },
+    {
+      "name": "Reuters: Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    },
+    {
+      "name": "CNBC: Nvidia halts China shipments of AI chips that comply with U.S. export rules",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+    }
+  ],
+  "body": [
+    "Nvidia has told customers in China that it is suspending shipments of several artificial intelligence chips designed to comply with US export controls, Reuters reported on Tuesday, citing two people familiar with the matter. If confirmed, the move would reverse the US chipmaker's long-running approach of selling as much as US rules allow to Chinese buyers.",
+    "According to the report, the suspension covers four products, among them the L20, the RTX Pro 5000 and the RTX Pro 6000D. The people, who spoke on condition of anonymity, also said Nvidia had told customers it had cancelled small-scale shipments of its newly developed RTX Pro 5500 that had been planned for December.",
+    "The sources did not say why Nvidia had paused the shipments or how long the halt would last, Reuters reported. Nvidia did not immediately respond to the agency's request for comment, and the company had not made any public statement on the matter at the time of writing.",
+    "The chips affected are lower-performance products that Nvidia developed for the Chinese market after Washington began restricting sales of its most advanced AI processors in 2022. They are mainly used to run AI models, although some Chinese companies have also used them to train smaller models because more powerful hardware is in short supply there under US controls, according to the report.",
+    "The stakes are large. Nvidia had expected commercial deliveries of the RTX Pro 5500 to begin in the first quarter of 2027, and Reuters reported in October that ByteDance, Alibaba and Tencent had together ordered more than 3 million of the cards, with a combined sticker price of more than $35 billion. Nvidia's own financial results show revenue from customers headquartered in China and Hong Kong rose to $11.05 billion in the quarter ended October 25, 2026, up from $2.97 billion a year earlier.",
+    "The reported halt comes as Nvidia and its chief executive, Jensen Huang, face bipartisan scrutiny in Washington over the company's business practices and the alleged diversion of powerful AI chips to China. Reuters linked the change to fallout from disclosures about Huang's affair with Alice Huang, a former executive at Singapore-based cloud company Megaspeed, which US authorities have investigated over possible export control violations.",
+    "Some US officials have accused Alice Huang of links to Chinese intelligence, an allegation that China denies, Reuters reported, adding that it had been unable to reach her for comment. Megaspeed has said it takes its compliance obligations under US export control laws \"extremely seriously\".",
+    "The report lands during the Group of 20 summit in Florida, where trade and technology tensions between the United States and China are high on the agenda. Investors will be watching for any statement from Nvidia on the scope and duration of the suspension, and for reaction from its major Chinese customers and from Beijing."
+  ]
+}
