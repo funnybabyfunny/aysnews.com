@@ -1,0 +1,50 @@
+{
+  "headline": "Sainsbury's cyber attack: customer data may have been accessed via Food to Order website",
+  "standfirst": "Sainsbury's says names, emails, home addresses and phone numbers may have been taken, but not passwords, Nectar details or card numbers.",
+  "summary": "Sainsbury's says names, emails, home addresses and phone numbers may have been taken, but not passwords, Nectar details or card numbers.",
+  "category": "business",
+  "kicker": "CYBER SECURITY",
+  "tags": [
+    "Sainsbury's",
+    "Cyber attack",
+    "Data breach",
+    "Hargreaves Lansdown",
+    "AJ Bell",
+    "New Look",
+    "UK retail"
+  ],
+  "city": "LONDON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-15T13:04:19Z",
+  "sources": [
+    {
+      "name": "Sky News on X: Sainsbury's hit by cyber attack with some customer data potentially breached",
+      "url": "https://x.com/SkyNews/status/2132820223942176823"
+    },
+    {
+      "name": "Bloomberg on X: Wave of cyberattacks rocking UK wealth firms",
+      "url": "https://x.com/business/status/2132820497620492571"
+    },
+    {
+      "name": "City AM: Sainsbury's food-to-order site hit by cyberattack",
+      "url": "https://www.cityam.com/sainsburys-food-to-order-site-hit-by-cyber-attack/"
+    },
+    {
+      "name": "The Independent: Sainsbury's customer data exposed in cyberattack amid wave of hacks against UK firms",
+      "url": "https://www.independent.co.uk/tech/sainsbury-food-nectar-holly-williams-b3102981.html"
+    }
+  ],
+  "body": [
+    "British supermarket chain Sainsbury's said on Tuesday that customer information may have been accessed in a cyber attack on its Food to Order website, the latest in a string of hacks on UK companies, Sky News, City AM and The Independent reported.",
+    "The grocer told affected customers by email that names, email addresses, home addresses and telephone numbers may have been obtained by an unauthorised third party. It said passwords, Nectar loyalty card details and payment card numbers were not compromised.",
+    "The Food to Order site runs separately from Sainsbury's main groceries website and app and is used for pre-orders of Christmas and other festive food. The company said its main online services were not affected, and City AM reported that customers of Argos, which Sainsbury's owns, were also unaffected.",
+    "\"We are contacting you to make you aware of a data security incident involving our food to order website, where an unauthorised third party may have accessed some of your personal information,\" Mark Given, Sainsbury's chief technology, marketing and data officer, wrote in the email to customers.",
+    "\"We acted quickly to contain and resolve the incident, and our food to order website is secure,\" he added, saying orders would go ahead as planned. City AM reported that Given told customers they did not need to take any action.",
+    "A Sainsbury's spokesperson said keeping customers' information safe was \"incredibly important\" and apologised for any concern. The company did not say how many customers were affected or who was behind the attack. Shares in the FTSE 100 grocer were trading about 0.6% lower on Tuesday morning, according to City AM.",
+    "The breach adds to a run of cyber incidents at British companies in recent days. Investment platform Hargreaves Lansdown, the UK's largest private savings and investment platform, said it was breached on December 9 and that personal details of users had been stolen, though it told its 2.2 million users their money was safe, The Independent reported. Rival platform AJ Bell said on Monday that it had been targeted over the weekend and that some customer data was compromised.",
+    "Fashion retailer New Look took its website and app offline on Monday while it investigated a suspected cyber attack, and last week Tesco told customers of its Whoosh delivery service that their data may have been accessed after an attack on a third-party delivery firm, City AM reported. Bloomberg reported on Tuesday that the wave of attacks on the UK's wealth management firms is raising questions about cyber security spending across the sector.",
+    "Sainsbury's said customers could continue to place orders and collect or receive existing ones through Food to Order as normal."
+  ]
+}
