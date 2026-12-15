@@ -1,0 +1,56 @@
+{
+  "headline": "Hackers used Microsoft 'NemesIIS' flaw to breach dozens of US government agencies, researchers say",
+  "standfirst": "Security firms say an AI-driven campaign exploited a newly patched Microsoft IIS flaw to plant backdoors on more than 80 US federal, state and local government servers.",
+  "summary": "Security firms say an AI-driven campaign exploited a newly patched Microsoft IIS flaw to plant backdoors on more than 80 US federal, state and local government servers.",
+  "category": "technology",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "NemesIIS",
+    "Microsoft",
+    "CISA",
+    "Cyberattack",
+    "CVE-2026-142748",
+    "US government",
+    "Hackers"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-15T04:55:26Z",
+  "sources": [
+    {
+      "name": "AP on X: Government agencies targeted via Microsoft flaw",
+      "url": "https://x.com/AP/status/2132684682823405729"
+    },
+    {
+      "name": "AP: Hackers exploited Microsoft flaw to target federal, state and local agencies",
+      "url": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936"
+    },
+    {
+      "name": "Politico: Hackers targeted over 80 government agencies through Microsoft flaw",
+      "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
+    },
+    {
+      "name": "CISA: Critical vulnerabilities impacting ASP.NET and .NET Framework",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+    },
+    {
+      "name": "Infrawatch: ARTEX NemesIIS campaign compromised 81 US government servers",
+      "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    },
+    {
+      "name": "SOCRadar: Global NemesIIS campaign hits 532 IIS servers",
+      "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
+    }
+  ],
+  "body": [
+    "Hackers exploited a newly patched Microsoft flaw to break into the websites and servers of dozens of US federal, state and local government bodies, according to research from three cybersecurity firms reported by the Associated Press and Politico. The researchers described an operation that used artificial intelligence tools to run the intrusions at speed, though the real-world impact on government services was not immediately clear, AP reported.",
+    "The vulnerability, tracked as CVE-2026-142748 and nicknamed \"NemesIIS\", affects ASP.NET on Microsoft's .NET Framework hosted on Internet Information Services (IIS), the company's web server software. According to the US Cybersecurity and Infrastructure Security Agency (CISA), it is a code-injection flaw that can let an unauthenticated attacker run code remotely by sending a specially crafted web request, including against default applications. Microsoft released a fix on 8 December, and CISA added the bug to its catalogue of known exploited vulnerabilities the next day.",
+    "Security firm Infrawatch said a Chinese-speaking actor planted working web shells on 81 US government servers in under 13 hours on 9 and 10 December, starting the day after the patch became public. By its count, the affected bodies included seven federal agencies, three federal courts, 10 state agencies and 45 municipal governments, and the actor recorded full system-level control on 31 of the servers.",
+    "Infrawatch said the attacker very likely used ARTEX, an AI-driven offensive framework, to orchestrate the intrusions in parallel, carrying out at least 928 individual tasks in 13 hours. The firm said it traced the activity through an open directory on the attacker's staging server that exposed a register of the web shells, and that it disclosed its findings to CISA before publishing.",
+    "A separate report from SOCRadar described a second operator exploiting the same flaw from a server in Singapore. It said that operator planted in-memory loaders on 532 internet-facing IIS servers in 56 countries and moved deeper into the networks of 23 organisations, taking credentials, mailboxes, cloud keys and databases. SOCRadar said the victims included three US federal civilian agencies, a federal IT and defence contractor and a US city agency.",
+    "CISA has urged organisations to install the 8 December .NET Framework updates and the 10 December Windows and Windows Server updates immediately, prioritising internet-facing IIS servers. In an update on 14 December, the agency added new guidance from Microsoft on how the flaws are being exploited and what to do if systems have been compromised. CISA also flagged a second IIS flaw, CVE-2026-105519, which can allow remote code execution.",
+    "The disclosures come amid growing concern about cyberattacks that use AI agents to carry out multi-step hacks, AP reported. Officials have not publicly said what data, if any, was taken from the government systems involved."
+  ]
+}
