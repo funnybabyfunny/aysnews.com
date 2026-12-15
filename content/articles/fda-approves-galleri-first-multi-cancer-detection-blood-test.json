@@ -1,0 +1,51 @@
+{
+  "headline": "FDA approves Galleri, the first multi-cancer detection blood test in the US",
+  "standfirst": "The FDA approved GRAIL's Galleri, a blood test that screens adults aged 50 and older for signals from dozens of cancer types, the first of its kind cleared in the US.",
+  "summary": "The FDA approved GRAIL's Galleri, a blood test that screens adults aged 50 and older for signals from dozens of cancer types, the first of its kind cleared in the US.",
+  "category": "science",
+  "kicker": "CANCER SCREENING",
+  "tags": [
+    "FDA",
+    "Galleri",
+    "GRAIL",
+    "Cancer screening",
+    "Multi-cancer detection",
+    "Blood test"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/fda-approves-galleri-first-multi-cancer-detection-blood-test.jpg",
+    "caption": "File photo: blood test samples.",
+    "credit": "Fumikas Sagisavas via Wikimedia Commons (CC0)"
+  },
+  "publishedAt": "2026-12-15T17:26:08Z",
+  "sources": [
+    {
+      "name": "The New York Times on X: FDA approves first multi-cancer blood test",
+      "url": "https://x.com/nytimes/status/2132884858477129930"
+    },
+    {
+      "name": "FDA: First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+    },
+    {
+      "name": "FDA: Galleri - P260005 approval summary",
+      "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+    }
+  ],
+  "body": [
+    "The US Food and Drug Administration on Tuesday approved Galleri, a prescription blood test made by GRAIL that screens for signals from multiple types of cancer using a single blood draw, the agency said in a statement on December 15. The FDA said it is the first multi-cancer detection test to receive its approval. The New York Times also reported the decision, describing it as the first test of its kind cleared in the United States.",
+    "The test is approved for adults aged 50 and older who are not already being evaluated for suspected cancer. It is not meant to replace existing screening such as mammograms or colonoscopies, according to the FDA's product summary, which says patients should keep following their doctors' screening recommendations.",
+    "Galleri analyses cell-free DNA, small fragments that cells, including cancer cells, shed into the bloodstream. According to the FDA, cancer cells carry distinctive chemical marks known as methylation patterns, which the test picks up using next-generation sequencing. When a cancer signal is found, the test also predicts the organ or tissue it may be coming from, which the agency said is meant to guide follow-up tests by a doctor.",
+    "The approval rests on two large clinical studies: PATHFINDER 2, which enrolled about 35,000 adults in the United States and Canada, and the NHS-Galleri trial, which enrolled more than 140,000 adults in the United Kingdom.",
+    "In PATHFINDER 2, the FDA said, Galleri correctly identified 35% of cancers over a 12-month period and returned a correct negative result for 99.85% of participants who did not have cancer. About 77% of people with a positive result were confirmed to have cancer. In NHS-Galleri, the test identified 31.6% of cancers, with a false-positive rate of 0.26%. The agency's summary puts it in plain numbers: for every 1,000 people tested in a clinical study, about seven got a positive result, about five of whom were diagnosed with cancer, while about nine of the 993 people who tested negative were diagnosed with cancer within a year.",
+    "The FDA said detection varied by cancer type and stage, and that the test was generally more likely to find cancers at more advanced stages. It also tended to perform better for cancers that have no guideline-recommended screening, such as pancreatic, ovarian and liver cancers.",
+    "“Today's approval is a landmark moment for cancer screening.” — Michelle Tarver, director of the FDA's Center for Devices and Radiological Health",
+    "Citing American Cancer Society figures, the FDA said about 2.1 million new cancer cases and nearly 630,000 cancer deaths were projected in the United States in 2026, and that about 58% of those deaths come from cancers with no recommended screening test, which are often diagnosed late.",
+    "The agency warned that the main risks are false positives, which can cause anxiety and lead to invasive follow-up procedures, and false negatives, which may give false reassurance and delay a diagnosis. A \"No Cancer Signal Detected\" result does not rule out cancer, the FDA said.",
+    "Galleri was approved through the premarket approval pathway, which the FDA calls its most rigorous review process for medical devices, after earlier receiving Breakthrough Device designation. The test is not intended for people under 22, pregnant people, or anyone who has had cancer treatment within the past year, according to the product summary. GRAIL is based in Sunnyvale, California."
+  ]
+}
