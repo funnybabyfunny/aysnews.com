@@ -1,0 +1,53 @@
+{
+  "headline": "Oracle to refund $13.3 billion in customer prepayments after US AI chip export rule",
+  "standfirst": "Oracle's quarterly filing shows $13.3 billion in prepayments will be refunded after a US rule curbed Chinese-headquartered firms' access to advanced chips.",
+  "summary": "Oracle's quarterly filing shows $13.3 billion in prepayments will be refunded after a US rule curbed Chinese-headquartered firms' access to advanced chips.",
+  "category": "business",
+  "kicker": "ORACLE",
+  "tags": [
+    "Oracle",
+    "AI chips",
+    "Export controls",
+    "US Commerce Department",
+    "China",
+    "Cloud computing",
+    "SEC filing"
+  ],
+  "city": "AUSTIN",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-16T03:43:57Z",
+  "sources": [
+    {
+      "name": "Financial Times on X: Oracle to refund pre-payments after US chip access curbs",
+      "url": "https://x.com/FT/status/2133043559414563317"
+    },
+    {
+      "name": "First Squawk on X: Oracle to refund $13.3 billion, citing FT",
+      "url": "https://x.com/FirstSquawk/status/2133044183564955977"
+    },
+    {
+      "name": "Oracle Form 10-Q for the quarter ended November 30, 2026 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+    },
+    {
+      "name": "TECHi: Oracle to refund $13.3 billion in customer prepayments after U.S. chip rule",
+      "url": "https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/"
+    },
+    {
+      "name": "EconoTimes: Oracle discloses $13.3 billion in refundable customer prepayments",
+      "url": "https://econotimes.com/Oracle-Discloses-13-3-Billion-in-Refundable-Customer-Prepayments-1787160"
+    }
+  ],
+  "body": [
+    "Oracle will refund $13.3 billion in prepayments it received from cloud customers because of US restrictions on access to advanced AI chips published last month, the company disclosed in its latest quarterly filing with the US Securities and Exchange Commission.",
+    "In the 10-Q report for the quarter ended November 30, 2026, Oracle said \"certain prepayments received from customers will be refunded in connection with actions that we have taken as a result of U.S. regulatory requirements published in November 2026.\" The refundable amounts are split between $6.5 billion booked as current liabilities, due within a year, and $6.8 billion booked as non-current liabilities. The filing does not name the customers or set out a detailed refund schedule.",
+    "The Financial Times reported that the refunds stem from the US Commerce Department's move last month to restrict Chinese-headquartered companies' access to chips overseas. According to tech outlet TECHi, the measure is an interim final rule on remote access to advanced chips that took effect on November 19 and gives data centres supplying large amounts of computing power to companies headquartered in China, Macau and other restricted countries 90 days, until February 17, to obtain a licence.",
+    "The size of the refund is significant against Oracle's recent cash flows. The same filing shows the company received $11.9 billion in net prepayments with a significant financing component from cloud infrastructure customers during the first half of its fiscal 2027, meaning the refunds exceed six months of such inflows.",
+    "Customer prepayments are also a central part of Oracle's plan to fund its rapid build-out of AI data centres. In its earnings release on December 14, the company said it expects to defer about $110 billion in upfront cash outlays through $40 billion in customer prepayments, $45 billion in customer-provided hardware and $25 billion in vendor financing. The company reported second-quarter cloud revenue of $14.3 billion and remaining performance obligations, or contracted backlog, of $638 billion, according to EconoTimes.",
+    "TECHi reported that the refunds were not mentioned in Monday's results release or on the earnings call that evening, and that Oracle said it had reduced its backlog for contracts it cancelled or no longer expects to fulfil because of the rule, without giving an amount. Backlog fell from $664 billion three months earlier, the outlet said. On the call, Oracle's chief financial officer said the company had replaced most of the value of the removed contracts during the quarter, according to the report.",
+    "Oracle shares closed up 9.9% at $108.32 on Tuesday following the results, and dipped slightly in after-hours trading after the filing, TECHi reported.",
+    "Oracle said it will continue to review its remaining contracts during the 90-day grace period and seek any regulatory approvals it needs, according to TECHi. Its next earnings announcement is scheduled for March 11, 2027."
+  ]
+}
