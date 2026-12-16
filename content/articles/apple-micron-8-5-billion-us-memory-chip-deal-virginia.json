@@ -1,0 +1,46 @@
+{
+  "headline": "Apple and Micron sign $8.5 billion deal for US-made memory chips in Virginia",
+  "standfirst": "Micron will make LPDDR5X memory for Apple's in-house 5G modems at its Manassas, Virginia plant, with production due to start in 2028.",
+  "summary": "Micron will make LPDDR5X memory for Apple's in-house 5G modems at its Manassas, Virginia plant, with production due to start in 2028.",
+  "category": "business",
+  "kicker": "SEMICONDUCTORS",
+  "tags": [
+    "Apple",
+    "Micron",
+    "Semiconductors",
+    "Memory chips",
+    "Virginia",
+    "John Ternus",
+    "Sanjay Mehrotra"
+  ],
+  "city": "CUPERTINO",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-16T14:32:24Z",
+  "sources": [
+    {
+      "name": "Apple Newsroom: Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+    },
+    {
+      "name": "CNBC: Apple announces $8.5 billion deal with Micron for memory",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+    },
+    {
+      "name": "@DeItaone on X: Apple and Micron announce $8.5 billion US memory chip partnership",
+      "url": "https://x.com/DeItaone/status/2133204733607198970"
+    }
+  ],
+  "body": [
+    "Apple and Micron Technology on Wednesday announced a set of strategic agreements worth about $8.5 billion under which Micron will manufacture memory for Apple's in-house 5G cellular modems at its plant in Manassas, Virginia, the companies said in a joint press release.",
+    "According to the statement, the roughly $8.5 billion in direct financial commitments covers Apple's purchases of memory products from the Virginia facility. The chips will use Micron's 1-alpha (1α) process technology, and the companies described the project as the first production of LPDDR5X memory in the United States and the most advanced low-power DRAM ever made in the country. Production is expected to begin in 2028 and continue beyond 2030.",
+    "Micron said it will invest more than $1 billion to expand capacity in Manassas. That brings its total planned investment in Virginia to more than $3.5 billion over several years, supporting more than 3,100 direct manufacturing and community jobs, according to the release. The company framed the expansion as part of its broader pledge to invest more than $250 billion in US memory manufacturing and research and development, citing demand that continues to exceed supply.",
+    "Micron becomes the latest partner in Apple's American Manufacturing Program, which sits within the iPhone maker's $600 billion commitment to the United States. Apple says the programme aims to build an end-to-end domestic semiconductor supply chain, with partners covering steps from bare wafers to advanced packaging.",
+    "\"Apple is committed to building an end-to-end silicon supply chain in America, as part of our $600 billion U.S. commitment,\" Apple chief executive John Ternus said in the statement. \"While memory for consumer products remains constrained, our announcement today is a step forward in producing new American-made memory.\"",
+    "Micron chairman and chief executive Sanjay Mehrotra called the agreement \"a defining moment for American technology\" and said it provides \"a strong framework for future collaboration\" between the two companies.",
+    "CNBC reported that Micron shares rose about 6% after the announcement. The broadcaster also said Apple told it the deal is part of how the company is reinvesting tariff refunds in the United States, a commitment made earlier this year.",
+    "The agreement comes during a global shortage of memory chips that has pushed up costs for consumer electronics makers, including Apple. CNBC noted that the deal centres on a specialised type of memory used in cellular modems, not the main memory chips that remain in short supply. Apple said on Tuesday that it had begun shipping its first Mac mini computers assembled in Houston, according to CNBC.",
+    "The Virginia production line is not expected to start until 2028, so the agreement will not ease the current memory squeeze for devices on sale now. The companies did not say which Apple products will first carry the US-made modem memory."
+  ]
+}
