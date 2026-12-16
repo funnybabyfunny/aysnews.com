@@ -1,0 +1,54 @@
+{
+  "headline": "Google to pay $1 billion in FTC settlement, let schools and parents switch off AI in Search",
+  "standfirst": "Google will pay $1 billion and let K-12 schools and parents use Search without AI Overviews or AI Mode, settling FTC children's privacy claims over Gemini.",
+  "summary": "Google will pay $1 billion and let K-12 schools and parents use Search without AI Overviews or AI Mode, settling FTC children's privacy claims over Gemini.",
+  "category": "technology",
+  "kicker": "GOOGLE",
+  "tags": [
+    "Google",
+    "FTC",
+    "Gemini",
+    "AI Mode",
+    "COPPA",
+    "Children's privacy",
+    "Family Link"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-16T18:36:55Z",
+  "sources": [
+    {
+      "name": "The New York Times on X: Google agrees to let students use its search tools without AI in $1 billion FTC settlement",
+      "url": "https://x.com/nytimes/status/2133258067508646242"
+    },
+    {
+      "name": "The White House on X: Google will pay $1 billion in the largest child privacy settlement ever",
+      "url": "https://x.com/WhiteHouse/status/2133262367945540086"
+    },
+    {
+      "name": "Google blog: Providing schools and parents controls for AI products",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+    },
+    {
+      "name": "Reuters (via Investing.com): Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532"
+    },
+    {
+      "name": "AP: Google says it will let schools using its search tool opt out of AI in FTC settlement",
+      "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27"
+    }
+  ],
+  "body": [
+    "Alphabet's Google has agreed to pay $1 billion and give schools and parents a version of its search engine without artificial intelligence features, settling claims by the US Federal Trade Commission. An FTC official told Reuters about the deal on Wednesday, 16 December.",
+    "Reuters reported that the settlement is the largest ever under the Children's Online Privacy Protection Act (COPPA). The previous record was the $400 million settlement the US Justice Department reached with TikTok in August. Google paid $170 million in 2019 to settle allegations that YouTube illegally collected children's data.",
+    "According to the FTC official cited by Reuters, the settlement resolves claims that Google deceptively rolled out its Gemini chatbot to users under 13 without seeking parental consent. It also resolves claims that Google broke the law limiting how companies collect data from children online. The settlement was expected to be filed in court on Wednesday.",
+    "Google confirmed the changes in a company blog post. In the coming months, administrators at K-12 schools worldwide will be able to choose a version of Search without AI Overviews, AI Mode or Lens. That version keeps the Web, Images, Videos, News and Books tabs. Parents will be able to make the same choice for their children's accounts through Family Link, Google's parental control app.",
+    "\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, Google's vice president and general manager for education, wrote in the post. Google said it would keep providing controls and notices for parents and schools when students use Gemini and Search, and that Gemini will stay off by default for school accounts.",
+    "Google also said it still believes student-appropriate AI features in Search can help learning. It is piloting Guided Learning in Search, which walks students through homework problems step by step in AI Overviews and AI Mode. Schools will decide whether to turn those features on.",
+    "The White House welcomed the deal in a post on X. It called it \"the largest child privacy settlement ever\" and said it gives parents and schools greater control over children's access to AI.",
+    "The settlement follows months of pressure over AI in classrooms. Reuters reported that Google said last month it would turn off Gemini by default on student accounts, but schools that wanted Google Search had to accept its built-in AI features. The company faced criticism from lawmakers and a lawsuit from parents who wanted the ability to turn AI off.",
+    "Under Chairman Andrew Ferguson, the FTC has continued to pursue large technology companies. Reuters noted that the agency has sued Amazon, Uber and Ticketmaster and has opened a broad probe into Anthropic and OpenAI."
+  ]
+}
