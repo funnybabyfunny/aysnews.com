@@ -1,0 +1,55 @@
+{
+  "headline": "FDA approves Novo Nordisk's Glemway (CagriSema), first dual GLP-1 and amylin obesity shot",
+  "standfirst": "The once-weekly injection produced 22.7% average weight loss at 68 weeks in a pivotal trial, with US telehealth ordering set for late December and wider rollout in January.",
+  "summary": "The once-weekly injection produced 22.7% average weight loss at 68 weeks in a pivotal trial, with US telehealth ordering set for late December and wider rollout in January.",
+  "category": "business",
+  "kicker": "HEALTH & PHARMA",
+  "tags": [
+    "Novo Nordisk",
+    "Glemway",
+    "CagriSema",
+    "FDA",
+    "obesity",
+    "Wegovy",
+    "Eli Lilly",
+    "GLP-1"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "publishedAt": "2026-12-17T22:34:36Z",
+  "sources": [
+    {
+      "name": "Novo Nordisk press release via PR Newswire: FDA approves Novo's Glemway",
+      "url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html"
+    },
+    {
+      "name": "Bloomberg on X: Novo wins US approval for next-generation obesity shot Glemway",
+      "url": "https://x.com/business/status/2133690457871810829"
+    },
+    {
+      "name": "The Wall Street Journal on X: Wegovy maker counts on first-of-its-kind drug against Eli Lilly",
+      "url": "https://x.com/WSJ/status/2133691365997383864"
+    },
+    {
+      "name": "Reuters via Boursorama: FDA approves Novo Nordisk's Glemway obesity drug",
+      "url": "https://www.boursorama.com/bourse/actualites/le-medicament-de-nouvelle-generation-contre-l-obesite-de-novo-obtient-l-autorisation-de-la-fda-50c3b1e83f315792f0a1100619775c50"
+    }
+  ],
+  "body": [
+    "The US Food and Drug Administration on Thursday approved Novo Nordisk's Glemway, a once-weekly injectable obesity treatment that is the first approved weight-loss medicine to combine a GLP-1 receptor agonist with an amylin analog, the Danish drugmaker announced.",
+    "Developed under the name CagriSema, Glemway pairs a fixed 2.4 mg dose of semaglutide with 2.4 mg of cagrilintide in a dual-chamber injector pen. It is cleared for use alongside a reduced-calorie diet and increased physical activity to help adults with obesity — or adults with overweight who also have weight-related medical conditions — lose weight and maintain the loss.",
+    "The approval marks a major milestone for the maker of Wegovy as it seeks to offer greater weight loss than its earlier blockbuster has generally delivered and regain market share from rival Eli Lilly, according to Bloomberg, The Wall Street Journal, and Reuters.",
+    "“Novo is entering the next era in our mission to battle obesity. Glemway is a combination of two peptides, our established GLP-1 semaglutide and the novel amylin analog cagrilintide, creating the first FDA-approved treatment of its kind, offering people both substantial weight loss as well as an additional benefit of improved physical function.” — Jamey Millar, executive vice president, US Operations, Novo Nordisk",
+    "Clinical trial results",
+    "Regulators based the clearance on Novo Nordisk's REDEFINE phase 3 clinical program, including the 68-week REDEFINE 1 trial of 3,417 adults without diabetes who had obesity or overweight with at least one weight-related condition and a mean baseline body weight of 236 pounds.",
+    "In an efficacy analysis assuming all participants stayed on treatment, patients receiving Glemway lost an average of 22.7% of their body weight — about 54 pounds — compared with 2.3%, or roughly 5 pounds, for those given a placebo. Across all participants regardless of adherence, average weight loss was 20.4% (about 48 pounds) versus 2.8% (about 7 pounds) on placebo.",
+    "Nearly one in four patients who stayed on Glemway (23.1%) lost 30% or more of their body weight, compared with 0.4% on placebo, while 92.2% lost at least 5% versus 29.3% on placebo. Physical function scores on a validated quality-of-life questionnaire improved by an average of 26 points from a baseline of 54.5, compared with 14 points on placebo.",
+    "“Glemway combines semaglutide and cagrilintide for substantial weight loss and introduces a new pharmacotherapy based on amylin agonism. The approval of Glemway broadens the range of options we have as healthcare professionals treating those seeking to lose weight.” — Dr. W. Timothy Garvey, University of Alabama at Birmingham, REDEFINE 1 study author",
+    "Pricing, rollout, and safety",
+    "Novo Nordisk said Glemway is expected to be available to order through select telehealth platforms in late December, followed by nationwide availability in early January via Novocare, Amazon Pharmacy, and retail pharmacies including CVS and Costco.",
+    "For self-paying patients, promotional offers will begin at $149 for one fill of either the 0.25 mg/0.25 mg or 0.5 mg/0.5 mg starting doses and $299 for all doses thereafter, with additional insurance and savings details scheduled for release on Novocare.com in early January.",
+    "The most common adverse reactions reported in REDEFINE 1 were nausea, constipation, fatigue, vomiting, and diarrhea. Like other semaglutide-based medicines, Glemway carries a warning regarding possible thyroid tumors, including medullary thyroid carcinoma, based on rodent studies, and must not be used by patients with a personal or family history of that cancer or Multiple Endocrine Neoplasia syndrome type 2. Novo Nordisk noted it is not known whether Glemway reduces the risk of major cardiovascular events and said it should not be taken alongside other semaglutide or GLP-1 medicines."
+  ]
+}
