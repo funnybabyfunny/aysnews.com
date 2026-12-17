@@ -1,0 +1,68 @@
+{
+  "headline": "EU fines TikTok record €1.91 billion over addictive design, orders end to infinite scroll",
+  "standfirst": "The European Commission says TikTok breached the Digital Services Act by neglecting the harm of its addictive design. TikTok says it will appeal.",
+  "summary": "The European Commission says TikTok breached the Digital Services Act by neglecting the harm of its addictive design. TikTok says it will appeal.",
+  "category": "technology",
+  "kicker": "EU DIGITAL SERVICES ACT",
+  "tags": [
+    "TikTok",
+    "European Commission",
+    "Digital Services Act",
+    "Henna Virkkunen",
+    "EU fine",
+    "Social media addiction"
+  ],
+  "city": "BRUSSELS",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/eu-fines-tiktok-record-1-91-billion-over-addictive-design-orders-end-to.jpg",
+    "caption": "File photo: The Berlaymont building in Brussels, seat of the European Commission.",
+    "credit": "EmDee via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-17T11:15:04Z",
+  "sources": [
+    {
+      "name": "European Commission press release: Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://www.bta.bg/upload/14230033/Press%20release_1.pdf"
+    },
+    {
+      "name": "Politico Europe: EU slaps TikTok with record €1.9 billion fine over addictive design",
+      "url": "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/"
+    },
+    {
+      "name": "BBC News: TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+    },
+    {
+      "name": "Bloomberg on X: EU fines TikTok €1.9 billion over addictive features",
+      "url": "https://x.com/business/status/2133519833442418701"
+    },
+    {
+      "name": "El País on X: Brussels fines TikTok €1.9bn over addictive app design",
+      "url": "https://x.com/el_pais/status/2133519680723955805"
+    },
+    {
+      "name": "First Squawk on X: TikTok to challenge fine in court",
+      "url": "https://x.com/FirstSquawk/status/2133520755858309199"
+    }
+  ],
+  "body": [
+    "The European Commission on Thursday fined TikTok €1.91 billion for breaching the Digital Services Act (DSA), saying the video platform neglected the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults.",
+    "According to the Commission's announcement, it is the largest penalty yet under the EU's 2022 platform rulebook. Politico Europe reported that the previous DSA record, set earlier this year, was a €550 million fine against Alibaba over illegal products on AliExpress.",
+    "TikTok said it strongly disagrees with the decision and will challenge it in court.",
+    "What the Commission found",
+    "The Commission said design features such as infinite scroll, autoplay, short videos and highly personalised feeds reinforce excessive and compulsive use, making it \"extremely difficult for many users to disengage.\" It found TikTok in breach of Articles 34 and 35 of the DSA, which require very large online platforms to diligently assess and mitigate systemic risks linked to their services.",
+    "The EU executive cited publicly available data suggesting users can easily watch more than 500 videos a day, and said 15% of minors spend more than four hours a day on the app. It said TikTok's existing tools, such as screen-time limits, \"do not effectively help users manage their time on the platform.\"",
+    "“functions like a slot machine, that even minors can access 24/7” — Henna Virkkunen, European Commission Executive Vice-President, as quoted by BBC News",
+    "Virkkunen told reporters the features \"can put the brain really in autopilot mode,\" Politico Europe reported. She said a mitigation plan TikTok put forward about two weeks ago came \"very late with a very limited proposal.\"",
+    "Design changes ordered",
+    "Beyond the fine, the Commission said TikTok must change the design of its service, including disabling key addictive features such as infinite scroll, introducing effective screen-time breaks and preventing minors from using the service at night. Politico reported that the order also covers default video autoplay and the number of push notifications users receive.",
+    "Under the DSA, TikTok has until the end of May 2027 to submit an action plan setting out how it will remedy the infringements. The Commission warned that failure to comply could lead to periodic penalty payments.",
+    "The Commission said it calculated the fine based on the nature, gravity and duration of the infringements and the number of affected users. TikTok has 189 million users in the EU. It said the infringement lasted at least until 6 February 2026, when it issued preliminary findings, and that it took the novelty of the DSA into account as a mitigating circumstance.",
+    "TikTok to appeal",
+    "A TikTok spokesperson told Politico the company had \"engaged in good faith and put forward meaningful proposals to address their concerns,\" adding that the Commission chose \"to disregard them and issue a decision based on political reasons rather than objective evidence.\"",
+    "The decision comes as Brussels widens its scrutiny of social media design. Politico noted that the Commission preliminarily found Meta in breach of the DSA in July over the addictive design of Facebook and Instagram, a case that remains open."
+  ]
+}
