@@ -1,0 +1,53 @@
+{
+  "headline": "Micron Q1 fiscal 2027 results: revenue more than quadruples to $63.6 billion, beating estimates",
+  "standfirst": "Micron reported record fiscal first-quarter revenue of $63.61 billion and guided to about $68 billion next quarter as AI demand for memory chips keeps surging.",
+  "summary": "Micron reported record fiscal first-quarter revenue of $63.61 billion and guided to about $68 billion next quarter as AI demand for memory chips keeps surging.",
+  "category": "business",
+  "kicker": "MICRON EARNINGS",
+  "tags": [
+    "Micron",
+    "Micron earnings",
+    "Memory chips",
+    "High-bandwidth memory",
+    "Artificial intelligence",
+    "Semiconductors"
+  ],
+  "city": "BOISE",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/micron-q1-fiscal-2027-results-revenue-63-6-billion-beats-estimates.jpg",
+    "caption": "File photo: a Micron Technology SDRAM memory chip.",
+    "credit": "Raimond Spekking via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-17T21:24:15Z",
+  "sources": [
+    {
+      "name": "CNBC: Micron beats on earnings as revenue more than quadruples",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    },
+    {
+      "name": "Micron press release: record results for the first quarter of fiscal 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+    },
+    {
+      "name": "FirstSquawk on X: Micron Q1 FY2027 adjusted revenue $63.61 billion",
+      "url": "https://x.com/FirstSquawk/status/2133669616534851813"
+    },
+    {
+      "name": "FirstSquawk on X: Micron data centre and cloud memory revenue",
+      "url": "https://x.com/FirstSquawk/status/2133669641612677153"
+    }
+  ],
+  "body": [
+    "Micron Technology reported fiscal first-quarter results on Thursday that beat Wall Street expectations, with revenue more than quadrupling from a year earlier as demand for memory chips used in artificial intelligence data centres continued to soar, CNBC reported.",
+    "The Boise, Idaho-based company posted revenue of $63.61 billion for the quarter, up from $13.64 billion a year earlier and ahead of the $62.12 billion analysts polled by LSEG had expected. Adjusted earnings came to $39.93 per share against a consensus of $38.34, according to CNBC. Net income rose to $47.2 billion, or $41.19 per share, from $5.24 billion, or $4.60 per share, in the same period last year.",
+    "Gross margin, the share of revenue left after the cost of goods sold, jumped to 86.7% from 56% a year earlier, CNBC reported. Micron's board also authorised a $36 billion increase to the company's share repurchase programme.",
+    "Figures relayed on X by the market news account FirstSquawk put Micron's core data centre revenue at $20.89 billion and its cloud memory revenue at $20.91 billion for the quarter.",
+    "For the fiscal second quarter, Micron forecast revenue of about $68 billion and earnings of $43.15 per share, slightly above LSEG consensus estimates of $67.64 billion and $42.33. The outlook implies sales nearly tripling from a year earlier. Despite the beat, Micron shares slid in extended trading, according to CNBC. The stock has roughly tripled this year, though it had fallen about 20% in the current calendar quarter heading into the report.",
+    "Micron is one of only three companies that make dynamic random access memory, or DRAM, at scale, alongside South Korea's SK Hynix and Samsung. DRAM is stacked to build high-bandwidth memory, the advanced chips most in demand for AI accelerators. Soaring AI demand has caused a global shortage and sharply higher DRAM prices, and Micron has said customers are signing long-term contracts running through 2031, CNBC reported.",
+    "The results cap a busy week for the company. On Wednesday, Apple announced an $8.5 billion deal for Micron to make memory for its cellular modems at Micron's Virginia factory. On Thursday, Micron announced a $25 billion fab in Marcy, New York, which will be its first US facility for advanced packaging of high-bandwidth memory. It is also building two $25 billion fabs in Boise, where the first tool was installed on Dec. 1, and has begun work on the first of four memory fabs in Clay, New York, part of a $100 billion investment.",
+    "Memory makers are known for steep boom-and-bust cycles. About three years ago, excess supply caused Micron's revenue to fall by half and the company cut 15% of its workforce. Investors will now watch whether the AI-driven demand can sustain the record pricing as new capacity comes online from 2027."
+  ]
+}
