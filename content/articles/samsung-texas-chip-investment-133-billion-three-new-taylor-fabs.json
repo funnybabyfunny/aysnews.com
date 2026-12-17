@@ -1,0 +1,54 @@
+{
+  "headline": "Samsung raises Texas chip investment to $133 billion, plans three more 2nm fabs in Taylor",
+  "standfirst": "Samsung Electronics will spend up to $133 billion in Texas, up from more than $37 billion, adding three advanced chip plants in Taylor to make 2-nanometer logic and HBM base dies.",
+  "summary": "Samsung Electronics will spend up to $133 billion in Texas, up from more than $37 billion, adding three advanced chip plants in Taylor to make 2-nanometer logic and HBM base dies.",
+  "category": "business",
+  "kicker": "SEMICONDUCTORS",
+  "tags": [
+    "Samsung",
+    "Samsung Electronics",
+    "Taylor Texas",
+    "Semiconductors",
+    "HBM",
+    "TSMC",
+    "Howard Lutnick"
+  ],
+  "city": "TAYLOR, TEXAS",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/samsung-texas-chip-investment-133-billion-three-new-taylor-fabs.jpg",
+    "caption": "File photo: Samsung Electronics' campus in Suwon, South Korea.",
+    "credit": "hyolee2 via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-17T01:53:34Z",
+  "sources": [
+    {
+      "name": "The Straits Times on X: Samsung to spend up to US$133 billion to expand US chipmaking operations",
+      "url": "https://x.com/straits_times/status/2133375970560053665"
+    },
+    {
+      "name": "CNBC on X: US and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "url": "https://x.com/CNBC/status/2133378089631482192"
+    },
+    {
+      "name": "Samsung Semiconductor: Samsung Electronics to expand advanced semiconductor manufacturing investment in Texas to US$133 billion",
+      "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+    },
+    {
+      "name": "CNBC: Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+    }
+  ],
+  "body": [
+    "Samsung Electronics will raise its planned semiconductor investment in Texas to as much as $133 billion and build three more chip fabrication plants in the city of Taylor, the South Korean company announced on Wednesday. The commitment is up from the more than $37 billion it had previously set aside for its sites in Austin and Taylor.",
+    "About $75 billion of the new money will go on the three additional Taylor fabs, Samsung said in a statement. They will make logic chips on 2-nanometer and more advanced processes, including the base dies that sit at the bottom of high-bandwidth memory (HBM) stacks, and will also support advanced packaging. The rest of the money will go on infrastructure for Samsung's existing US projects.",
+    "\"With this investment, we are opening a new chapter to facilitate our U.S. customers bring advanced technologies to market, strengthen the U.S. semiconductor supply chain and create lasting opportunities for the communities we call home,\" Young Hyun Jun, vice chairman and CEO of Samsung's device solutions division, said, according to CNBC.",
+    "Samsung's first Taylor fab is now operating, with mass production targeted for 2027, and a second is under construction with production due to start in 2030, the company said. Process and infrastructure upgrades are also under way at its older Austin site. Samsung employs 4,900 people across the two Texas campuses.",
+    "US Commerce Secretary Howard Lutnick said the investment \"will create thousands of American jobs,\" CNBC reported. Separately, US and South Korean officials rejected claims that Washington had wanted \"a piece of Samsung,\" according to a CNBC post on X.",
+    "The expansion matters for the global AI chip race. Samsung is one of only three companies able to make the most advanced chips, and its Texas plants could offer an alternative to Taiwan Semiconductor Manufacturing Co (TSMC), where Nvidia and AMD compete for capacity. Tesla is the only publicly announced customer for Samsung's advanced Texas fabs, under a $16.5 billion deal that runs through 2033, while Korean media have reported that AMD and Nvidia will also source HBM base dies there, according to CNBC. HBM is in short supply worldwide because of demand from AI data centres.",
+    "Texas is fast becoming the centre of the US chip buildout. Governor Greg Abbott confirmed on Tuesday that TSMC had picked Brazos County for a $22.6 billion fab complex, CNBC reported, and Texas Instruments and Elon Musk's Terafab project are also building large plants in the state.",
+    "Staffing is the main risk. The US could be short of up to 157,000 skilled chip workers by 2030, according to figures cited by CNBC. Samsung has said it has land in Texas for 11 fabs, and a company vice president said this month that there would \"definitely be further announcements\" on investment."
+  ]
+}
