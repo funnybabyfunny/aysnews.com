@@ -1,0 +1,54 @@
+{
+  "headline": "Google launches Gemini Helium AI model aimed at cutting coding costs by up to 30%",
+  "standfirst": "Google has released Gemini Helium, replacing its month-old Hydrogen model with a faster, cheaper workhorse AI rolling out across the Gemini app, Search, Workspace and developer platforms.",
+  "summary": "Google has released Gemini Helium, replacing its month-old Hydrogen model with a faster, cheaper workhorse AI rolling out across the Gemini app, Search, Workspace and developer platforms.",
+  "category": "technology",
+  "kicker": "ARTIFICIAL INTELLIGENCE",
+  "tags": [
+    "Google",
+    "Gemini Helium",
+    "Artificial Intelligence",
+    "OpenAI",
+    "Anthropic",
+    "Google Workspace"
+  ],
+  "city": "MOUNTAIN VIEW",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/google-launches-gemini-helium-ai-model-coding-costs.jpg",
+    "caption": "File photo: The Google logo at the Googleplex headquarters in Mountain View, California.",
+    "credit": "Jijithecat via Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "publishedAt": "2026-12-18T16:19:23Z",
+  "sources": [
+    {
+      "name": "CNBC: Google launches Gemini Helium AI model that can cut coding costs",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+    },
+    {
+      "name": "9to5Google: Google announces Gemini Helium to replace Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
+      "name": "@DeItaone on X: CNBC report on Google Gemini Helium launch",
+      "url": "https://x.com/DeItaone/status/2133958111971205562"
+    },
+    {
+      "name": "@FirstSquawk on X: CNBC report on Google Gemini Helium launch",
+      "url": "https://x.com/FirstSquawk/status/2133959352918950348"
+    }
+  ],
+  "body": [
+    "Google released Gemini Helium on Friday, Dec. 18, introducing a faster and lower-cost artificial intelligence model designed to cut live coding expenses by 20% to 30% as competition intensifies with OpenAI and Anthropic for software developers and enterprise customers.",
+    "The new release replaces Gemini Hydrogen, which Google introduced a little over a month ago, according to CNBC and 9to5Google. As part of a simplified naming scheme for its current lineup, the company is also dropping the \"4\" generation number from the model's name.",
+    "Google is positioning Helium as a high-volume workhorse intended for routine engineering and multi-step office tasks, including fixing bugs, making scoped code edits, analyzing long documents and building presentations. Based on Google's internal tests, the model matches Hydrogen's top intelligence score at its default thinking setting while using more than 40% fewer output tokens, and completes coding turns up to twice as fast as its predecessor.",
+    "The company said Helium is also tuned to avoid unnecessary code revisions and ask for clarification when prompts are ambiguous. In internal live coding evaluations, developers canceled or reversed Helium's edits 40% less often than Hydrogen's, while repeat file reads fell by 54%.",
+    "In Google's Antigravity AI coding platform, Helium is built to work alongside larger models rather than replace them outright: a bigger model such as Neon can plan complex projects while multiple instances of Helium execute smaller tasks in parallel, such as reviewing code or resolving bugs. For developers using the API, CNBC reported that Google is pricing Helium 25% below comparable models from OpenAI and Anthropic.",
+    "Helium is rolling out globally to developers and to paying AI Pro and AI Ultra subscribers across the Gemini app, Google Search's AI Mode and Google Workspace, where it becomes the default model for the Gemini agent. Some free Gemini app users will also receive access through automatic model selection, according to 9to5Google.",
+    "The launch caps a rapid string of year-end AI releases from Google. It arrives two days after the company unveiled Gemini Titanium, a cybersecurity model restricted to vetted partners, and shortly after Google made a feature allowing Gemini to operate apps on Mac computers free for adults in the United States, India, Japan and South Korea, one day after OpenAI introduced its rival product Skydive.",
+    "Recent usage figures suggest the push is gaining traction with software teams. At the end of November, Google topped daily spending on the AI model marketplace OpenRouter for the first time this year, moving ahead of both OpenAI and Anthropic, CNBC reported.",
+    "Melvin Johnson, who leads post-training for Gemini, told CNBC that Google had trailed rivals when autonomous coding tools first surged in popularity. \"A year ago, Gemini 3 was strong, but when agentic coding took off, we had real gaps,\" Johnson said. He added that Google responded by overhauling its coding data, training and evaluation pipelines while drawing on daily feedback from more than 100,000 employees using its AI tools: \"What is broken today becomes training tasks for tomorrow.\""
+  ]
+}
