@@ -1,0 +1,44 @@
+{
+  "headline": "Japan issues megaquake advisory for 182 municipalities after Hokkaido quake upgraded to magnitude 7.4",
+  "standfirst": "Japan's weather agency warns of heightened major-quake risk from Hokkaido to Chiba for one week after upgrading Friday's tremor to magnitude 7.4.",
+  "summary": "Japan's weather agency warns of heightened major-quake risk from Hokkaido to Chiba for one week after upgrading Friday's tremor to magnitude 7.4.",
+  "category": "world",
+  "kicker": "JAPAN EARTHQUAKE ADVISORY",
+  "tags": [
+    "Japan",
+    "Hokkaido",
+    "Japan Meteorological Agency",
+    "Earthquake",
+    "Sanriku",
+    "Disaster Preparedness"
+  ],
+  "city": "TOKYO",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "publishedAt": "2026-12-18T17:22:52Z",
+  "sources": [
+    {
+      "name": "Nikkei Asia on X: Japan agency warns of increased risk of major quake off Hokkaido",
+      "url": "https://x.com/NikkeiAsia/status/2133965881638064529"
+    },
+    {
+      "name": "Kyodo News: M7.4 quake hits off eastern Hokkaido, agency warns of major temblor risk",
+      "url": "https://english.kyodonews.net/articles/-/95033"
+    },
+    {
+      "name": "Japan Weather Association (tenki.jp / FNN): Hokkaido-Sanriku Subsequent Earthquake Advisory covers 182 municipalities",
+      "url": "https://tenki.jp/news/fnn/5ec23652-7f3c-41b2-a3da-b50df75c8830.html"
+    }
+  ],
+  "body": [
+    "TOKYO — Japan's weather and disaster management agencies issued an official subsequent earthquake advisory early Saturday covering 182 municipalities across seven prefectures from Hokkaido to Chiba, warning of a heightened risk of a major quake after upgrading Friday night's tremor off eastern Hokkaido to magnitude 7.4.",
+    "The Japan Meteorological Agency (JMA) released the Hokkaido-Sanriku Offshore Subsequent Earthquake Advisory at 12:15 a.m. local time on December 19 (15:15 GMT Friday), according to Kyodo News and Japan Weather Association (tenki.jp) reports, with Nikkei Asia also reporting the warning on X. The agency revised Friday's 9:55 p.m. local time (12:55 GMT) earthquake upward from an initial magnitude of 7.2 to 7.4 and adjusted its estimated focal depth from 40 kilometers to 52 kilometers.",
+    "While authorities confirmed there is no danger of tsunami damage despite slight sea-level fluctuations, the advisory calls on residents along the Pacific coast from Hokkaido's Nemuro Peninsula through the Sanriku region to Chiba Prefecture to maintain special readiness for roughly one week. Officials urged households to keep emergency food and supplies within reach, wear clothing suitable for quick evacuation even indoors, and be ready to flee immediately if strong shaking or a tsunami warning occurs.",
+    "At the same time, agencies stressed that pre-emptive evacuation is not being requested. According to tenki.jp's summary of the JMA briefing, a major follow-on quake statistically occurs in roughly one out of every 100 cases in which the advisory criteria are met, meaning the notice signals elevated relative probability rather than a certainty.",
+    "Friday's tremor registered upper 5 on Japan's seven-point seismic intensity scale in the Hokkaido town of Betsukai—a level capable of toppling unsecured furniture and knocking items off shelves—and lower 5 in Nemuro, Nakashibetsu, Kiyosato, Hamanaka and Shibetsu, according to JMA data reported by Kyodo News and tenki.jp. Long-period ground motion was also recorded across Hokkaido and northeastern Japan's Tohoku region.",
+    "No injuries had been reported by Hokkaido prefectural police as of around 10:30 p.m. local time, Kyodo News reported. Minor structural damage was logged in eastern Hokkaido, including a partial ceiling collapse at the town hall in Nakashibetsu and damaged exterior wall cladding on a building in Nemuro. Tohoku Electric Power Co. reported no abnormalities at the Higashidori nuclear power plant in neighboring Aomori Prefecture.",
+    "Japan's central government established a liaison office to coordinate earthquake information, Kyodo News reported. Disaster management minister Goshi Hosono appealed to residents on social media to remain calm and continue normal daily activities while staying prepared during the heightened-risk window.",
+    "The Hokkaido-Sanriku advisory framework is triggered when a magnitude 7.0 or stronger earthquake strikes near the Japan Trench or Kuril Trench source zones, alerting coastal communities to the increased likelihood of a magnitude-8-class or larger megaquake over the following seven days. Monitoring agencies said they will continue tracking seismic activity off eastern Hokkaido throughout the week."
+  ]
+}
