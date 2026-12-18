@@ -1,0 +1,48 @@
+{
+  "headline": "U.S. international migration turns negative for first time in 72 years, Census Bureau says",
+  "standfirst": "New U.S. Census Bureau estimates show 28,344 more people left the United States than arrived between July 2025 and July 2026, slowing national population growth to 0.15%.",
+  "summary": "New U.S. Census Bureau estimates show 28,344 more people left the United States than arrived between July 2025 and July 2026, slowing national population growth to 0.15%.",
+  "category": "world",
+  "kicker": "UNITED STATES",
+  "tags": [
+    "U.S. Census Bureau",
+    "United States",
+    "Immigration",
+    "Population",
+    "Demographics",
+    "Trump administration"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-18T00:44:20Z",
+  "sources": [
+    {
+      "name": "The Washington Post on X: Census Bureau data shows U.S. migration at 72-year low",
+      "url": "https://x.com/washingtonpost/status/2133721421914268129"
+    },
+    {
+      "name": "U.S. Census Bureau: Nation's Net International Migration Hits Historic Low",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
+    },
+    {
+      "name": "U.S. Census Bureau: Latest Population Estimates Show 28,000 More People Emigrated than Immigrated to the United States From 2025 to 2026",
+      "url": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html"
+    },
+    {
+      "name": "Associated Press: The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+      "url": "https://apnews.com/article/census-immigration-migrant-population-trump-4d881d19441d48218e8a4be637051b55"
+    }
+  ],
+  "body": [
+    "Net international migration to the United States fell into negative territory over the past year for the first time in 72 years, pushing overall U.S. population growth down to 0.15%, according to Vintage 2026 population estimates released Thursday by the U.S. Census Bureau.",
+    "Between July 1, 2025, and July 1, 2026, the country recorded a net international migration loss of 28,344 people, meaning more residents left the United States than moved in. The reversal caps a steep two-year decline from a 2024 peak of 2.7 million net international migrants to a gain of 1.3 million in 2025 before turning negative in 2026.",
+    "Overall, the U.S. population increased by 507,881 people to 342.3 million, slowing sharply from annual growth rates of 0.52% in 2025 and 1.0% in 2024. With international migration subtracting from the total, natural increase — the margin by which births outnumber deaths — became the sole engine of national growth, adding 536,225 residents.",
+    "\"The latest estimates mark a historic shift in how the nation is growing,\" Lauren Bowers, chief of the Census Bureau's Population Estimates Branch, said in the agency's release. \"With international migration loss, the nation's growth is dependent on having more births than deaths.\"",
+    "While natural increase ticked up by 9,732 from 526,493 in 2025 as deaths declined faster than births, the bureau noted it remains roughly half the pre-2020 pace of about 1 million annually because of lower birth rates and an aging population.",
+    "The Census Bureau said recent immigration policies have slowed in-migration and increased deportations. In a post on X highlighting the figures, The Washington Post noted that the 72-year low came amid Trump administration immigration policies reshaping who immigrates to the United States legally. In a companion report, the bureau said the United States has recorded negative net international migration only 10 times since 1911, with the previous instance occurring in 1954.",
+    "The shift reshaped state and regional demographics. Seventeen states and the District of Columbia lost population between 2025 and 2026, up from five states a year earlier — surpassing the 16 states that shrank during the COVID-19 pandemic in 2021 and marking the highest count since 1945. Twenty-six states posted net losses in international migrants, ranging from a loss of 59,737 in California to a gain of 19,914 in Florida, compared with 2025 when Florida added 179,586 international migrants.",
+    "Growth slowed markedly even in traditionally fast-expanding states. Florida's population grew 0.3% in 2026 compared with 1.8% in 2024, while Texas slowed to 0.6% from 2.0% two years earlier; together, the two states accounted for more than one-quarter of the cumulative drop in net international migration since 2024. Regionally, the Northeast lost 69,398 residents and the West lost 18,812, while the South and Midwest recorded their slowest gains of the decade."
+  ]
+}
