@@ -1,0 +1,62 @@
+{
+  "headline": "Magnitude 7.2 earthquake shakes eastern Hokkaido, Japan; tsunami threat cleared",
+  "standfirst": "A magnitude 7.2 offshore quake jolted eastern Hokkaido late Friday at intensity upper 5 in Betsukai, with Japanese and U.S. agencies confirming no tsunami threat.",
+  "summary": "A magnitude 7.2 earthquake struck off eastern Hokkaido late Friday, reaching intensity upper 5 in Betsukai; both Japanese and U.S. authorities said there is no tsunami threat.",
+  "category": "world",
+  "kicker": "JAPAN EARTHQUAKE",
+  "tags": [
+    "Japan",
+    "Hokkaido",
+    "Kuril Islands",
+    "Earthquake",
+    "Japan Meteorological Agency",
+    "Pacific Tsunami Warning Center",
+    "Betsukai",
+    "Nemuro"
+  ],
+  "city": "TOKYO",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "image": {
+    "url": "/uploads/magnitude-7-2-earthquake-eastern-hokkaido-japan-tsunami-threat-cleared.jpg",
+    "caption": "File photo: Cape Ochiishi on the Pacific coast of Nemuro, eastern Hokkaido, Japan.",
+    "credit": "Soica2001 (talk) via Wikimedia Commons (Public domain)"
+  },
+  "publishedAt": "2026-12-18T14:06:59Z",
+  "sources": [
+    {
+      "name": "@DeItaone on X: U.S. Tsunami Warning System reports no longer a tsunami threat from M7.2 Kuril Islands earthquake",
+      "url": "https://x.com/DeItaone/status/2133926110895145418"
+    },
+    {
+      "name": "NWS Pacific Tsunami Warning Center: Final Tsunami Threat Message (13:33 UTC, Dec 18, 2026)",
+      "url": "https://www.tsunami.gov/events/PHEB/2026/12/18/26352001/2/WEPA40/WEPA40.txt"
+    },
+    {
+      "name": "The Japan News (Yomiuri Shimbun): Japan's Eastern Hokkaido Hit by M7.2 Earthquake; No Tsunami Warnings",
+      "url": "https://japannews.yomiuri.co.jp/society/general-news/20261218-364733/"
+    },
+    {
+      "name": "Nippon.com (Jiji Press): Strong Quake Jolts Hokkaido in Northern Japan",
+      "url": "https://www.nippon.com/en/articles/-/59220"
+    },
+    {
+      "name": "NHK WORLD-JAPAN: M7.2 quake hits Hokkaido, no tsunami threat",
+      "url": "https://www3.nhk.or.jp/nhkworld/news/20261218de94028/"
+    },
+    {
+      "name": "Kyodo News: Japan Meteorological Agency automated earthquake alert",
+      "url": "https://english.kyodonews.net/articles/-/95036"
+    }
+  ],
+  "body": [
+    "TOKYO — A powerful earthquake with a preliminary magnitude of 7.2 struck off the eastern coast of Japan's northernmost main island of Hokkaido on Friday night, shaking coastal communities strongly before Japanese and U.S. monitoring agencies confirmed there was no tsunami threat.",
+    "The tremor occurred at about 9:55 p.m. local time (12:55 UTC) on December 18, according to the Japan Meteorological Agency (JMA). The agency placed the epicenter in the sea off Shikotan Island, near the Kuril Islands chain at 43.7 degrees north latitude and 147.0 degrees east longitude, at a depth of roughly 40 kilometers. An earthquake early warning was issued as the shaking began.",
+    "The strongest ground motion was recorded in the eastern Hokkaido town of Betsukai, which registered upper 5 on Japan's 0-to-7 seismic intensity scale — the fourth-highest tier — according to JMA data carried by The Japan News and Jiji Press. The nearby coastal city of Nemuro and other municipalities in eastern Hokkaido logged lower 5.",
+    "Japan's weather agency issued no tsunami warnings or advisories, saying no tsunami damage was expected from the quake, though slight sea-level changes could occur along the coastline. NHK World also reported that the JMA saw no tsunami danger.",
+    "In Honolulu, the U.S. National Weather Service's Pacific Tsunami Warning Center (PTWC) initially issued a tsunami threat message at 13:03 UTC citing preliminary JMA parameters of magnitude 7.2 in the Kuril Islands, warning that hazardous tsunami waves were possible within 300 kilometers of the epicenter along the coasts of Japan. Thirty minutes later, at 13:33 UTC, the center issued a final message declaring that based on all available data, the tsunami threat had passed and no further action was required beyond normal caution near the sea, though minor sea-level fluctuations could still occur.",
+    "Unlike moment magnitude, which measures total energy released at the fault, Japan's shindo scale measures ground shaking at specific locations. An intensity of upper 5 is strong enough to make standing without support difficult and can topple unfastened furniture or send items falling from shelves.",
+    "Eastern Hokkaido and the adjacent Kuril Islands sit along the Kuril-Kamchatka Trench on the Pacific Ring of Fire, one of the world's most active seismic zones, where the Pacific Plate subducts beneath the Okhotsk Plate. Local authorities and monitoring agencies continued assessing coastal areas late Friday night as residents remained alert for potential aftershocks."
+  ]
+}
