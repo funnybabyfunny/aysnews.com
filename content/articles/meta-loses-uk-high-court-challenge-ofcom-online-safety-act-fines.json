@@ -1,0 +1,48 @@
+{
+  "headline": "Meta loses London High Court challenge to UK Online Safety Act fees and fines",
+  "standfirst": "A London High Court dismissed Meta's judicial review of Ofcom's global-revenue formula for Online Safety Act fees and fines of up to 10% of worldwide turnover.",
+  "summary": "A London High Court dismissed Meta's judicial review of Ofcom's global-revenue formula for Online Safety Act fees and fines of up to 10% of worldwide turnover.",
+  "category": "technology",
+  "kicker": "UK TECH REGULATION",
+  "tags": [
+    "Meta",
+    "Ofcom",
+    "Online Safety Act",
+    "UK High Court",
+    "Tech regulation",
+    "London"
+  ],
+  "city": "LONDON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "image": {
+    "url": "/uploads/meta-loses-uk-high-court-challenge-ofcom-online-safety-act-fines.jpg",
+    "caption": "File photo: Entrance to Meta Platforms headquarters in Menlo Park, California.",
+    "credit": "LPS.1 via Wikimedia Commons (CC0)"
+  },
+  "publishedAt": "2026-12-18T10:43:20Z",
+  "sources": [
+    {
+      "name": "Sky News on X: Meta loses legal challenge to overturn Ofcom's ability to fine tech companies",
+      "url": "https://x.com/SkyNews/status/2133875026377966057"
+    },
+    {
+      "name": "Reuters via StreetInsider: Meta legal challenge against UK media regulator fails",
+      "url": "https://www.streetinsider.com/Reuters/Meta+legal+challenge+against+UK+media+regulator+fails/27493001.html"
+    },
+    {
+      "name": "CryptoBriefing: London court rejects Meta's challenge to Online Safety Act fees and fines",
+      "url": "https://cryptobriefing.com/london-court-rejects-meta-online-safety-act-challenge/"
+    }
+  ],
+  "body": [
+    "Meta Platforms has lost a legal challenge in London's High Court seeking to overturn how Britain's communications regulator calculates fees and potential fines under the UK Online Safety Act, according to a judgment published on Friday and reported by Reuters and Sky News.",
+    "The Facebook and Instagram parent company had filed a judicial review contesting Ofcom's use of \"qualifying worldwide revenue,\" known as QWR, to determine both the annual fees technology firms pay to fund enforcement of the law and the ceiling on financial penalties for violations.",
+    "Under the 2023 Online Safety Act, qualifying worldwide revenue measures income across a parent company's entire global operations rather than limiting the calculation to revenue generated inside the United Kingdom. For serious breaches of the Act, Ofcom is empowered to impose fines of up to 10% of qualifying worldwide revenue or £18 million, whichever is greater.",
+    "During hearings at the High Court on October 13 and 14, 2026, Meta argued that tying fees and potential penalty caps to global turnover was disproportionate and would leave the largest technology companies carrying most of the regulatory cost burden. Ofcom contended that its calculation framework reflected Parliament's intent when lawmakers enacted the legislation to curb harmful online content.",
+    "In Friday's ruling, the High Court dismissed Meta's challenge in full and upheld Ofcom's methodology as lawful and proportionate, according to court summaries cited by Reuters and CryptoBriefing. Sky News reported in a breaking post on X that the decision preserves Ofcom's ability to levy global-revenue-based fines against major platforms. The proceedings focused strictly on the fee and penalty framework; no specific fine had been issued against Meta in connection with the dispute.",
+    "The defeat is Meta's second High Court loss against Ofcom in less than two months over the rollout of the Online Safety Act. On October 30, 2026, the same London court rejected a separate joint challenge brought by Meta, TikTok and X that sought to curb Ofcom's powers to demand internal information from platforms under the statute.",
+    "With the High Court confirming the qualifying worldwide revenue standard, Ofcom retains its full statutory footing to collect enforcement fees and calculate multi-billion-pound maximum penalty caps across major global technology companies operating in the UK as the Online Safety Act regime continues to take effect."
+  ]
+}
