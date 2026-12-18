@@ -1,0 +1,49 @@
+{
+  "headline": "China reports first MERS cases since 2015 in Xinjiang, with one death",
+  "standfirst": "Health authorities in Urumqi confirmed three cases of Middle East respiratory syndrome, including a 79-year-old woman who died, China's first reported infections in 11 years.",
+  "summary": "Health authorities in Urumqi confirmed three cases of Middle East respiratory syndrome, including a 79-year-old woman who died, China's first reported infections in 11 years.",
+  "category": "world",
+  "kicker": "PUBLIC HEALTH",
+  "tags": [
+    "China",
+    "MERS",
+    "Xinjiang",
+    "Urumqi",
+    "Public health",
+    "WHO"
+  ],
+  "city": "BEIJING",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "image": {
+    "url": "/uploads/china-reports-first-mers-cases-since-2015-xinjiang-one-death.jpg",
+    "caption": "File photo: A view of Urumqi, the capital of China's northwestern Xinjiang region.",
+    "credit": "Alexander Flühmann via Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  "publishedAt": "2026-12-18T12:53:25Z",
+  "sources": [
+    {
+      "name": "The Straits Times (Reuters): China reports first MERS cases since 2015, with one death",
+      "url": "https://www.straitstimes.com/asia/east-asia/china-reports-first-mers-cases-since-2015-with-one-death"
+    },
+    {
+      "name": "Global Times: Three MERS cases confirmed in Urumqi, one patient dead, no new cases reported",
+      "url": "https://www.globaltimes.cn/page/202612/1376508.shtml"
+    },
+    {
+      "name": "Xinhua: Official notice on three MERS cases in Urumqi",
+      "url": "https://www.news.cn/20261218/c7636353a3274ceb8bdcc66a42fa0304/c.html"
+    }
+  ],
+  "body": [
+    "China reported three confirmed cases of Middle East respiratory syndrome (MERS) in the northwestern region of Xinjiang on Friday, including one fatality, marking the country's first publicly documented infections of the coronavirus illness since 2015.",
+    "In a statement issued on December 18, the disease prevention and control center in Urumqi, Xinjiang's capital, said three patients who had been identified with pneumonia of unknown origin in succession since November 30 were confirmed to have MERS on Thursday, December 17. Samples from the patients were sent to the Chinese Center for Disease Control and Prevention (China CDC) for verification before national, regional and municipal expert panels confirmed the diagnoses, according to Global Times.",
+    "One of the patients, a 79-year-old woman hospitalized for a severe lung infection, died after developing multiple severe complications and failing to respond to resuscitation efforts. Local health authorities said she had several serious underlying conditions, including autoimmune liver disease, coronary heart disease and chronic obstructive pulmonary disease.",
+    "Of the other two patients, a 54-year-old man hospitalized for a lung infection has made a full clinical recovery, while an 83-year-old woman hospitalized for a severe lung infection has shown signs of improvement, according to the Urumqi center.",
+    "Authorities said there was no indication of wider spread. \"To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts,\" the Urumqi disease prevention and control center said in its statement, as reported by Reuters via The Straits Times. Officials added that Urumqi has carried out comprehensive risk screening, epidemiological investigations, and preliminary screening and triage measures since November 30.",
+    "It remained unclear how the three patients contracted the virus or whether the cluster was linked to international travel. Reuters reported that China's National Disease Control and Prevention Administration did not immediately respond to a request for comment on the source of the infections.",
+    "According to the China CDC website, China's last previously documented confirmed MERS case occurred in Guangdong province in 2015 and involved an imported infection in a South Korean man linked to that year's outbreak in South Korea.",
+    "MERS is a potentially fatal respiratory illness caused by the Middle East respiratory syndrome coronavirus (MERS-CoV), first identified in 2012. Common symptoms include fever, cough and shortness of breath, and pneumonia frequently develops. According to the World Health Organization, more than 2,600 laboratory-confirmed human cases have been recorded in over 20 countries worldwide, with roughly 37% of reported patients dying — a proportion the UN agency cautions likely overestimates the true fatality rate because mild or asymptomatic cases may go undetected."
+  ]
+}
