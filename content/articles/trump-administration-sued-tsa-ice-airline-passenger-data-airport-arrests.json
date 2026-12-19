@@ -1,0 +1,51 @@
+{
+  "headline": "Trump administration sued over TSA and ICE use of airline passenger data for airport arrests",
+  "standfirst": "Unions and immigrant rights groups filed a federal lawsuit in Boston challenging TSA sharing of Secure Flight airline passenger data with ICE for airport arrests.",
+  "summary": "Immigrant rights groups and labor unions sued TSA, ICE and DHS in Boston federal court to block the use of airline passenger data for airport immigration arrests.",
+  "category": "politics",
+  "kicker": "US IMMIGRATION",
+  "tags": [
+    "Donald Trump",
+    "TSA",
+    "ICE",
+    "Department of Homeland Security",
+    "Secure Flight",
+    "Boston",
+    "Aviation"
+  ],
+  "city": "BOSTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/trump-administration-sued-tsa-ice-airline-passenger-data-airport-arrests.jpg",
+    "caption": "File photo: A Transportation Security Administration security checkpoint at a U.S. airport.",
+    "credit": "Tony Webster via Wikimedia Commons (CC BY 2.0)"
+  },
+  "publishedAt": "2026-12-19T10:55:20Z",
+  "sources": [
+    {
+      "name": "Reuters on X: Trump administration sued over use of airline passenger data for immigration arrests",
+      "url": "https://x.com/Reuters/status/2134237323281756196"
+    },
+    {
+      "name": "American Oversight: Groups sue TSA, ICE for unlawful use of passenger information to aid in airport arrests",
+      "url": "https://americanoversight.org/press-release/groups-sue-tsa-ice-for-unlawful-use-of-passenger-information-to-aid-in-airport-arrests/"
+    },
+    {
+      "name": "Reuters: Trump administration sued over use of airline passenger data for immigration arrests",
+      "url": "https://www.reuters.com/legal/government/trump-administration-sued-over-use-airline-passenger-data-immigration-arrests-2026-12-19/"
+    }
+  ],
+  "body": [
+    "A coalition of immigrant rights organizations and major U.S. labor unions sued President Donald Trump's administration on Friday in federal court in Boston, seeking to halt the use of airline passenger data to target travelers for immigration arrests at airports.",
+    "The lawsuit, filed in the U.S. District Court for the District of Massachusetts as Venezuelan Association of Massachusetts, et al. v. Transportation Security Administration, et al., names the Transportation Security Administration, U.S. Immigration and Customs Enforcement and the Department of Homeland Security as defendants. Asian Law Caucus, American Oversight and Covington & Burling LLP represent six plaintiff organizations: the Venezuelan Association of Massachusetts, the Association of Flight Attendants-CWA, the American Federation of Teachers, Make the Road New York, the Service Employees International Union and the UndocuBlack Network.",
+    "According to the complaint and Reuters, the TSA began sharing passenger information collected through its Secure Flight Program with ICE in May 2025. Secure Flight data, which includes travelers' names, dates of birth and itineraries, has historically been gathered for aviation security and counterterrorism screening.",
+    "Plaintiffs say ICE used that data after adopting an Airport Arrest Policy in July 2026 that expanded domestic airport enforcement to people pursuing immigration status, including travelers with pending asylum or family-based applications and individuals with expired visas. The groups allege the policy drove a surge of up to 800 percent in ICE airport arrests in a single month and facilitated hundreds of detentions.",
+    "The plaintiffs contend the data-sharing arrangement and arrest policy violate the federal Administrative Procedure Act, arguing that the TSA lacked legal authority to repurpose aviation security data for immigration enforcement and that ICE bypassed legal requirements governing the detention of noncitizens. In their press release, the groups noted that several federal courts have already ordered the release of people detained at airports after finding ICE arrested them without warrants or substantiated justification.",
+    "“Whether you are returning from a work trip or going to visit family, ICE arrest and detention should be the last thing on anyone's mind when they board a plane.” — Evelyn Wiese, immigrant rights program director at Asian Law Caucus",
+    "American Oversight executive director Chioma Chukwu said the agencies built the data-sharing arrangement in secret without public or congressional scrutiny. \"No agency should be able to repurpose the private data of millions of travelers without scrutiny. Now a court will have the chance to say so,\" she said in a statement.",
+    "The Department of Homeland Security, which oversees both the TSA and ICE, did not respond to a Reuters request for comment. High-profile enforcement actions at airports have drawn public scrutiny in recent months, including an incident last month in which officers detained a Mexican citizen and his daughter on a jetway at a Seattle-area airport as passengers boarded an Alaska Airlines flight.",
+    "The legal challenge comes during the peak December holiday travel season. Plaintiffs are asking the Boston federal court to strike down ICE's Airport Arrest Policy and block the transfer and use of TSA passenger records for immigration arrests, while labor and civil rights groups plan a national day of protests on Monday, including a rally at San Francisco International Airport."
+  ]
+}
