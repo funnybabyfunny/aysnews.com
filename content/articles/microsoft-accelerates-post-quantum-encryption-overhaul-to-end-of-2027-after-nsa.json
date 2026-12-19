@@ -1,0 +1,49 @@
+{
+  "headline": "Microsoft Accelerates Post-Quantum Encryption Overhaul to End of 2027 After NSA AI Warning",
+  "standfirst": "Microsoft moved its post-quantum hybrid cryptography target from 2029 to the end of 2027 and joined the Post-Quantum Cryptography Alliance following an NSA warning on AI threats.",
+  "summary": "Microsoft moved its post-quantum hybrid cryptography target from 2029 to the end of 2027 and joined the Post-Quantum Cryptography Alliance following an NSA warning on AI threats.",
+  "category": "technology",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "Microsoft",
+    "Post-Quantum Cryptography",
+    "NSA",
+    "Cybersecurity",
+    "Mark Russinovich",
+    "Artificial Intelligence"
+  ],
+  "city": "REDMOND",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/microsoft-accelerates-post-quantum-encryption-overhaul-to-end-of-2027-after-nsa.jpg",
+    "caption": "File photo: A Microsoft sign.",
+    "credit": "Unknown author via Wikimedia Commons (Public domain)"
+  },
+  "publishedAt": "2026-12-19T02:04:32Z",
+  "sources": [
+    {
+      "name": "Reuters on X: Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+      "url": "https://x.com/Reuters/status/2134106508992336357"
+    },
+    {
+      "name": "Microsoft Security Blog: Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    },
+    {
+      "name": "Reuters: Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+      "url": "https://www.reuters.com/5f374b32b07b/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
+    }
+  ],
+  "body": [
+    "Microsoft announced on Friday that it is accelerating its transition to post-quantum and hybrid encryption across its critical products and services, moving its target completion date from 2029 to the end of 2027. The overhaul follows a warning from the U.S. National Security Agency that rapid advances in artificial intelligence pose a growing threat to widely used encryption standards, according to Reuters and a company security blog post.",
+    "In a blog post published December 18, Mark Russinovich, chief technology officer, deputy chief information security officer and technical fellow for Microsoft Azure, said recent findings from frontier AI laboratories indicate that AI systems can uncover new attacks on the mathematical foundations of classical cryptography. While future quantum computers originally drove the push toward post-quantum cryptography (PQC), Russinovich wrote that emerging AI risks make a faster shift to hybrid cryptography necessary.",
+    "“We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk.” — Mark Russinovich, CTO and Deputy CISO, Microsoft Azure, in a Microsoft Security Blog post",
+    "Hybrid cryptography pairs traditional encryption algorithms with post-quantum algorithms designed to withstand attacks from powerful quantum computers. Microsoft said the dual approach also strengthens cryptographic agility, allowing organizations to update algorithms more easily as standards evolve. The company plans to release a fuller transition plan and roadmap in late January 2027.",
+    "Alongside the shortened timeline, Microsoft joined the Post-Quantum Cryptography Alliance (PQCA), a Linux Foundation initiative launched in 2024 to advance quantum-resistant encryption. Microsoft said it will work with alliance members to establish an industry standard for cryptographic agility so organizations can swap out encryption algorithms through configuration updates rather than rewriting and redeploying individual applications.",
+    "Microsoft noted that it also recently joined Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI and Oracle in a joint statement backing faster adoption of post-quantum cryptography. Earlier in December, Google and Mozilla similarly said their browsers would move away from the widely deployed P-256 cryptographic standard, Reuters reported.",
+    "The company's push builds on its Quantum Safe Program, created in 2023, and earlier post-quantum research dating back to 2014. Microsoft has already added PQC capabilities to SymCrypt, the core cryptographic library used across Windows, Azure Linux and .NET, and continues to work on emerging schemes including FrodoKEM, an unstructured lattice-based algorithm co-designed by Microsoft and standardized by the International Organization for Standardization.",
+    "To help enterprise customers prepare, Microsoft said it will roll out new secure cryptography and PQC readiness initiatives in early 2027 inside Microsoft Security Exposure Management and Microsoft Perception. Those tools will compile a single inventory of certificates, algorithms, libraries and dependencies across applications and infrastructure, while code-scanning alerts in GitHub will flag cryptographic risks in source code."
+  ]
+}
