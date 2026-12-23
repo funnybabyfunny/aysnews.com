@@ -1,0 +1,49 @@
+{
+  "headline": "SpaceX recovers Starship booster and upper stage in first-ever full orbital rocket catch",
+  "standfirst": "SpaceX caught both its Super Heavy booster and Ship 43 upper stage at Starbase, Texas, after a 22-hour Flight 16 mission that deployed 24 Starlink V3 satellites.",
+  "summary": "SpaceX caught both its Super Heavy booster and Ship 43 upper stage at Starbase, Texas, after a 22-hour Flight 16 mission that deployed 24 Starlink V3 satellites.",
+  "category": "science",
+  "kicker": "SPACEFLIGHT",
+  "tags": [
+    "SpaceX",
+    "Starship",
+    "Elon Musk",
+    "Super Heavy",
+    "Starlink",
+    "NASA"
+  ],
+  "city": "STARBASE, TEXAS",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "image": {
+    "url": "/uploads/spacex-recovers-starship-booster-upper-stage-first-full-orbital-catch.jpg",
+    "caption": "File photo: SpaceX Starship hardware at Starbase in South Texas.",
+    "credit": "Michael Borkson via Wikimedia Commons (CC BY 2.0)"
+  },
+  "publishedAt": "2026-12-23T03:25:43Z",
+  "sources": [
+    {
+      "name": "The Washington Post on X: SpaceX recovers both Starship launch system components after 22-hour flight",
+      "url": "https://x.com/washingtonpost/status/2135574872860303544"
+    },
+    {
+      "name": "CNBC: SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+    },
+    {
+      "name": "Associated Press: SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+      "url": "https://apnews.com/article/starship-spacex-elon-musk-rocket-40de4c4b968b6d17f1c874b0c1ea680d"
+    }
+  ],
+  "body": [
+    "SpaceX achieved the first full recovery of an orbital launch vehicle on Tuesday, catching both the Super Heavy booster and the Starship upper stage back at its launch tower in Starbase, Texas, after a 22-hour test flight, the company and U.S. media reported.",
+    "Ship 43, the rocket's upper stage, returned from orbit and settled into the mechanical arms of SpaceX's launch tower at around 1:45 p.m. local time (2:45 p.m. ET) on Tuesday, according to CNBC and the Associated Press. The catch followed Monday afternoon's liftoff of Starship Flight 16, during which the first-stage Super Heavy booster flew back to the Texas pad and was caught by the tower arms roughly six minutes after launch, even after one booster engine failed to relight.",
+    "“This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad.” — SpaceX, in a post on X",
+    "During the roughly 22-hour orbital mission, Starship deployed 24 Starlink V3 satellites designed to expand network capacity and internet speeds for SpaceX's satellite broadband constellation, which operates more than 11,000 satellites, CNBC reported. The mission had lifted off Monday after an aborted attempt on Sunday.",
+    "The double catch clears a major engineering hurdle that had eluded SpaceX during an earlier test in November, when the company caught the Starship upper stage for the first time after 14 orbits around Earth but failed to recover the Super Heavy booster. SpaceX chief executive Elon Musk hailed Tuesday's result in a post on X, saying both vehicles survived intact.",
+    "“Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets.” — Elon Musk, SpaceX CEO, on X",
+    "Starship, the world's largest and most powerful launch vehicle, is central to NASA's lunar exploration plans and to Musk's long-term ambitions for moon and Mars missions, the Washington Post and Associated Press noted. The milestone also carries commercial stakes following SpaceX's June initial public offering, as investors watch whether the company can rapidly refurbish and refly both stages to drive down launch costs.",
+    "SpaceX has already been scaling back its workhorse Falcon 9 program and has reportedly paused commercial Falcon 9 reservations starting in late 2028, CNBC reported. In August, Musk wrote on X that once Starship flies reliably several times a week, SpaceX plans to shift engineering and production resources from Falcon to Starship to push toward multiple launches per day."
+  ]
+}
