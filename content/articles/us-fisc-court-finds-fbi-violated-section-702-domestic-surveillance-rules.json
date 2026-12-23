@@ -1,0 +1,49 @@
+{
+  "headline": "US Intelligence Court Finds FBI Violated Section 702 Domestic Surveillance Rules",
+  "standfirst": "A declassified Foreign Intelligence Surveillance Court opinion released after Congress extended Section 702 found FBI filtering tools bypassed privacy safeguards for Americans' data.",
+  "summary": "A declassified Foreign Intelligence Surveillance Court opinion released after Congress extended Section 702 found FBI filtering tools bypassed privacy safeguards for Americans' data.",
+  "category": "politics",
+  "kicker": "US SURVEILLANCE",
+  "tags": [
+    "FBI",
+    "Section 702",
+    "FISA",
+    "Foreign Intelligence Surveillance Court",
+    "ODNI",
+    "US surveillance"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/us-fisc-court-finds-fbi-violated-section-702-domestic-surveillance-rules.jpg",
+    "caption": "File photo: The J. Edgar Hoover Building, headquarters of the Federal Bureau of Investigation, in Washington, D.C.",
+    "credit": "Tim Evanson via Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  "publishedAt": "2026-12-23T07:43:02Z",
+  "sources": [
+    {
+      "name": "Reuters on X: US court finds FBI violated domestic surveillance rules",
+      "url": "https://x.com/Reuters/status/2135639071477108812"
+    },
+    {
+      "name": "Reuters: US court finds FBI violated domestic surveillance rules",
+      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/"
+    },
+    {
+      "name": "Nextgov/FCW: FBI failed to track some searches of Americans' data under contentious surveillance program, court says",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/"
+    }
+  ],
+  "body": [
+    "A newly declassified U.S. intelligence court opinion shows the Federal Bureau of Investigation violated legal rules governing a contentious domestic surveillance program, with officials releasing the ruling after Congress voted to extend the authority.",
+    "The March 17 opinion from the Foreign Intelligence Surveillance Court, made public on Monday by the Office of the Director of National Intelligence (ODNI) and reported by Reuters and Nextgov/FCW, found that FBI procedures for searching intercepted communications for evidence of crimes did not comply with the law.",
+    "At issue is Section 702 of the Foreign Intelligence Surveillance Act (FISA), which allows U.S. intelligence agencies to compel American technology and telecommunications companies to hand over texts, emails and phone calls of targeted foreigners abroad without individual warrants. Communications involving Americans are also swept into those databases when they correspond with foreign targets, and the FBI can query the stored data for U.S. person information.",
+    "According to the court opinion, certain filtering tools used by FBI personnel allowed analysts to run additional searches of intelligence databases without triggering concurrent privacy safeguards required to protect Americans' data. The court rejected the government's argument on appeal that post-query filtering — such as retrieving emails tied to a foreign target and then entering an American's address to isolate exchanges — was exempt from querying rules because the data had already been retrieved.",
+    "The opinion stated that government reporting \"on the agencies' querying practices has been significantly incomplete.\" The number of affected searches, including those involving U.S. persons, was redacted. The court also noted that U.S. officials initially underestimated the scope of the violations and allowed FBI personnel to continue using the problematic features while investigating the issue.",
+    "The finding invalidated proposed querying procedures across all four intelligence agencies authorized to directly handle Section 702 data: the FBI, the National Security Agency, the Central Intelligence Agency and the National Counterterrorism Center, Nextgov/FCW reported. A coinciding appellate decision was issued last week.",
+    "The court's scrutiny dates back to at least September 2024, when it began examining an advanced FBI filtering tool. By March 2025, the Justice Department's National Security Division determined the tool was conducting additional searches against raw intelligence without historical records to verify compliance. The FBI temporarily disabled the feature and restored a modified version in June 2025, before notifying the court on January 15 that several filtering functions across two FBI systems — some designed around 2014 — could violate internal procedures and FISA itself.",
+    "The release follows Congress approving legislation extending Section 702 through June 17, 2027, without a warrant requirement for queries of Americans' data sought by privacy advocates. Senators Ron Wyden, D-Ore., and Adam Schiff, D-Calif., had pressed for months for the opinion's declassification, arguing it detailed \"serious abuses of Americans' rights.\" With the current extension set to expire in June 2027, the disclosures are expected to renew congressional debate over oversight and compliance safeguards ahead of the next reauthorization fight."
+  ]
+}
