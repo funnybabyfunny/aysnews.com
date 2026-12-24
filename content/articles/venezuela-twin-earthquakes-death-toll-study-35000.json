@@ -1,0 +1,50 @@
+{
+  "headline": "Venezuela twin earthquakes may have killed nearly 35,000, new study estimates",
+  "standfirst": "Consulting firm Anova estimates 34,800 deaths from Venezuela's June 24 twin earthquakes—more than five times the government's official count of 6,509.",
+  "summary": "Consulting firm Anova estimates 34,800 deaths from Venezuela's June 24 twin earthquakes—more than five times the government's official count of 6,509.",
+  "category": "world",
+  "kicker": "VENEZUELA EARTHQUAKES",
+  "tags": [
+    "Venezuela",
+    "La Guaira",
+    "Caracas",
+    "Earthquake",
+    "Anova",
+    "Delcy Rodríguez",
+    "Omar Zambrano",
+    "Latin America"
+  ],
+  "city": "CARACAS",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-24T20:03:12Z",
+  "sources": [
+    {
+      "name": "The Straits Times on X: Expert study says Venezuela twin quakes may have killed almost 35,000",
+      "url": "https://x.com/straits_times/status/2136187291076829274"
+    },
+    {
+      "name": "AFP via Jamaica Observer: Expert study says Venezuela twin quakes may have killed almost 35,000",
+      "url": "https://www.jamaicaobserver.com/2026/12/24/expert-study-says-venezuela-twin-quakes-may-killed-almost-35000/"
+    },
+    {
+      "name": "AP News: What to know about 'doublet' earthquakes that struck Venezuela",
+      "url": "https://apnews.com/article/venezuela-earthquakes-doublet-f61cc9b92ba4e0735cfed6391c21e4fd"
+    },
+    {
+      "name": "Live Science: Venezuela's devastating earthquake 'doublet' in June unleashed one of the most powerful 'killer pulses' ever recorded",
+      "url": "https://www.livescience.com/planet-earth/earthquakes/venezuelas-devastating-earthquake-doublet-in-june-unleashed-one-of-the-most-powerful-killer-pulses-ever-recorded-cctv-footage-reveals"
+    }
+  ],
+  "body": [
+    "The back-to-back earthquakes that devastated Venezuela's northern coast in June may have killed nearly 35,000 people—more than five times the government's official toll—according to a statistical study released on Thursday by Venezuelan consulting firm Anova, Agence France-Presse reported.",
+    "Anova's study places the most probable death toll at 34,800, within a central range of roughly 27,000 to 40,000 fatalities. The findings were published on December 24, marking six months since the June 24 disaster struck the coastal state of La Guaira, north of Caracas.",
+    "“When I tell you that this figure of 34,800 is the final result, that doesn’t mean it’s the only possible one, but that it’s the central estimate derived from 5,000 simulations.” — Omar Zambrano, chief economist at Anova, speaking to AFP",
+    "To arrive at the estimate, Anova conducted field assessments of approximately 1,000 damaged and collapsed buildings in La Guaira, AFP reported. Researchers then ran 5,000 statistical simulations using a probability model that combined the state's population, satellite-derived data on how many people were present when the tremors hit, and the estimated lethality of individual structures based on their size and state of repair.",
+    "The government of interim president Delcy Rodríguez last updated its official death toll on August 24, recording 6,509 fatalities. Authorities have never published an official count of the missing, a figure some organizations have estimated at around 10,000.",
+    "The June 24 catastrophe was triggered by a rare earthquake \"doublet\"—two powerful quakes of magnitudes 7.2 and 7.5 that struck just 39 seconds apart along the boundary where the Caribbean and South American tectonic plates meet, according to the U.S. Geological Survey and the Associated Press. Dozens of residential and commercial buildings collapsed in seconds across La Guaira, including in coastal communities such as Caraballeda and Catia La Mar.",
+    "Anova's casualty modeling follows separate seismological research published earlier this week in The Seismic Record. In that study, scientists reconstructed ground movement from closed-circuit television footage recorded in Caraballeda during the June 24 rupture and concluded that the doublet unleashed one of the most powerful ground-motion pulses ever documented, helping explain why so many structures failed so rapidly.",
+    "With no updated government casualty tally since late August and thousands still unaccounted for, Anova's findings underscore the scale of the human loss in La Guaira and renew scrutiny over the official accounting of one of the deadliest disasters in modern Venezuelan history."
+  ]
+}
