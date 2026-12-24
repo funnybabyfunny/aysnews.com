@@ -1,0 +1,51 @@
+{
+  "headline": "Dutch court orders Meta to halt smart glasses sales in the Netherlands",
+  "standfirst": "The Amsterdam District Court ruled Meta's camera-equipped smart glasses pose an unacceptable privacy threat and barred AI training on Dutch residents' footage.",
+  "summary": "The Amsterdam District Court ruled Meta's camera-equipped smart glasses pose an unacceptable privacy threat and barred AI training on Dutch residents' footage.",
+  "category": "technology",
+  "kicker": "PRIVACY RULING",
+  "tags": [
+    "Meta",
+    "Netherlands",
+    "Amsterdam District Court",
+    "Smart glasses",
+    "GDPR",
+    "Privacy"
+  ],
+  "city": "AMSTERDAM",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-24T13:17:42Z",
+  "sources": [
+    {
+      "name": "BBC News on X: Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://x.com/BBCNews/status/2136086434607956425"
+    },
+    {
+      "name": "The Straits Times on X: Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://x.com/straits_times/status/2136087617598878100"
+    },
+    {
+      "name": "Reuters: Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+    },
+    {
+      "name": "The Verge: Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
+      "name": "ABC News: Dutch court bans sale of Meta glasses, citing privacy concerns",
+      "url": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
+    }
+  ],
+  "body": [
+    "A Dutch court on Thursday ordered US technology giant Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the camera-equipped devices pose an unacceptable threat to privacy by making covert filming too easy, Reuters and BBC News reported.",
+    "In an interim civil ruling, the Amsterdam District Court also barred Meta from processing recordings of people living in the Netherlands or using such footage to train artificial intelligence models. According to Reuters and The Verge, the company faces penalties of €100,000 (about $106,750) per day, capped at €10 million, if it fails to comply by January 18. The Verge reported that the financial penalties apply to Meta and not to its manufacturing partner Luxottica.",
+    "In a summary of its decision, the court said the glasses' discreet design and an ineffective recording indicator light make it easier to film bystanders without their knowledge or consent. The judge also found that Meta's handling of footage from the devices breaches the European Union's General Data Protection Regulation (GDPR) and rejected Meta's argument that individual wearers should bear sole responsibility for misuse.",
+    "“Although individual users are responsible and liable for unlawful conduct, Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others.” — Amsterdam District Court ruling summary, December 24, 2026",
+    "The lawsuit was brought by Dutch consumer association Consumentenbond together with digital rights groups Offlimits and The Firewall. Welcoming the decision, The Firewall chairman Eric Smit said in a statement reported by ABC News and Reuters that \"private companies like Meta cannot be allowed to introduce a surveillance state by stealth,\" urging lawmakers to ban wearable spying devices.",
+    "Meta said on Thursday that it fundamentally disagreed with the order and would appeal. According to Reuters, the company stated that the decision was \"based on an incorrect assessment of how our products and privacy protections work.\" A Meta spokesperson told reporters that the glasses include privacy safeguards that go beyond what smartphones offer and comply with applicable European data protection laws.",
+    "Although the injunction applies only within the Netherlands, Reuters described it as one of the world's most far-reaching legal curbs yet on camera-equipped smart glasses as major tech firms push to make them a mass-market product. The European Commission is separately preparing joint guidance with the European Data Protection Board on how companies can meet transparency requirements under the EU's AI Act and GDPR, ABC News reported."
+  ]
+}
