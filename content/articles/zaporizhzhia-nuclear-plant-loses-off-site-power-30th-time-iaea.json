@@ -1,0 +1,49 @@
+{
+  "headline": "Zaporizhzhia nuclear plant loses off-site power for three hours, IAEA says, 30th blackout of the war",
+  "standfirst": "The IAEA said Europe's largest nuclear plant was cut off from the grid for about three hours on Wednesday and emergency diesel generators started as expected.",
+  "summary": "The IAEA said Europe's largest nuclear plant was cut off from the grid for about three hours on Wednesday and emergency diesel generators started as expected.",
+  "category": "world",
+  "kicker": "UKRAINE NUCLEAR SAFETY",
+  "tags": [
+    "Zaporizhzhia",
+    "IAEA",
+    "Rafael Grossi",
+    "Ukraine",
+    "Russia",
+    "Nuclear safety",
+    "Rosatom"
+  ],
+  "city": "VIENNA",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "publishedAt": "2026-12-30T16:29:49Z",
+  "sources": [
+    {
+      "name": "IAEA on X: Zaporizhzhya NPP briefly lost off-site power for around three hours, its 30th loss of external power",
+      "url": "https://x.com/iaeaorg/status/2138280511843803425"
+    },
+    {
+      "name": "Nuclear News Network: Zaporizhzhia diesel reserve rises to about 20 days",
+      "url": "https://www.nuclearnewsnetwork.com/news/zaporizhzhia-diesel-reserve-20-days-december-2026"
+    },
+    {
+      "name": "IAEA: Director General statements on the situation in Ukraine",
+      "url": "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine"
+    },
+    {
+      "name": "Reuters on X: Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+      "url": "https://x.com/Reuters/status/2138309157316858100"
+    }
+  ],
+  "body": [
+    "The Zaporizhzhia Nuclear Power Plant in Russian-occupied southern Ukraine lost its connection to off-site power for around three hours on Wednesday morning, the International Atomic Energy Agency said, citing its team of experts stationed at the site.",
+    "It was the 30th time the plant has lost external power during the war, the IAEA said in a post on X on 30 December. All four emergency diesel generators that were on standby started as expected and supplied the electricity the site needs for its safety systems until the grid connection was restored.",
+    "IAEA Director General Rafael Grossi said the outage once again highlighted the fragility of the electrical grid around the plant amid continuous military drone activity and harsh winter conditions. The agency did not say what caused the power line to go down.",
+    "The plant, Europe's largest nuclear power station, has been held by Russian forces since the early weeks of the 2022 full-scale invasion. Its six reactors are shut down, but the fuel in the reactor cores and in spent-fuel pools still needs a steady power supply for cooling. When off-site lines fail, the site has to rely on diesel generators.",
+    "That reliance has drawn growing attention in recent weeks. In its 23 December update, the IAEA said it had been told that recent fuel deliveries had brought the plant's diesel reserve to roughly 20 days of operation under a loss-of-power scenario. The agency cautioned that the same reserve must also cover winter heating and a planned wastewater-treatment operation, Nuclear News Network reported. Before Wednesday's incident, the plant had lost off-site power 29 times during the conflict, including 17 times in 2026.",
+    "The update followed a 21 December meeting in Kaliningrad between Grossi and Rosatom Director General Alexey Likhachev at which diesel supplies were among the issues discussed. The IAEA also reported that a fuel tanker was attacked about two kilometres from the plant on 15 December, and its team later saw a burned and destroyed tanker at the site.",
+    "Wednesday's blackout comes as Moscow and Kyiv carry out a prisoner exchange and as Russia keeps up strikes on Ukraine ahead of a proposed New Year truce, according to Reuters. Attacks on Ukraine's energy system during the winter have repeatedly disrupted the high-voltage lines that link the occupied plant to the grid.",
+    "The IAEA has kept a rotating team of experts at the site since September 2022 and has repeatedly called on both sides to avoid military activity that could endanger it. Further details on the latest outage are expected in the agency's next regular update on the situation in Ukraine."
+  ]
+}
