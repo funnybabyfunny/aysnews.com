@@ -1,0 +1,53 @@
+{
+  "headline": "Singapore cyberattacks: Singapore Pools, Endowus breaches add to wave exposing data of over a million people",
+  "standfirst": "Singapore Pools says data of about 494,000 users was accessed as Endowus, Maybank and NHG Health breaches push the city-state onto heightened cyber alert.",
+  "summary": "Singapore Pools says data of about 494,000 users was accessed as Endowus, Maybank and NHG Health breaches push the city-state onto heightened cyber alert.",
+  "category": "technology",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "Singapore",
+    "Singapore Pools",
+    "Endowus",
+    "Data breach",
+    "Cyberattack",
+    "Cyber Security Agency of Singapore",
+    "Maybank",
+    "NHG Health"
+  ],
+  "city": "SINGAPORE",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-30T05:15:59Z",
+  "sources": [
+    {
+      "name": "Bloomberg on X: Singapore reeling from a wave of cyberattacks that compromised data of millions",
+      "url": "https://x.com/business/status/2138133493351604299"
+    },
+    {
+      "name": "Bloomberg: Singapore cyberattacks expose millions of records as AI fuels hacking threats",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats"
+    },
+    {
+      "name": "CNA: About 494,000 Singapore Pools users' data compromised in cybersecurity incident",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+    },
+    {
+      "name": "Reuters: Singapore Pools, Advancer Global join growing list of cyberattack targets in city-state",
+      "url": "https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/"
+    },
+    {
+      "name": "The Business Times via Tabla: Endowus hit by breach amid wave of cyberattacks",
+      "url": "https://www.tabla.com.sg/news/singapore/endowus-hit-breach-amid-wave-cyberattacks"
+    }
+  ],
+  "body": [
+    "Singapore is grappling with a run of cyberattacks on companies and public-sector organisations that has exposed the personal data of well over a million people in recent weeks, with the betting operator Singapore Pools and the wealth platform Endowus the latest to disclose breaches, Bloomberg, Reuters and local media reported.",
+    "Singapore Pools, the city-state's only legal betting operator, said on Tuesday that the personal data of about 494,000 users had been accessed through a system used to verify identities when customers open or reactivate accounts, CNA reported. Names, identification numbers, residential addresses, dates of birth and nationalities were taken, along with about 500 supporting documents. The company said it detected the incident on 26 December, contained it that night and suspended the affected module, and that it had found no evidence that betting accounts, passwords or balances were compromised. Customers who verified their identity through the government's Singpass system were not affected.",
+    "Also on Tuesday, Endowus told affected clients that an unauthorised party had used the access privileges of a vendor, Nightfall, to download files from its internal document storage on 24 December, exposing legal names, email addresses and account statuses, The Business Times reported. Endowus said there was no sign of unauthorised access to client accounts, investments or cash, but warned that scammers could use the information to impersonate the firm, banks or the authorities. It has notified the Monetary Authority of Singapore and the Personal Data Protection Commission. Reuters reported that recruitment firm Advancer Global had also joined the list of targets.",
+    "The disclosures follow a string of earlier incidents. Maybank Singapore said on Sunday that a cyberattack on its online banking platform affected about 1,160 customers, 138 of whom suffered unauthorised transfers totalling S$227,000, which the bank said it would reimburse. Days earlier, public healthcare cluster NHG Health said the personal information of 1.1 million people had been accessed through its customer relationship management system. Brokerage UOB Kay Hian and investment manager Azalea Investment Management each reported incidents affecting more than 80,000 people in November.",
+    "Since September, the average monthly number of reported cyber incidents in Singapore has been three times the level recorded between January and August, according to The Business Times. The government raised the national cyberthreat alert level to a heightened state on 21 December as a precaution.",
+    "Police and the Cyber Security Agency of Singapore said on Sunday that recent breaches involved artificial intelligence-enabled tools such as one called Artex, believed to have been deployed by suspects based overseas. Bloomberg reported that the wave of attacks has exposed vulnerabilities in one of the world's most digitised economies as AI fuels hacking threats.",
+    "Singapore Pools said it would notify affected customers by email on Wednesday and would not contact them by phone or text message or ask for personal details. Investigations into the incidents are continuing."
+  ]
+}
