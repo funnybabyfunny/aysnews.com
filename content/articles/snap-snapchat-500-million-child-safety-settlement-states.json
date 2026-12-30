@@ -1,0 +1,55 @@
+{
+  "headline": "Snap to pay up to $500 million in Snapchat child-safety settlement with US states",
+  "standfirst": "Snap reached a settlement with 38 attorneys general requiring time limits, night blocks and safer messaging for teens, paying $337 million and up to $500 million.",
+  "summary": "Snap reached a settlement with 38 attorneys general requiring time limits, night blocks and safer messaging for teens, paying $337 million and up to $500 million.",
+  "category": "technology",
+  "kicker": "SOCIAL MEDIA AND TEENS",
+  "tags": [
+    "Snap",
+    "Snapchat",
+    "Rob Bonta",
+    "Nick Brown",
+    "Teen safety",
+    "Social media",
+    "Meta",
+    "Attorneys general"
+  ],
+  "city": "OAKLAND",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-30T17:30:45Z",
+  "sources": [
+    {
+      "name": "California Attorney General: Bonta secures settlement with parent company of Snapchat",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+    },
+    {
+      "name": "Washington Attorney General: AG Brown joins bipartisan national settlement with Snapchat over youth safety",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-joins-bipartisan-national-settlement-snapchat-over-youth-safety"
+    },
+    {
+      "name": "BBC News on X: Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://x.com/BBCNews/status/2138321989978738966"
+    },
+    {
+      "name": "CBS News on X: Snap will pay up to $500 million to settle lawsuit with dozens of US states",
+      "url": "https://x.com/CBSNews/status/2138310900301890019"
+    },
+    {
+      "name": "Bloomberg: Snap to pay up to $500 million in child-safety settlement with states",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states"
+    }
+  ],
+  "body": [
+    "Snap Inc., the parent company of Snapchat, has agreed to a settlement with a bipartisan coalition of 38 US attorneys general over claims that it misled the public about the safety of its app for young users, state officials announced on Wednesday, 30 December.",
+    "Under the agreement, Snap will pay $337 million to the participating states over eight years, Washington Attorney General Nick Brown's office said. The total rises to as much as $500 million if every eligible state and territory ultimately signs on. California will receive $49 million and Washington about $9.6 million, according to the two states. The settlement was filed in San Francisco Superior Court and still needs court approval.",
+    "The multistate investigation found that Snap designed Snapchat with features that kept children hooked, including recommendation algorithms, beauty filters linked to negative social comparison and game-like mechanics such as Snapstreaks, California Attorney General Rob Bonta's office said. Investigators also found that the app allowed adults to befriend teens easily, showed teens' locations to adults on Snap Map and let teens send and receive nude images with no safeguards. The states said those features had been used to harass, bully and blackmail teens and had led to suicides.",
+    "The agreement also resolves allegations that the company failed to respond properly to law enforcement requests in cases involving crimes against children, according to Washington's attorney general.",
+    "The settlement requires sweeping product changes by 1 August 2027. Teens will face a 90-minute daily limit on the app, with notices after 15 minutes of continuous use and a required pause at 60 minutes of cumulative use, for five years. Content feeds will be blocked for children between midnight and 6 a.m., and push notifications will be switched off on weekdays from 8 a.m. to 3 p.m. during the school year.",
+    "Snap must also strengthen age checks, turn off visible like counts on teens' content, remove beauty filters that mimic cosmetic surgery for teens and expand parental controls. On messaging, chats will be kept for seven days by default instead of disappearing, teens and parents will be able to disable features such as Snapstreaks, and the company must blur images that may contain nudity and add warnings when teens connect with potential bad actors. An independent auditor will monitor compliance for five years.",
+    "State officials said many of the terms mirror a settlement reached with Meta earlier this year. Washington's attorney general said the daily limit would drop to 60 minutes for 10 years if TikTok and YouTube adopt comparable terms.",
+    "\"Our settlement includes many of the transformative changes included in our settlement with Meta, like time limits, blocks, and bans of harmful features, and adds changes that will make it harder for adults to exploit children through the messaging features of the app,\" Bonta said in a statement.",
+    "Brown said the agreement \"builds on our previous settlement with Meta and shows we will keep fighting to make sure the social media industry puts our children's health and well-being ahead of the companies' own profits.\" Bloomberg, the BBC and CBS News also reported the deal on Wednesday."
+  ]
+}
