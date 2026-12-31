@@ -1,0 +1,46 @@
+{
+  "headline": "WHO MERS update for China: Urumqi cases had no travel or camel contact, relative tests antibody-positive",
+  "standfirst": "A new WHO outbreak notice says the three MERS cases in Xinjiang had no travel or known exposure, and no links between them have been found.",
+  "summary": "A new WHO outbreak notice says the three MERS cases in Xinjiang had no travel or known exposure, and no links between them have been found.",
+  "category": "world",
+  "kicker": "MERS IN CHINA",
+  "tags": [
+    "MERS",
+    "MERS-CoV",
+    "World Health Organization",
+    "China",
+    "Xinjiang",
+    "Urumqi",
+    "Disease Outbreak News"
+  ],
+  "city": "GENEVA",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-31T11:57:29Z",
+  "sources": [
+    {
+      "name": "WHO: Disease Outbreak News, Middle East respiratory syndrome (MERS) - China, 31 December 2026",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639"
+    },
+    {
+      "name": "WHO on X: latest Disease Outbreak News on MERS in China",
+      "url": "https://x.com/WHO/status/2138596549303128105"
+    },
+    {
+      "name": "FirstSquawk on X: WHO says none of the three confirmed cases had travelled internationally",
+      "url": "https://x.com/FirstSquawk/status/2138597905699356745"
+    }
+  ],
+  "body": [
+    "The World Health Organization on Thursday, 31 December, published an updated Disease Outbreak News notice on the three laboratory-confirmed Middle East respiratory syndrome (MERS) cases reported in Urumqi, in China's Xinjiang region. One of the three patients died. The case count has not changed, but the notice adds details that make the cluster harder to explain.",
+    "According to information China's National Disease Control and Prevention Administration (NDCPA) gave WHO as of 23 December, none of the three patients had travelled abroad or outside Urumqi in the 14 days before they fell ill. None reported contact with known MERS cases, with dromedary camels or with camel products. WHO said no epidemiological links among the three cases have been found so far.",
+    "MERS is caused by a coronavirus usually caught from infected dromedary camels. Most cases recorded to date have been linked to the Arabian Peninsula.",
+    "The notice also reports a new finding. Neutralizing antibody tests on initial serum samples from 12 close contacts of the first case found one positive result, in an adult household relative. That person has had no symptoms, reported no animal exposure or travel outside the area, and is still under investigation. WHO said a second blood sample, taken at least 14 days after the first, is needed to judge the significance of the result.",
+    "The three patients are a man aged 50 to 59, who has recovered, a woman over 80, who is still in hospital but improving, and a woman over 70 who died on 2 December after multiple organ failure. All three had underlying chronic conditions. The two women were treated at the same hospital, but WHO said they were on different floors and reportedly did not share health or cleaning staff.",
+    "Genomic sequencing placed the virus in MERS-CoV clade B, lineage 5. WHO said it was 99.87% genetically similar to sequences taken from dromedary and Bactrian camels in Kazakhstan in December 2025, and that it clusters with recent camel sequences from Saudi Arabia.",
+    "Health authorities have identified 367 contacts, including 124 close contacts, 81 of them health workers. As of 22 December, 331 of the contacts had completed 14 days of medical observation. WHO said no secondary cases have been reported among contacts who have finished follow-up. Enhanced surveillance across Urumqi hospitals identified no suspected MERS cases among 1,851 pneumonia patients admitted from 1 to 18 December, although nucleic acid testing is not yet complete. Agriculture authorities are testing camels at farms, slaughterhouses and markets in the area.",
+    "WHO last assessed the global risk from MERS-CoV as moderate, on 29 January 2026. In the new notice it said the cases' location in China is unusual, but their clinical and epidemiological features are \"not markedly different\" from earlier MERS outbreaks. The agency said it continues to assess the evidence and what it means for the global risk assessment.",
+    "MERS has a case fatality ratio of around 37% among laboratory-confirmed infections, according to WHO. The agency notes that this figure may overstate actual mortality, because milder cases often go undetected."
+  ]
+}
