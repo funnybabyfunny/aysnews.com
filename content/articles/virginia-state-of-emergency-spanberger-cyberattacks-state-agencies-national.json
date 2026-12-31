@@ -1,0 +1,49 @@
+{
+  "headline": "Virginia state of emergency: Spanberger declares cyber emergency after attacks on state agencies",
+  "standfirst": "Virginia Governor Abigail Spanberger declared a state of emergency over escalating cyberattacks and activated the National Guard, making Virginia the fifth state to do so this month.",
+  "summary": "Virginia Governor Abigail Spanberger declared a state of emergency over escalating cyberattacks and activated the National Guard, making Virginia the fifth state to do so this month.",
+  "category": "technology",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "Virginia",
+    "Abigail Spanberger",
+    "State of emergency",
+    "Cyberattack",
+    "National Guard",
+    "Artificial intelligence",
+    "Cybersecurity"
+  ],
+  "city": "",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-31T20:11:16Z",
+  "sources": [
+    {
+      "name": "NBC News on X: Virginia Gov. Spanberger declares state of emergency over escalating cyber threats",
+      "url": "https://x.com/NBCNews/status/2138724385326281089"
+    },
+    {
+      "name": "Virginia Executive Order 27 (2026): Declaration of a state of emergency due to escalating cyber threats",
+      "url": "https://bloximages.newyork1.vip.townnews.com/richmond.com/content/tncms/assets/v3/editorial/8/0f/80f63cea-aca5-4750-aece-eff04805971d/6b36966f153fd.pdf.pdf"
+    },
+    {
+      "name": "Reuters: Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+      "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+    },
+    {
+      "name": "Virginia Mercury: Spanberger declares emergency after cyberattacks affect 2 state agencies over Christmas",
+      "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/"
+    }
+  ],
+  "body": [
+    "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday over what she described as serious and escalating cyberattacks on the state and its agencies, and activated members of the Virginia National Guard to support cybersecurity operations, according to her executive order and Reuters.",
+    "Reuters reported that the declaration makes Virginia the fifth US state to declare an emergency this month in response to cyberattacks, after Maryland, Missouri, Kansas and Wyoming. A National Guard Bureau spokesperson told Reuters that Maryland, South Carolina, Texas and Wyoming had also called on the Guard for cyber support.",
+    "Executive Order 27, signed by Spanberger, says two more agencies were hit between December 24 and December 25. The Virginia Department of Social Services is responding to attacks that affected multiple systems, including the CommonHelp benefits portal and the Virginia Case Management System, and is contacting affected residents. The Department of Wildlife Resources is responding to an attack on Brandt Information Services, the vendor that hosts the Go Outdoors Virginia website.",
+    "Those incidents followed earlier attacks on the state's unemployment systems and what the order calls a .NET attack that targeted eight systems across four agencies and an external vendor. On December 15, Spanberger announced the Commonwealth Readiness Complex, a hub to coordinate state, local and private-sector responses to public safety threats, initially focused on cyber threats, and mobilised a Virginia National Guard cyber team.",
+    "The order places artificial intelligence at the centre of the threat. It says the current landscape shows \"an accelerating, systemic threat to the continuity of essential government services with artificial intelligence materially increasing the speed, scale, and optimization of attacks beyond traditional cybersecurity expectations.\" It also states that global incident-response providers have seen a 3,000% increase in incident-response calls since December 1.",
+    "Under the declaration, all cyber incidents and threats involving state agencies, including ongoing ones, must be reported to the state's Cyber Center, which will decide on the response. The order keeps the Virginia Emergency Support Team active, allows use of the interstate Emergency Management Assistance Compact as needed, and authorises agency heads to waive certain state requirements to speed the response.",
+    "Reuters described the declarations as part of a wave of AI-assisted cyber incidents hitting US state governments. The order says government systems around the country supporting unemployment benefits, courts, utilities, emergency healthcare and law enforcement have all been attacked.",
+    "Virginia officials have not publicly attributed the attacks. The Department of Social Services said it would provide support to affected Virginians as the full scope of the incident becomes known."
+  ]
+}
