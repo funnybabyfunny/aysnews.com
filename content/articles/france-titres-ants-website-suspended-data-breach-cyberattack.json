@@ -1,0 +1,54 @@
+{
+  "headline": "France suspends France Titres-ANTS ID document website after data breach",
+  "standfirst": "France's interior ministry says personal data may have been stolen from France Titres-ANTS, the agency handling ID cards, passports and driving licences.",
+  "summary": "France's interior ministry says personal data may have been stolen from France Titres-ANTS, the agency handling ID cards, passports and driving licences.",
+  "category": "technology",
+  "kicker": "CYBERSECURITY",
+  "tags": [
+    "France Titres",
+    "ANTS",
+    "Cyberattack",
+    "Data breach",
+    "France",
+    "Laurent Nuñez",
+    "ANSSI"
+  ],
+  "city": "PARIS",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "publishedAt": "2026-12-31T16:05:09Z",
+  "sources": [
+    {
+      "name": "Reuters: France's ID agency suspends services after data breach",
+      "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/"
+    },
+    {
+      "name": "franceinfo: interior ministry confirms personal data may have been stolen from France Titres",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
+    },
+    {
+      "name": "Le Parisien: driving licence site suspended after intrusion, says Laurent Nuñez",
+      "url": "https://www.leparisien.fr/high-tech/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-31-12-2026-PXVXOTF3XVFZJCZZ76IGLTCXGI.php"
+    },
+    {
+      "name": "Walter Bloomberg on X: France shuts down national ID document website after cyberattack",
+      "url": "https://x.com/DeItaone/status/2138661815919767784"
+    },
+    {
+      "name": "Bloomberg on X: France suspends ID agency website services",
+      "url": "https://x.com/business/status/2138660470491857157"
+    }
+  ],
+  "body": [
+    "France has taken the website of France Titres-ANTS, the agency that issues national identity cards, passports, driving licences and vehicle registration documents, offline after a cyberattack. The interior ministry said on Thursday that personal data may have been stolen.",
+    "In a statement reported by Reuters and franceinfo, the ministry said a data compromise was identified late on Thursday morning and that checks were under way. It said the site would stay unavailable for as long as the technical work to secure it takes, and that an investigation had begun into the origin and scope of the breach.",
+    "According to franceinfo, the ministry said France's national cybersecurity agency, ANSSI, had been alerted. France Titres-ANTS will also report the breach to the Paris public prosecutor under Article 40 of the code of criminal procedure so that a criminal inquiry can be opened.",
+    "The ministry's statement goes further than Interior Minister Laurent Nuñez did earlier in the day. Speaking on BFMTV on Thursday morning, Nuñez said there had been an intrusion into a France Titres system, notably the one that handles driving licence applications, but \"sans qu'il y ait eu exfiltration de données\" (without any data being exfiltrated), Le Parisien reported. The driving licence platform had been suspended on Wednesday evening as a precaution.",
+    "Franceinfo reported that a cybercriminal claims to have obtained nearly five million driving licence applications. That claim has not been independently verified.",
+    "The agency told users to watch out for suspicious or unusual messages that look as if they come from ANTS, Reuters reported. Stolen identity data is often reused in phishing campaigns that impersonate official bodies.",
+    "This is the second breach at the agency this year. Reuters noted that in April police detained a 15-year-old suspected of hacking the agency and trying to sell the data of millions of French people on the dark web.",
+    "The incident is part of a wider run of attacks on French public websites in the final days of 2026. Le Parisien reported that elections-legislatives.fr, a site linked to the National Assembly, was hit by the same attack and taken offline, and that the cybercrime section of the Paris prosecutor's office has opened an investigation. Franceinfo separately reported that the tax authority's website has been suspended as a precaution until 4 January.",
+    "No date has been given for France Titres-ANTS services to resume. For now, French residents cannot apply online for passports, identity cards or driving licences."
+  ]
+}
