@@ -1,0 +1,54 @@
+{
+  "headline": "Storm Eric: 550,000 homes without power in France as trains halted and Gironde put on red flood alert",
+  "standfirst": "Storm Eric left 550,000 French households without electricity, felled hundreds of trees onto rail lines and put Gironde and Landes on red flood alert.",
+  "summary": "Storm Eric left 550,000 French households without electricity, felled hundreds of trees onto rail lines and put Gironde and Landes on red flood alert.",
+  "category": "world",
+  "kicker": "STORM ERIC",
+  "tags": [
+    "Storm Eric",
+    "France",
+    "Enedis",
+    "SNCF",
+    "Météo-France",
+    "Gironde",
+    "Brittany",
+    "Power outage"
+  ],
+  "city": "PARIS",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": true,
+  "publishedAt": "2027-01-01T21:42:54Z",
+  "sources": [
+    {
+      "name": "Reuters on X: Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
+      "url": "https://x.com/Reuters/status/2139104481094541618"
+    },
+    {
+      "name": "The Straits Times on X: Storm Eric cuts power to hundreds of thousands in France",
+      "url": "https://x.com/straits_times/status/2139097764659118439"
+    },
+    {
+      "name": "Reuters: Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
+      "url": "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/"
+    },
+    {
+      "name": "franceinfo: First damage and consequences of Storm Eric in France",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html"
+    },
+    {
+      "name": "BFM Business: Enedis says 550,000 households without power due to Storm Eric",
+      "url": "https://www.bfmtv.com/economie/entreprises/energie/la-bretagne-et-les-pays-de-la-loire-sont-les-regions-les-plus-touchees-enedis-annonce-que-52-000-foyers-sont-prives-d-electricite-en-raison-du-passage-de-la-tempete-eric_AD-202701010225.html"
+    }
+  ],
+  "body": [
+    "Storm Eric swept across northern and western France on New Year's Day, leaving about 550,000 households without electricity, bringing rail traffic to a standstill across much of the country and prompting red flood warnings in the south-west, according to grid operator Enedis, rail operator SNCF and forecaster Météo-France. Reuters reported that the storm had cut power to hundreds of thousands of homes and disrupted transport.",
+    "Enedis said in a 19:00 update on Friday that the worst-hit regions were Bourgogne-Franche-Comté with 118,000 households cut off, Centre-Val de Loire with 67,000, Normandy with 66,000, Brittany with 63,000 and Grand Est with 58,000, franceinfo and BFM Business reported. The company said it had pre-positioned more than 1,500 technicians from Thursday and activated its rapid-response electricity force, bringing reinforcements from across France.",
+    "Météo-France recorded gusts of up to 140 km/h on the coasts of Finistère and the Manche on Friday morning, and 80 to 100 km/h across departments under orange wind alerts. It placed the Landes and Gironde departments on red alert for rain and flooding from 18:00, warning of an exceptional rainfall episode. Dozens of departments remained on orange alert into the evening, and heavy snow in the Alps brought a high avalanche risk.",
+    "SNCF said in a statement on Friday evening that initial assessments showed significant damage to the rail network, with between 500 and 700 trees down on the tracks, franceinfo reported. The operator warned that a return to normal could take a long time in some areas. It said heavier damage, including fallen catenary poles, would require larger repairs and could extend interruptions.",
+    "According to SNCF, every region except Occitanie and Provence-Alpes-Côte d'Azur had traffic restrictions on Friday. From midday, high-speed TGV trains serving Brittany terminated at Rennes, and services to and from Brest, Nantes, Quimper and Saint-Malo were cancelled. Regional TER services were halted on lines in Normandy, Brittany and Pays de la Loire.",
+    "Emergency services reported several serious injuries. In Gironde, a person whose caravan was hit by a falling tree in northern Bordeaux was evacuated as an absolute emergency with fractures, a deputy director of the local fire service told franceinfo. In the Manche, a man was seriously injured after falling from his roof while trying to clear a tree that had landed on his house, the prefect's chief of staff said.",
+    "Interior Minister Laurent Nuñez urged residents of affected departments to avoid travel and never to drive or walk onto a flooded road, and advised people in the Alps to postpone mountain trips. Transport Minister Philippe Tabarot said traffic had been restricted on some exposed bridges in Finistère, Loire-Atlantique, Seine-Maritime and Calvados, and that speed limits had been lowered on motorways in the north and west.",
+    "Météo-France said orange alerts would remain in place in 13 departments on Saturday, for rain and flooding in the south-west and for snow, ice or avalanches in the Alps."
+  ]
+}
