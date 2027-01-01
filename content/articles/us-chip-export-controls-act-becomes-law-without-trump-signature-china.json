@@ -1,0 +1,54 @@
+{
+  "headline": "US chip export curbs on China become law without Trump's signature, risking new trade tensions",
+  "standfirst": "The Export Controls Modernization Act, which bans top AI chip sales to Chinese firms and tightens licensing, becomes law on January 1 after Trump declined to sign it.",
+  "summary": "The Export Controls Modernization Act, which bans top AI chip sales to Chinese firms and tightens licensing, becomes law on January 1 after Trump declined to sign it.",
+  "category": "business",
+  "kicker": "US-CHINA TRADE",
+  "tags": [
+    "Export Controls Modernization Act",
+    "Donald Trump",
+    "China",
+    "AI chips",
+    "Nvidia",
+    "US Congress",
+    "Export controls"
+  ],
+  "city": "WASHINGTON",
+  "author": "AYS News Desk",
+  "authorRole": "Staff",
+  "breaking": false,
+  "image": {
+    "url": "/uploads/us-chip-export-controls-act-becomes-law-without-trump-signature-china.jpg",
+    "caption": "File photo: The US Capitol in Washington, where Congress passed the export control bill without a dissenting vote.",
+    "credit": "Noclip via Wikimedia Commons (Public domain)"
+  },
+  "publishedAt": "2027-01-01T15:40:41Z",
+  "sources": [
+    {
+      "name": "Reuters on X: US chip curbs on China set to become law, risking renewed trade tensions",
+      "url": "https://x.com/Reuters/status/2139007507058033139"
+    },
+    {
+      "name": "NBC News: Trump says he won't sign AI chip export bill unanimously passed by Congress",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+      "name": "Nakachi Eckhardt & Jacobson: Export Controls Modernization Act to become law without presidential signature",
+      "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
+    },
+    {
+      "name": "chipsact.com: Export Controls Modernization Act of 2026 (S. 6088) summary",
+      "url": "https://chipsact.com/export-controls-modernization-act/"
+    }
+  ],
+  "body": [
+    "A sweeping US bill that writes restrictions on advanced chip sales to China into federal law is set to become law on Friday, January 1, without President Donald Trump's signature, Reuters reported, in a move that risks renewed trade tensions between Washington and Beijing.",
+    "The Export Controls Modernization Act of 2026 (S. 6088) passed the Senate unanimously and the House 331-0, and was transmitted to the White House on December 21, according to NBC News and a summary of the bill published by chipsact.com. Under the US Constitution, a bill the president neither signs nor vetoes within ten days, Sundays excepted, becomes law while Congress is in session. That window closes on January 1.",
+    "Trump had told NBC News on December 24 that he would sign the measure, saying: \"I think it's a bill that can cause lots of problems, but I'm going to sign it.\" Three days later he reversed course in a social media post, writing that he was \"not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China.\" He added: \"I will allow this misguided Legislation to move forward, but will not sign it.\"",
+    "In the same post, Trump said the law hurts American farmers, and described a Chinese pledge to buy large amounts of US farm products as \"DEAD\" because of it, NBC News reported. The bill arrives days after the two countries agreed to extend their trade deal by six months, an arrangement under which the administration agreed not to impose new technology restrictions on China while Beijing allowed rare earth exports to resume.",
+    "The act moves core chip export rules from Commerce Department regulation into statute, according to an analysis by the trade law firm Nakachi Eckhardt & Jacobson. Sales of advanced AI chips to companies located in, headquartered in or owned from countries of concern, including China, Russia, Iran and North Korea, will require an individual licence. The most powerful chips, those with a total processing performance of 21,000 or more, cannot be licensed to those companies at all, and Congress must receive 15 days' notice before other licences are approved.",
+    "The law also extends licensing to remote and cloud access to advanced chips, with the Commerce Department required to issue final rules within 60 days, according to the chipsact.com summary. Civil penalties rise to $1.2 million per violation or four times the transaction value, the statute of limitations is extended to 10 years, and data centre chips exported abroad must carry a mechanism to verify they have not been diverted within one year.",
+    "China's Commerce Ministry warned last week that the United States was \"overstretching the concept of 'national security'\" and said Beijing would \"resolutely take countermeasures\" if Washington went its own way. Reuters has reported that Beijing was considering new limits on rare earth exports in response.",
+    "Attention now turns to how quickly the Commerce Department writes the implementing rules, and whether Beijing follows through on its threat of retaliation."
+  ]
+}
